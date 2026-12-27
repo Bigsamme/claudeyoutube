@@ -1,0 +1,18 @@
+{ "entry": "night1/nyos/src/index.ts", "composition": "Nyos", "publicDir": "night1/nyos/public", "timing": "night1/nyos/src/timing.json", "storyboard": "night1/nyos/script_storyboard.md", "every": 3,
+  "checks": [
+    {"say": "hundred people", "show": "1,746"},
+    {"say": "lake nyos", "show": "LAKE NYOS"},
+    {"say": "in cameroon", "show": "CAMEROON"},
+    {"say": "old volcano", "show": "OLD VOLCANO"},
+    {"say": "soda", "show": "SODA"},
+    {"say": "it builds up", "show": "1986"},
+    {"say": "on august", "show": "AUGUST"},
+    {"say": "twenty-first", "show": "21"},
+    {"say": "nobody knows", "show": "?"},
+    {"say": "the pressure", "show": "PRESSURE"},
+    {"say": "heavier than air", "show": "AIR"},
+    {"say": "reached villages", "show": "NYOS"},
+    {"say": "twenty-three", "show": "23 km"},
+    {"say": "kilometers away", "show": "23 km"},
+    {"say": "out the air", "show": "AIR"}
+  ] }

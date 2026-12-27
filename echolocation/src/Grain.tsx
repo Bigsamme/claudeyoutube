@@ -1,4 +1,4 @@
-import React, { useLayoutEffect, useMemo, useRef } from "react";
+import React, { useMemo } from "react";
 import { AbsoluteFill, random, useCurrentFrame } from "remotion";
 
 const TILE = 384;
@@ -6,8 +6,7 @@ const TILE = 384;
 /** Film grain at about 6%: one seeded noise tile, shifted to a new seeded offset each frame. */
 export const Grain: React.FC = () => {
   const frame = useCurrentFrame();
-  const ref = useRef<HTMLCanvasElement>(null);
-  const tile = useMemo(() => {
+  const tileUrl = useMemo(() => {
     const c = document.createElement("canvas");
     c.width = TILE;
     c.height = TILE;
@@ -21,20 +20,19 @@ export const Grain: React.FC = () => {
       img.data[i * 4 + 3] = 16; // 6% of 255
     }
     ctx.putImageData(img, 0, 0);
-    return c;
+    return c.toDataURL("image/png");
   }, []);
-  useLayoutEffect(() => {
-    const ctx = ref.current!.getContext("2d")!;
-    ctx.clearRect(0, 0, 1080, 1920);
-    const ox = Math.floor(random(`grain-x-${frame}`) * TILE);
-    const oy = Math.floor(random(`grain-y-${frame}`) * TILE);
-    for (let x = -ox; x < 1080; x += TILE) {
-      for (let y = -oy; y < 1920; y += TILE) ctx.drawImage(tile, x, y);
-    }
-  }, [frame, tile]);
+  const ox = Math.floor(random(`grain-x-${frame}`) * TILE);
+  const oy = Math.floor(random(`grain-y-${frame}`) * TILE);
   return (
-    <AbsoluteFill name="Film grain" style={{ pointerEvents: "none" }}>
-      <canvas ref={ref} width={1080} height={1920} />
-    </AbsoluteFill>
+    <AbsoluteFill
+      name="Film grain"
+      style={{
+        pointerEvents: "none",
+        backgroundImage: `url(${tileUrl})`,
+        backgroundRepeat: "repeat",
+        backgroundPosition: `${-ox}px ${-oy}px`,
+      }}
+    />
   );
 };

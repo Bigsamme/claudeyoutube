@@ -1,0 +1,1 @@
+{ "entry": "night1/medsea/src/index.ts", "composition": "Medsea", "publicDir": "night1/medsea/public", "timing": "night1/medsea/src/timing.json", "storyboard": "night1/medsea/script_storyboard.md", "every": 3, "checks": [] }

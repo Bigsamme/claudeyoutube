@@ -1,0 +1,29 @@
+{
+  "entry": "night1/center/src/D.entry.ts", "composition": "CenterD", "publicDir": "night1/center/public",
+  "timing": "night1/center/src/timing.json", "storyboard": "night1/center/script_storyboard.md", "every": 3, "range": [9351, 13332],
+  "checks": [
+    { "say": "two thousand kilometers of hot", "show": "2,200 km", "from": 9351 },
+    { "say": "under Africa", "show": "AFRICA", "from": 9675 },
+    { "say": "under the Pacific", "show": "PACIFIC", "from": 9675 },
+    { "say": "a thousand kilometers tall", "show": "~1,000 km", "from": 9675 },
+    { "say": "more than a hundred times", "show": "100+", "from": 9675 },
+    { "say": "Mount Everest", "show": "EVERESTS", "from": 9675 },
+    { "say": "old ocean floor", "show": "OLD OCEAN FLOOR", "from": 9675 },
+    { "say": "size of Mars", "show": "MARS-SIZED", "from": 9675 },
+    { "say": "may have crashed", "show": "HYPOTHESIS", "from": 9675 },
+    { "say": "got the moon", "show": "MOON", "from": 9675 },
+    { "say": "left of that other planet", "show": "HYPOTHESIS", "from": 10686 },
+    { "say": "called plumes", "show": "PLUME", "from": 10935 },
+    { "say": "feeds Hawaii", "show": "HAWAII", "from": 10935 },
+    { "say": "six thousand kilometers", "show": "6,000 km", "from": 11600 },
+    { "say": "eighty million years", "show": "80 million years", "from": 11600 },
+    { "say": "eight hundred and ninety kilometers", "show": "2,890 km", "from": 11944 },
+    { "say": "liquid metal", "show": "LIQUID IRON", "from": 11944 },
+    { "say": "more than two thousand kilometers", "show": "2,260 km", "from": 12220 },
+    { "say": "thousands of degrees hot", "show": "THOUSANDS OF °C", "from": 12220 },
+    { "say": "travel through liquids", "show": "LIQUID", "from": 12362 },
+    { "say": "leaves a shadow", "show": "SHADOW", "from": 12600 },
+    { "say": "makes electricity", "show": "ELECTRICITY", "from": 12657 },
+    { "say": "helps shield us", "show": "SHIELD", "from": 12657 }
+  ]
+}

@@ -1,0 +1,1 @@
+{ "entry": "night1/naica/src/index.ts", "composition": "Naica", "publicDir": "night1/naica/public", "timing": "night1/naica/src/timing.json", "storyboard": "night1/naica/script_storyboard.md", "every": 3, "checks": [] }

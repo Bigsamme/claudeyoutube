@@ -1,0 +1,19 @@
+{
+  "entry": "kola/src/index.ts", "composition": "Kola", "publicDir": "kola/public",
+  "timing": "kola/src/timing.json", "storyboard": "kola/script_storyboard.md", "every": 5,
+  "checks": [
+    { "say": "1970", "show": "1970" },
+    { "say": "nineteen years later", "show": "1989" },
+    { "say": "welded it shut", "show": "WELDED SHUT" },
+    { "say": "twenty-three centimetres", "show": "23 CM" },
+    { "say": "sixty-two metres", "show": "12,262 m" },
+    { "say": "fifteen", "show": "×15" },
+    { "say": "hundred and eighty", "show": "180°C" },
+    { "say": "twenty-four different species", "show": "24 species" },
+    { "say": "seven kilometres", "show": "7 KM" },
+    { "say": "was faked", "show": "FAKE" },
+    { "say": "1992", "show": "1992" },
+    { "say": "seventy-one kilometres", "show": "6,371 KM" },
+    { "say": "zero point two percent", "show": "0.2%" }
+  ]
+}

@@ -8,6 +8,9 @@ Remotion + Blender videos. House rules are in `CLAUDE.md`, reusable pieces in `t
 | `version-blender-only/`, `version-hybrid-continuous/`, `version-hybrid-smart/` | The same film rebuilt three ways |
 | `echolocation/` | 38 s narrated explainer |
 | `showcase/` | Five stills and five 20 s films |
+| `sky/` | 30 s "Why is the sky blue?" (Remotion only) |
+| `kola/` | 2:44 narrated Short on the Kola Superdeep Borehole (Blender + Remotion) |
+| `mponeng/` | 2:00 narrated Short on the Mponeng gold mine and the microbe that lives on radiation (Blender + Remotion). `mponeng/render-plates.sh`, then `mponeng/render-final.sh` |
 | `gps/` | 10-minute GPS explainer (in progress) |
 
 ## Set up on a Windows PC

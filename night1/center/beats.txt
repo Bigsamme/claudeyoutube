@@ -1,0 +1,218 @@
+// A = intro to seismology
+## planet | low | - | Earth in space, hard sunlight, deep blue ocean glow | Start with the thing itself, big and real
+Right now | Real-looking Earth rotates in sunlight; a tiny person standing on its edge pops in, exaggerated, with a pin "YOU" | H
+almost thirteen thousand kilometers | Measuring line sweeps across the whole globe and counts up to 12,742 km | H
+And almost everything we know | Globe opens: a wedge slides away and shows glowing layers; a big "?" rides on each layer | H
+## go | bright | - | Bright summer sky over green ground, cut-away soil below | The trip starts in the everyday world
+So let's go | Person on grass looks down; the ground under their shoes splits open | R
+Straight down | Camera tips and drops: a dashed line shoots from the shoes through all layers to a point marked CENTER | R
+That's six thousand | Line becomes a ruler, counter lands on 6,371 km | R
+## preview | tense | - | Four quick cards, each in the colour of its layer | A fast trailer of what is coming, one picture per claim
+On the way | Diamond tumbles in, sparkle hits on "diamonds" (icy blue card) | R
+a hidden store of water | Blue crystal cracks open and a drop hangs inside (deep blue card) | R
+two buried shapes | Two red masses rise beside a row of tiny Everests, "x100+" (magenta card) | R
+and a ball of metal | White-hot ball and the sun side by side, thermometer bars almost level (orange card) | R
+And at the very bottom | Person floats up out of a bathroom scale whose needle swings to 0 | R
+// crust
+## soil | bright | gauge | Morning light, painted garden soil section | Friendly, familiar, easy
+The first few meters | Shovel bites into grass, camera starts sinking | R
+Soil | Soil layer slides up, worm and pebbles | R
+Roots | Tree roots grow down through the frame | R
+Pipes | Water pipe and cable cross the frame, a drop falls | R
+Then it's solid rock | Rock layer slams in; a thermometer pops up and starts climbing | R
+About twenty-five degrees | Rock tints warmer in steps: 1 km +25, 2 km +50, 3 km +75, tick by tick | R
+## mine | tense | gauge | Hot thermal orange rock, amber lamps | The rock itself is the heat
+At four kilometers | Shaft drops into the rock, cage falls, depth lands on 4 km, headframe sign MPONENG | R
+The rock there is | Rock glows, thermometer hits 66 °C; ice slurry pours in and a blue front pushes the orange back | R
+No human being | Miner with lamp at the bottom, line drawn under the boots: DEEPEST HUMANS EVER | R
+## trench | low | gauge | Deep ocean section, sun rays fading to blue-black | Water gives a scale people know
+At almost eleven kilometers | Ocean section slides in beside the rock; sub sinks past a scale to 10.9 km, MARIANA TRENCH | R
+You could drop Mount Everest | Mountain falls into the trench, splashes, settles; bracket shows 2 km of water above the peak | R
+## kola | tense | gauge | Cold grey Arctic daylight up top, dark hot rock below | A lonely record in a harsh place
+And at twelve kilometers | Drill string races down past Everest height and Mariana, stops at 12.3 km | R
+The Kola Superdeep | Derrick on snowy tundra builds itself; name card with 12,262 m | R
+The Soviets spent | Years flick 1970 to 1989 while the hole deepens; plate with knife and fork drops over the hole, 23 cm | R
+They expected the bottom | Two thermometers: "expected" fills to 100 °C | R
+It was a hundred and eighty | Second one shoots past to 180 °C, frame shakes, drill bit glows and sags | R
+So they had to stop | Rusty lid clanks down over the hole and is bolted shut | R
+## apple | bright | - | Sunny kitchen cream and apple red | An everyday object for an impossible ratio
+So that's the deepest | Hole shown full-frame, then the camera pulls out and out | R
+Now look at how far | Hole shrinks to a hair on the edge of the whole Earth section, long arrow to the middle | R
+If the Earth were an apple | Earth morphs to an apple cut in half, magnifier over the peel: the hole stops inside the peel | R
+We've covered about | Progress bar the width of the frame, a sliver lights: 0.2% | R
+From here on down | Everything under the sliver goes to fog with drifting question marks | R
+## quakes | low | - | Pale lab paper with navy and coral ink | Clean diagram look, the idea has to be readable
+So how do we know | Blank Earth section with a "?" in the middle, a stethoscope swings in | R
+Earthquakes | Fault snaps, screen shakes, red star bursts on the edge | R
+When a big one hits | Whole globe wobbles like a struck bell, rings ripple | R
+The waves travel down | Wavefronts race through the section, bend, bounce off the core, and reach stations that blink on the other side | R
+And by timing them | Stopwatch and seismograph trace; arrival times drop into a table that colours in the layers one at a time | R
+It's a bit like | Ultrasound screen: grainy fan image of the planet's inside | R
+// B = Moho to heat
+## moho | warm | - | Old scientific paper, sepia with red ink | It is 1909
+The first big clue | Paper map of Croatia, date stamp 1909 | R
+After an earthquake | Quake rings spread near Zagreb; portrait silhouette and name card ANDRIJA MOHOROVIČIĆ | R
+Some of the waves | Two runners leave the quake; seismograph shows a bump before the expected mark, flagged EARLY | R
+They'd taken a deeper path | Section: slow wave crawls through the crust, second dives down, speeds along the fast layer and arrives first | R
+He'd discovered the bottom | The boundary lights up along the whole section: BOTTOM OF THE CRUST | R
+Today we call it | Long name collapses letter by letter to MOHO | R
+## mohole | bright | - | Open Pacific, bright sea and sky, deep section below | Big hopeful 1960s adventure
+And people have tried | Dashed target line at the Moho, drill waits above | R
+In nineteen sixty-one | Drill ship on waves, 1961; compare bars show thick land crust and thin sea crust | R
+and drilled into the seafloor | Pipe drops through 3.6 km of water and bites the seafloor | R
+They got a hundred | Zoom to the hole: 183 m, next to a long bar still left to the Moho | R
+A few years later | Dollar bills are cut by scissors, ship fades to an outline | R
+And to this day | Every hole on Earth lined up over the crust, none reaches the line; stamp NOBODY YET | R
+So from here on | Drill lifts away, wave rings light up the dark below like sonar | R
+## crust | warm | gauge | Warm rock browns under blue sky, clean section | Compare thick and thin at a glance
+Under the continents | Section with mountains: bracket grows to 35 km | R
+Under the oceans | Slides to ocean side: bracket shrinks to 7 km | R
+And then you hit | Camera punches through the Moho line, frame floods olive-orange | H
+## mantle | alien | gauge | Hot olive-green and orange rock, slow glow (real mantle rock is green) | Surprise: it is not a lava sea
+Now, most people | Cartoon lava sea with bubbles and a "?" | R
+It isn't | Big cross-out stroke, lava freezes and cracks to solid | R
+It's solid rock | Hammer hits it, sparks, rock rings: SOLID | H
+But it's so hot | Press squeezes a rock block; it bends slowly like toffee | R
+Just a few centimeters | Plate edge creeps along a ruler, a few cm / year | R
+That's about as fast | Hand with fingernails growing at the same speed as the ruler next to it | R
+Give it a hundred million | Continents drift from one landmass into today's map, years counter to 100 million | R
+And the mantle is huge | Earth section: mantle fills in | R
+It makes up more than | 100 small blocks, over 80 turn mantle orange, 84% | R
+## heat | warm | - | Ember reds and gold on warm cream | Two sources, half and half, must be simple
+So where does all this | Heat haze rises off the section, a big gauge with an empty bar | R
+About half of it | Young molten Earth being hit by rocks, bar fills to half: LEFT OVER, 4.5 billion years | R
+Most of the rest | Atom splits and throws a spark, again and again, second half fills: RADIOACTIVE ROCK | R
+So the ground under you | Bare feet on grass, warm glow rising from far below | R
+And we've still got | Person falls down a long shaft, gauge marker far above the middle | R
+// C = diamonds to slabs
+## diamond | alien | gauge | Icy blue studio sparkle inside hot dark rock | Cold beauty from a hot place
+At around a hundred and fifty | Depth line 150 km; crystals light up in the rock like stars, WHERE DIAMONDS ARE BORN | H
+Carbon, crushed | Loose carbon atoms, press closes from both sides, 1,000+ °C, they lock into a diamond lattice | R
+So how do diamonds | Diamond ring on a hand, dotted line down to the deep with a "?" | R
+Volcanoes | Narrow pipe fires up through the whole section, boom | R
+Rare, deep eruptions | Carrot-shaped pipe; a lift cabin full of diamonds shoots up, button panel has only UP | R
+Every natural diamond | Real diamond close-up turns and sparkles, tag FROM 150 KM DOWN | H
+And some of them | Push into the stone: a blue speck lights inside | H
+## zone | alien | gauge | Deep sapphire blues with crisp white line work | Ringwoodite really is blue
+At four hundred and ten | Pressure dial climbs, 410 km line crosses the frame | R
+The same atoms | Atom grid snaps from loose to tight packing, the block visibly shrinks | R
+This is called | Band between 410 and 660 km lights on the Earth section: TRANSITION ZONE | R
+And in two thousand fourteen | Small battered brown diamond on a lab table, 2014, pin on Brazil | R
+and found a speck | Microscope circle zooms in to a blue grain, RINGWOODITE | R
+It had come from | Speck drops back down along the depth line into the blue band | R
+And it had water | Grain becomes a jar, fills to a thin line: 1.5% water by weight | R
+Not liquid water | Tiny swimmer bounces off solid crystal | R
+It's locked inside | OH groups click into gaps of the crystal lattice | R
+But this zone is so | Blue band around the Earth fills up; oceans pour off the surface into an equal bucket, balance scale levels | R
+We don't know that | Label IF in a stamp, scale wobbles | R
+It's one crystal | Everything clears to one tiny blue grain alone in the frame | R
+But it means there might | City street on top, far below a glowing blue layer, dotted ocean outline inside rock | R
+## slab | tense | gauge | Teal cold slab sinking in ember rock | Cold versus hot is the whole story
+Keep falling | Fast drop past layer lines, gauge runs to 670 km | R
+At six hundred and seventy | Star burst at depth under Fiji, map inset, M7.9, 2018, 670 KM | R
+That's strange | Two bars bend under a load: hot bar sags like toffee instead of snapping | R
+But near Fiji | Section: cold teal plate dives from the trench down into orange mantle | R
+And it's still cold | Slab cracks with a flash, waves shoot out | R
+Some of these slabs | Slab piece keeps sinking to the bottom of the mantle section | R
+Pieces of lost seafloor | Ghost map of a vanished ocean with shells and ripples folds up and sinks | R
+// D = blobs to aurora
+## lower | low | gauge | Dark wine-red rock, slow glow | Long lonely stretch
+Now it's a long way | Endless rock streams past, gauge runs from 670 toward 2,800 km | H
+More than two thousand | Distance bar compares: 2,200 km, more than three times the whole trip so far laid beside it | R
+And near the bottom | Fog thins, two huge shapes loom | H
+## blobs | alien | - | Earth with see-through mantle, crimson masses on a gold core | The strangest things in the film, seen whole
+Two gigantic blobs | See-through Earth turns, both blobs glow on the core | B
+One sits under Africa | Africa outline lights on the surface, line drops to blob one | H
+The other's under | Globe turns to the Pacific, line drops to blob two | H
+They're thousands | Width and height lines on the blob: thousands of km wide, ~1,000 km tall | R
+That's more than | Row of Everests stacks up the side of the blob, counter to 100+ | R
+We only know they're | Wave races through rock, slows in the blob, arrives LATE on the trace | R
+So what are they | Two doors, 1 and 2, with a "?" | R
+One idea is | Door 1 opens: sinking slabs pile up on the core into a heap | R
+Another idea is | Door 2 creaks, red planet light spills out | R
+Billions of years ago | Mars-sized world swings in and hits the young Earth | B
+That crash is | Debris ring gathers into the Moon | R
+And some scientists | Pieces of the other planet sink through the mantle and settle as the two blobs, tag HYPOTHESIS | R
+Still down there | Slow push on the blob inside today's Earth, tiny outline of the lost planet fades over it | H
+## plume | warm | - | Tropical sea and sky over glowing rock | Heat meets a holiday postcard
+And some of the heat | Hot spots glow at the bottom of the section and start to rise | R
+Scientists think columns | Mushroom-headed column climbs from the core to the crust | R
+One of them | Island with palm and lava on top of the column, HAWAII | R
+The plume stays | Plume fixed, plate slides like a conveyor belt with arrows | R
+So it keeps punching | Volcano pops up, moves off, next pops up, five in a row | R
+That line is about | Pacific map draws the chain, bend and all, counter to 6,000 km | R
+And the oldest | Ages count along the chain to 80 million years | R
+They were erupting | Dinosaur silhouettes walk past a smoking volcano | R
+## metal | low | gauge | Molten gold sea under a dark rock ceiling | The biggest reveal: an ocean under the rock
+Two thousand, eight hundred | Gauge snaps to 2,890 km, last rock rushes past | H
+The rock stops | Floor falls away, light floods in | B
+And below it is | Wide molten metal sea with slow waves to the horizon | B
+But it's an ocean | Label LIQUID IRON; an iron nail melts and drops in | H
+It's more than two thousand | Ruler from ceiling down: 2,260 km deep; Mariana Trench drawn to scale as a tiny nick | R
+## shadow | tense | - | Pale lab paper with navy and coral ink, as in the earthquake scene | Same idea returns, same look
+Scientists knew | Two wave types: one squeezes, one wiggles; the wiggling one dies at the edge of the liquid | R
+And on the far side | Waves fan through the Earth; stations on the far side stay grey | R
+It leaves a shadow | Dark wedge sweeps in behind the core: SHADOW | R
+## field | bright | - | Night-side Earth, green and violet aurora light | Danger and protection, seen from space
+And this ocean is | Heartbeat pulse out of the core, Earth lights up | R
+As the liquid iron | Swirling iron columns, electric sparks, field lines grow out of the poles | R
+That field reaches | Zoom out: field lines spread far into space, solar particles stream in and bend around | R
+When some of them | Particles slide down the lines to the poles, the sky lights | H
+So every aurora | Aurora over snowy mountains, a thin line leads from the light down to the glowing core | H
+// E = flips to end
+## flip | tense | - | Cream compass card with red and navy | A compass everybody knows, doing the wrong thing
+And every so often | Bar magnet inside the Earth swings half round, field lines tangle | R
+North becomes south | N and S letters swap places on the globe | R
+The last time | Timeline rolls back, barcode of past flips, stops at 780,000 years | R
+If you'd been holding | Early human hand with a compass, needle swings to a penguin on ice: ANTARCTICA | R
+We know, because | Lava flow, tiny needles inside all line up | R
+when it cools | Flow turns dark and the needles lock, next layer locks the other way | R
+## gold | warm | - | Rich gold on dark teal velvet | Treasure needs a jewel-box look
+And there's one more | Dark, a torch beam searches | R
+Treasure | Gold glints, chest-light bursts | H
+When the Earth was young | Glowing ball, heavy gold and iron drops rain to the middle | R
+So most of our planet's | Core glows gold, a pie: most in the core | R
+By one estimate | Gold skin rolls over the whole globe | R
+in a layer four meters | Street scene: gold layer rises to 4 m, next to a person and a double-decker bus | R
+Every gold ring | Ring, coin and bars land one after another on the spoken word | H
+is just the little bit | They shrink to one crumb beside the huge gold core | R
+## inner | alien | gauge | White-hot silver crystal in orange melt | The last surprise must look like nothing before it
+Five thousand, one hundred | Gauge to 5,150 km, melt parts | H
+And here's the last | Shape looms in the glow | B
+## lehmann | warm | - | 1930s desk, green lamp, graph paper | A person noticed this, show the desk
+In nineteen thirty-six | Desk with trace paper, 1936, name card INGE LEHMANN | R
+was studying earthquake waves | Pen draws a trace, a small bump appears in the empty shadow area and is circled | R
+They'd bounced off | Section: ray enters liquid, hits something in the middle and bounces to the station | R
+There was a solid ball | Middle fills in solid, click | R
+## ball | alien | - | White-hot iron against orange, then cool graph colours | Heat first, then the reason
+The inner core | Real-looking glowing crystal iron ball turns | B
+It's a ball of iron | Inner core and Moon side by side to scale, 70% | R
+And it's over five | Thermometer climbs past 5,000 °C | R
+That's nearly as hot | Sun's surface beside the core, 5,500 and 5,200 °C bars nearly level | R
+So why isn't it | Ice cube melts next to the ball that does not, "?" | R
+Pressure | Giant clamps slam in from all sides | R
+It's being squeezed | Fingertip with one car, then a tower of about 2,300 cars on it, counter to 3,000,000x air pressure | R
+The atoms are packed | Jiggling atoms get squeezed until they can only shiver, locked | R
+And it's still growing | Ball edge pulses outwards | H
+As the Earth slowly | Iron crystals like snow settle on the ball | H
+About one millimeter | Ruler close-up: 1 mm, with calendar page turning one year | R
+## center | bright | - | Soft warm white, calm, no up or down | Everything goes quiet at the goal
+And then, we're there | Gauge marker reaches the end, flash to soft white | R
+Six thousand, three hundred | Big counter 6,371 km, tick | R
+The center of the Earth | Earth section with a glowing dot in the exact middle | R
+And if you could float | Little room, chair, mug and person float and turn | B
+There's the same amount | Person in the middle, equal arrows pull from every side and cancel to 0 | R
+Every direction is up | Eight arrows all marked UP point outward, person spins | R
+## tunnel | tense | - | Clean blue-sky section, tunnel straight through | A pure thought experiment, drawn simply
+And here's one last | Blank Earth section, drill line goes right through | R
+Imagine a tunnel | Tunnel opens end to end; tags NO AIR and NO HEAT | R
+If you jumped in | Jumper drops, speed dial climbs, trail stretches, lands on 28,000+ km/h at the middle | R
+Then you'd slow | Jumper slows, pops out on the far side upside down next to a waving person | R
+The whole trip | Stopwatch runs to 38 min | R
+That's shorter than | Split: car in a traffic jam still waiting, 38 min | R
+## home | bright | - | Deep space, then back to the summer meadow from the start | Close the circle
+We've sent spacecraft | Voyager flies out past the planets, distance line runs out: 25 billion km | R
+But the center of | Two bars: New York to Berlin 6,385 km, you to the center 6,371 km | R
+And nobody's ever | Apple from before returns, scratch in the peel | R
+So the next time | Person on the meadow looks at the stars | R
+look down | They look down; the ground turns to glass and the whole glowing Earth is under their feet | R

@@ -1,0 +1,32 @@
+{
+  "entry": "mponeng/src/index.ts", "composition": "Mponeng", "publicDir": "mponeng/public",
+  "timing": "mponeng/src/timing.json", "storyboard": "mponeng/script_storyboard.md", "every": 3,
+  "checks": [
+    { "say": "straight down", "show": "4,000 m" },
+    { "say": "this is mponeng", "show": "MPONENG" },
+    { "say": "worked deeper", "show": "4 km" },
+    { "say": "runs on radiation", "show": "RADIATION" },
+    { "say": "take ninety", "show": "90" },
+    { "say": "sixty-six degrees", "show": "66 °C" },
+    { "say": "fifty-one", "show": "151 °F" },
+    { "say": "six thousand", "show": "6,000 tonnes" },
+    { "say": "chill the tunnels", "show": "below 30 °C" },
+    { "say": "heat stroke", "show": "40 °C" },
+    { "say": "burj khalifa", "show": "828 m" },
+    { "say": "almost five of them", "show": "×4.8" },
+    { "say": "twelve eiffel towers", "show": "×12" },
+    { "say": "seam of gold", "show": "GOLD REEF" },
+    { "say": "almost three kilometers down", "show": "2.8 km" },
+    { "say": "nearly three billion years old", "show": "2.9 BILLION YEARS" },
+    { "say": "for millions of", "show": "MILLIONS OF YEARS" },
+    { "say": "another mine", "show": "MOAB KHOTSONG" },
+    { "say": "over one billion years old", "show": "1.2 BILLION YEARS" },
+    { "say": "found one species", "show": "1 species" },
+    { "say": "uranium in the rock", "show": "Uranium" },
+    { "say": "sets hydrogen", "show": "Hydrogen" },
+    { "say": "audax viator", "show": "Audax Viator" },
+    { "say": "bold traveler", "show": "bold traveler" },
+    { "say": "made of one species", "show": "One species" },
+    { "say": "where else could it", "show": "Europa" }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "entry": "night1/center/src/A.entry.ts", "composition": "CenterA", "publicDir": "night1/center/public",
+  "timing": "night1/center/src/timing.json", "storyboard": "night1/center/script_storyboard.md", "every": 3, "range": [0, 3445],
+  "checks": [
+    { "say": "thirteen thousand kilometers", "show": "12,742 km", "from": 0 },
+    { "say": "very center of the Earth", "show": "CENTER", "from": 327 },
+    { "say": "seventy-one", "show": "6,371 km", "from": 327 },
+    { "say": "a hundred Everests", "show": "×100+", "from": 560 },
+    { "say": "nearly as hot", "show": "5,200 °C", "from": 560 },
+    { "say": "surface of the sun", "show": "5,500 °C", "from": 560 },
+    { "say": "nothing at all", "show": "0 kg", "from": 560 },
+    { "say": "twenty-five degrees", "show": "+25 °C", "from": 956 },
+    { "say": "four kilometers", "show": "4 km", "from": 1280 },
+    { "say": "Mponeng", "show": "MPONENG", "from": 1280 },
+    { "say": "South Africa", "show": "SOUTH AFRICA", "from": 1280 },
+    { "say": "sixty-six degrees", "show": "66 °C", "from": 1280 },
+    { "say": "worked deeper than", "show": "DEEPEST HUMANS EVER", "from": 1280 },
+    { "say": "eleven kilometers", "show": "10.9 km", "from": 1687 },
+    { "say": "Mariana Trench", "show": "MARIANA TRENCH", "from": 1687 },
+    { "say": "two kilometers", "show": "2 km", "from": 1687 },
+    { "say": "twelve kilometers", "show": "12.3 km", "from": 1990 },
+    { "say": "Superdeep Borehole", "show": "12,262 m", "from": 1990 },
+    { "say": "about twenty years", "show": "1989", "from": 1990 },
+    { "say": "dinner plate", "show": "23 cm", "from": 1990 },
+    { "say": "a hundred degrees", "show": "100 °C", "from": 1990 },
+    { "say": "hundred and eighty", "show": "180 °C", "from": 1990 },
+    { "say": "left to go", "show": "6,359 km", "from": 2468 },
+    { "say": "through the skin", "show": "SKIN", "from": 2468 },
+    { "say": "fifth of one percent", "show": "0.2%", "from": 2468 }
+  ]
+}

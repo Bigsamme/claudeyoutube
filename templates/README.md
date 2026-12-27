@@ -14,6 +14,12 @@ Import into a video, or copy the file if it needs changing. Sizes assume 1080x19
 | `Type.tsx` | `Line` (word-by-word headline), `Tag` (uppercase callout), `Counter` (big number) | `text`, `top`, `size`, `at` (cue frames), `out` |
 | `Hud.tsx` | `TimelineRuler`, `PulseTicks`, `Reticle`, `DimensionLine`, `Leader` (label line), `Hyperflight` (speed-streak transition), `Shade` | frames and screen positions |
 | `Charts.tsx` | `Meter`, `LogRangeBar`, `SweepWave`, `EventRaster`, `HeartMonitor` | `y`, `left`, `width`, data, `t` = 0..1 drawn |
+| `Captions.tsx` | Shorts-style word-by-word captions, spoken word highlighted (see `kola/scripts/timing.mjs` for the word frames) | `words`, `top`, `size`, `accent` |
+| `SafeZone.tsx` | `safeZone`/`useSafeZone` (caption band and content bounds), `CaptionBand`, `QaStage` (wrap every film in it so the QA gate can read it) | `width`, `height` |
+| `DepthGauge.tsx` | Slim progress/depth strip in the top safe area for the whole film, light or dark per scene | `keys`, `skins`, `max`, `label`, `unit`, `unknownAt` |
+| `Callouts.tsx` | `Panel` + `PanelText` (pop-in card that stays readable on any picture), `Brackets` (target brackets that snap onto a subject) | `at`, `out`, position, size, `light`, `accent` |
+| `Strata.tsx` | `Rock` (painted layered rock face), `Fracture` (glowing water-filled crack) | `palette`, `band`, `contrast`, `seed`; `id`, `f`, `lit` |
+| `Landmarks.tsx` | `Burj`, `Eiffel` silhouettes for true-to-scale comparisons | `H` (px), `w` |
 | `CrumbleText.tsx` | Words break into particles pulled into a point | `lines`, `target`, `size` |
 | `ParticleStage.tsx` | three.js stage + fast particle cloud | `camZ`, `count`, `update(i, p)` |
 | `Smoke.tsx` | Soft drifting texture over flat backdrops | `strength` |
@@ -28,8 +34,14 @@ Import into a video, or copy the file if it needs changing. Sizes assume 1080x19
 | `flight.py` | `Flight`: one unbroken camera move through several sets, filaments, on-screen positions exported for overlays | `stops`, `sets`, `hop`, `events` |
 | `critters.py` | `Bat`, `Moth` (flapping), `Waves` (expanding wavefronts) | `update(f, rate, amp, glow)`, `pose(loc, rot, scale)` |
 | `kit.py` | Product-style builds: softbox lighting, depth-of-field camera, gears, plates, turned and lofted shapes, metal/enamel materials (EEVEE or Cycles) | `setup(engine, samples, look, exposure, transparent)`, `animate(update, total)`; env `PREVIEW=0.5` for quick drafts |
+| `extras.py` | `struts`, `box`, `merge` (fast meshes), `fog` (haze by distance), `bloom` for Blender 4.x and 5.0 | see the top of the file |
+| `shots/` | Whole finished EEVEE shots, ready to restage: `lift_cage` (falling mine cage, two angles), `mine_tunnel` (thermal heat, then racing frost), `microbe` (glowing bacterium, uranium grain, particles), `cutaway_planets` (Mars with a cut wedge, Europa) | env `OUT`, `FRAMES`, `TOTAL`, `SPP`, `PREVIEW`; cue frames are listed at the top of each file |
 
 On light backdrops, glow, rings and the hero light wash out to white. Use lit objects and shadow there instead, and raise `env_power` to about 3.
+
+## qa/
+
+`node templates/qa/qa.mjs <video>/qa.json`: blocking check before every final render (clipped and overlapping text, caption band, contrast, numbers against the voice) plus a timestamped contact sheet. Copy `kola/qa.json` as a starting point; the options are explained at the top of the script.
 
 ## audio/
 

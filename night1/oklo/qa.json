@@ -1,0 +1,1 @@
+{ "entry": "night1/oklo/src/index.ts", "composition": "Oklo", "publicDir": "night1/oklo/public", "timing": "night1/oklo/src/timing.json", "storyboard": "night1/oklo/script_storyboard.md", "every": 3, "checks": [] }

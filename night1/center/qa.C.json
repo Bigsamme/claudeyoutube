@@ -1,0 +1,29 @@
+{
+  "entry": "night1/center/src/C.entry.ts", "composition": "CenterC", "publicDir": "night1/center/public",
+  "timing": "night1/center/src/timing.json", "storyboard": "night1/center/script_storyboard.md", "every": 3, "range": [6338, 9351],
+  "checks": [
+    { "say": "hundred and fifty kilometers", "show": "150 KM", "from": 6338 },
+    { "say": "most diamonds are born", "show": "WHERE DIAMONDS ARE BORN", "from": 6338 },
+    { "say": "thousand degrees", "show": "1,000+ °C", "from": 6499 },
+    { "say": "through the crust", "show": "CRUST", "from": 6780 },
+    { "say": "only goes up", "show": "UP", "from": 6780 },
+    { "say": "the deep Earth", "show": "FROM 150 KM DOWN", "from": 6972 },
+    { "say": "four hundred and ten kilometers", "show": "410 KM", "from": 7202 },
+    { "say": "tighter crystals", "show": "TIGHTER", "from": 7202 },
+    { "say": "transition zone", "show": "TRANSITION ZONE", "from": 7202 },
+    { "say": "two thousand fourteen", "show": "2014", "from": 7202 },
+    { "say": "Brazil", "show": "BRAZIL", "from": 7202 },
+    { "say": "ringwoodite", "show": "RINGWOODITE", "from": 7202 },
+    { "say": "one and a half percent", "show": "1.5% WATER", "from": 7202 },
+    { "say": "its weight", "show": "BY WEIGHT", "from": 7202 },
+    { "say": "every ocean on the surface", "show": "ALL OCEANS", "from": 8045 },
+    { "say": "that for sure", "show": "IF", "from": 8252 },
+    { "say": "six hundred and seventy kilometers", "show": "670 KM", "from": 8504 },
+    { "say": "earthquakes ever recorded", "show": "M7.9", "from": 8504 },
+    { "say": "Fiji", "show": "FIJI", "from": 8504 },
+    { "say": "twenty eighteen", "show": "2018", "from": 8504 },
+    { "say": "old, cold ocean floor", "show": "OLD, COLD OCEAN FLOOR", "from": 8909 },
+    { "say": "all the way down", "show": "CORE", "from": 9109 },
+    { "say": "lost seafloor", "show": "LOST OCEAN", "from": 9215 }
+  ]
+}
