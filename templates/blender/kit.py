@@ -1,6 +1,6 @@
 """Realistic-scene kit on top of core.py: Cycles/EEVEE setup, camera, softboxes, lofts, revolves, cut plates, gears.
 
-setup(engine, samples, look, exposure)   empty 1080x1920 scene, GPU, denoised. PREVIEW=0.4 in the environment renders smaller and faster.
+setup(engine, samples, look, exposure, size)   empty 1080x1920 scene (size=(1920, 1080) for horizontal), GPU, denoised. PREVIEW=0.4 in the environment renders smaller and faster.
 camera(loc, target, fov, fstop, focus)   vertical fov in degrees; focus = xyz point kept sharp (fstop=0: everything sharp)
 softbox(loc, target, size, watts, color, size_y)
 loft(rings)                              skin a list of equal-length point rings, ends capped -> verts, faces
@@ -18,13 +18,16 @@ import time
 from core import *
 
 
-def setup(engine="CYCLES", samples=192, look="AgX - Medium High Contrast", exposure=0.0, transparent=False):
+def setup(engine="CYCLES", samples=192, look="AgX - Medium High Contrast", exposure=0.0, transparent=False, size=(W, H)):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     sc = bpy.context.scene
     r = sc.render
     pv = float(os.environ.get("PREVIEW", 1))
-    r.resolution_x, r.resolution_y, r.resolution_percentage = W, H, round(100 * pv)
+    r.resolution_x, r.resolution_y, r.resolution_percentage = *size, round(100 * pv)
     r.image_settings.file_format, r.image_settings.color_mode = "PNG", "RGBA" if transparent else "RGB"
+    r.image_settings.compression = 1  # fast zlib (still lossless; avoids c=0/c=15 CPU stalls)
+    if hasattr(r, "compositor_device"):
+        r.compositor_device = os.environ.get("COMP_DEVICE", "GPU")  # Blender 5.0 defaults to CPU
     r.film_transparent = transparent
     if engine == "CYCLES":
         r.engine = "CYCLES"
@@ -43,10 +46,10 @@ def setup(engine="CYCLES", samples=192, look="AgX - Medium High Contrast", expos
         c.samples, c.use_denoising, c.denoiser = max(24, round(samples * pv)), True, "OPENIMAGEDENOISE"
         c.adaptive_threshold, c.sample_clamp_indirect, c.max_bounces = 0.015, 8, 10
     else:
-        r.engine = "BLENDER_EEVEE_NEXT"
+        r.engine = "BLENDER_EEVEE" if bpy.app.version >= (5, 0) else "BLENDER_EEVEE_NEXT"  # renamed back in 5.0
         e = sc.eevee
         e.taa_render_samples, e.use_raytracing, e.use_shadows = samples, True, True
-        e.ray_tracing_options.resolution_scale = "1"
+        e.ray_tracing_options.resolution_scale = os.environ.get("RT_SCALE", "2")  # half-res denoised RT (4x fewer rays)
     sc.view_settings.view_transform = "AgX" if look else "Standard"
     if look:
         sc.view_settings.look = look
@@ -209,15 +212,27 @@ def animate(update, total=600):
         sc.cycles.adaptive_threshold = 0.03
         sc.cycles.denoising_use_gpu = True
         sc.cycles.denoising_prefilter = os.environ.get("PREFILTER", "ACCURATE")
+    elif "SPP" in os.environ:
+        sc.eevee.taa_render_samples = int(os.environ["SPP"])
+    fmt = os.environ.get("FMT", "PNG" if sc.render.film_transparent else "JPEG").upper()
+    if fmt == "JPEG" and not sc.render.film_transparent:
+        sc.render.image_settings.file_format = "JPEG"
+        sc.render.image_settings.color_mode = "RGB"
+        sc.render.image_settings.quality = int(os.environ.get("JPG_Q", 95))
+        ext = "jpg"
+    else:
+        sc.render.image_settings.file_format = "PNG"
+        sc.render.image_settings.compression = int(os.environ.get("PNG_COMP", 1))
+        ext = "png"
     for f in fr:
-        dst = os.path.join(out, f"{f:04d}.png")
-        if os.path.exists(dst):
+        dst = os.path.join(out, f"{f:04d}.{ext}")
+        if os.path.exists(dst) or (ext == "jpg" and os.path.exists(os.path.join(out, f"{f:04d}.png"))):
             continue
         t0 = time.time()
         sc.frame_set(f)
         update(f)
         t1 = time.time()
-        sc.render.filepath = os.path.join(out, f"part_{f:04d}.png")
+        sc.render.filepath = os.path.join(out, f"part_{f:04d}.{ext}")
         bpy.ops.render.render(write_still=True)
         os.replace(sc.render.filepath, dst)  # only whole frames ever get the final name
         print(f"FRAME {f} pose {t1 - t0:.1f}s render {time.time() - t1:.1f}s", flush=True)

@@ -127,29 +127,41 @@ export const WireSphere: React.FC<{ cam: Cam; c: V3; r: number; color: string; w
   );
 };
 
+const inside = (poly: readonly (readonly number[])[], lon: number, lat: number) =>
+  poly.reduce((on, p, i) => {
+    const q = poly[(i + 1) % poly.length];
+    return p[1] > lat !== q[1] > lat && lon < ((q[0] - p[0]) * (lat - p[1])) / (q[1] - p[1]) + p[0] ? !on : on;
+  }, false);
+
 /** Earth with coastlines, turned to face cam. spin: extra degrees of rotation. */
 export const Globe: React.FC<{ cam: Cam; pal: Palette; spin?: number; sea?: string; land?: string; width?: number }> = ({ cam, pal, spin = 0, sea, land, width = 2 }) => {
   const id = React.useId();
   const [x, y] = proj(cam, [0, 0, 0]);
   const R = R_EARTH * cam.scale;
   const c: Cam = { ...cam, cx: x, cy: y, target: undefined };
-  const path = LAND.map((poly) => {
+  const disc = `M${x - R} ${y}A${R} ${R} 0 1 0 ${x + R} ${y}A${R} ${R} 0 1 0 ${x - R} ${y}Z`;
+  const anti = [((((cam.yaw + 180 - spin) % 360) + 540) % 360) - 180, -cam.pitch]; // the point opposite the viewer
+  const paths = LAND.map((poly) => {
     let seen = false;
-    const pts = poly.flatMap((p, i) => {
+    const all = poly.flatMap((p, i) => {
       const q = poly[(i + 1) % poly.length];
       const n = Math.max(1, Math.ceil(Math.hypot(q[0] - p[0], q[1] - p[1]) / 6));
       return new Array(n).fill(0).map((_, k) => {
         const [px, py, pz] = proj(c, lonLat(p[0] + ((q[0] - p[0]) * k) / n + spin, p[1] + ((q[1] - p[1]) * k) / n));
-        if (pz > 0) {
-          seen = true;
-          return `${px.toFixed(1)} ${py.toFixed(1)}`;
-        }
-        const h = Math.hypot(px - x, py - y) || 1; // behind the horizon: slide to the limb
-        return `${(x + ((px - x) / h) * R).toFixed(1)} ${(y + ((py - y) / h) * R).toFixed(1)}`;
+        if (pz > 0) seen = true;
+        return { px, py, on: pz > 0, g: Math.atan2(py - y, px - x) };
       });
     });
-    return seen ? `M${pts.join("L")}Z` : "";
-  }).join("");
+    if (!seen) return "";
+    const pts = all.flatMap((p, i) => {
+      if (p.on) return [`${p.px.toFixed(1)} ${p.py.toFixed(1)}`];
+      const q = all[(i + 1) % all.length]; // behind the horizon: follow the limb the short way round to the next hidden point
+      const turn = q.on ? 0 : Math.atan2(Math.sin(q.g - p.g), Math.cos(q.g - p.g));
+      const n = Math.max(1, Math.ceil(Math.abs(turn) / 0.1));
+      return new Array(n).fill(0).map((_, k) => `${(x + Math.cos(p.g + (turn * k) / n) * R).toFixed(1)} ${(y + Math.sin(p.g + (turn * k) / n) * R).toFixed(1)}`);
+    });
+    return `M${pts.join("L")}Z${inside(poly, anti[0], anti[1]) ? disc : ""}`; // land opposite the viewer turns the outline inside out
+  });
   return (
     <g>
       <defs>
@@ -160,7 +172,7 @@ export const Globe: React.FC<{ cam: Cam; pal: Palette; spin?: number; sea?: stri
         </radialGradient>
       </defs>
       <circle cx={x} cy={y} r={R} fill={sea ?? pal.glow} />
-      <path d={path} fill={land ?? pal.panel} stroke={pal.ink} strokeWidth={width * 0.5} strokeLinejoin="round" />
+      {paths.map((d, k) => (d ? <path key={k} d={d} fillRule="evenodd" fill={land ?? pal.panel} stroke={pal.ink} strokeWidth={width * 0.5} strokeLinejoin="round" /> : null))}
       <circle cx={x} cy={y} r={R} fill={`url(#${id})`} stroke={pal.ink} strokeWidth={width} />
     </g>
   );

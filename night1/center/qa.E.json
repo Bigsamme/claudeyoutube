@@ -1,0 +1,29 @@
+{
+  "entry": "night1/center/src/E.entry.ts", "composition": "CenterE", "publicDir": "night1/center/public",
+  "timing": "night1/center/src/timing.json", "storyboard": "night1/center/script_storyboard.md", "every": 3, "range": [13332, 17967],
+  "checks": [
+    { "say": "eighty thousand years", "show": "780,000 years ago", "from": 13332 },
+    { "say": "pointed to Antarctica", "show": "ANTARCTICA", "from": 13332 },
+    { "say": "gold ended up in the core", "show": "in the core", "from": 13910 },
+    { "say": "four meters", "show": "4 m", "from": 13910 },
+    { "say": "hundred and fifty kilometers", "show": "5,150 km", "from": 14641 },
+    { "say": "nineteen thirty-six", "show": "1936", "from": 14791 },
+    { "say": "Inge Lehmann", "show": "Inge Lehmann", "from": 14791 },
+    { "say": "a solid ball", "show": "SOLID", "from": 14791 },
+    { "say": "iron and nickel", "show": "Ni", "from": 15188 },
+    { "say": "seventy percent", "show": "70%", "from": 15188 },
+    { "say": "thousand degrees Celsius", "show": "5,200 °C", "from": 15188 },
+    { "say": "surface of the sun", "show": "5,500 °C", "from": 15188 },
+    { "say": "three million", "show": "3,000,000×", "from": 15188 },
+    { "say": "one millimeter", "show": "1 mm", "from": 15188 },
+    { "say": "hundred and seventy-one kilometers", "show": "6,371 km", "from": 16162 },
+    { "say": "center of the Earth", "show": "CENTER", "from": 16200 },
+    { "say": "no air", "show": "NO AIR", "from": 16692 },
+    { "say": "no heat", "show": "NO HEAT", "from": 16692 },
+    { "say": "twenty-eight thousand kilometers an hour", "show": "28,000+ km/h", "from": 16692 },
+    { "say": "thirty-eight minutes", "show": "38 min", "from": 16692 },
+    { "say": "billions of kilometers away", "show": "25 billion km", "from": 17391 },
+    { "say": "our own planet", "show": "6,371 km", "from": 17391 },
+    { "say": "New York to Berlin", "show": "6,385 km", "from": 17391 }
+  ]
+}

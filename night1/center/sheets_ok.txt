@@ -1,0 +1,1 @@
+2026-12-27T09:42:07-05:00 all 344 gate frames and a full half-size draft (one frame per second) reviewed against script_storyboard.md

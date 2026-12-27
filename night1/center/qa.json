@@ -1,0 +1,585 @@
+{
+  "entry": "night1/center/src/index.ts",
+  "composition": "Center",
+  "publicDir": "night1/center/public",
+  "timing": "night1/center/src/timing.json",
+  "storyboard": "night1/center/script_storyboard.md",
+  "every": 3,
+  "checks": [
+    {
+      "say": "thirteen thousand kilometers",
+      "show": "12,742 km",
+      "from": 0
+    },
+    {
+      "say": "very center of the Earth",
+      "show": "CENTER",
+      "from": 327
+    },
+    {
+      "say": "seventy-one",
+      "show": "6,371 km",
+      "from": 327
+    },
+    {
+      "say": "a hundred Everests",
+      "show": "×100+",
+      "from": 560
+    },
+    {
+      "say": "nearly as hot",
+      "show": "5,200 °C",
+      "from": 560
+    },
+    {
+      "say": "surface of the sun",
+      "show": "5,500 °C",
+      "from": 560
+    },
+    {
+      "say": "nothing at all",
+      "show": "0 kg",
+      "from": 560
+    },
+    {
+      "say": "twenty-five degrees",
+      "show": "+25 °C",
+      "from": 956
+    },
+    {
+      "say": "four kilometers",
+      "show": "4 km",
+      "from": 1280
+    },
+    {
+      "say": "Mponeng",
+      "show": "MPONENG",
+      "from": 1280
+    },
+    {
+      "say": "South Africa",
+      "show": "SOUTH AFRICA",
+      "from": 1280
+    },
+    {
+      "say": "sixty-six degrees",
+      "show": "66 °C",
+      "from": 1280
+    },
+    {
+      "say": "worked deeper than",
+      "show": "DEEPEST HUMANS EVER",
+      "from": 1280
+    },
+    {
+      "say": "eleven kilometers",
+      "show": "10.9 km",
+      "from": 1687
+    },
+    {
+      "say": "Mariana Trench",
+      "show": "MARIANA TRENCH",
+      "from": 1687
+    },
+    {
+      "say": "two kilometers",
+      "show": "2 km",
+      "from": 1687
+    },
+    {
+      "say": "twelve kilometers",
+      "show": "12.3 km",
+      "from": 1990
+    },
+    {
+      "say": "Superdeep Borehole",
+      "show": "12,262 m",
+      "from": 1990
+    },
+    {
+      "say": "about twenty years",
+      "show": "1989",
+      "from": 1990
+    },
+    {
+      "say": "dinner plate",
+      "show": "23 cm",
+      "from": 1990
+    },
+    {
+      "say": "a hundred degrees",
+      "show": "100 °C",
+      "from": 1990
+    },
+    {
+      "say": "hundred and eighty",
+      "show": "180 °C",
+      "from": 1990
+    },
+    {
+      "say": "left to go",
+      "show": "6,359 km",
+      "from": 2468
+    },
+    {
+      "say": "through the skin",
+      "show": "SKIN",
+      "from": 2468
+    },
+    {
+      "say": "fifth of one percent",
+      "show": "0.2%",
+      "from": 2468
+    },
+    {
+      "say": "nineteen oh nine",
+      "show": "1909",
+      "from": 3445
+    },
+    {
+      "say": "Andrija Mohorovicic",
+      "show": "ANDRIJA MOHOROVIČIĆ",
+      "from": 3445
+    },
+    {
+      "say": "too early",
+      "show": "EARLY",
+      "from": 3445
+    },
+    {
+      "say": "bottom of the crust",
+      "show": "BOTTOM OF THE CRUST",
+      "from": 3445
+    },
+    {
+      "say": "call it the Moho",
+      "show": "MOHO",
+      "from": 3445
+    },
+    {
+      "say": "nineteen sixty-one",
+      "show": "1961",
+      "from": 4084
+    },
+    {
+      "say": "floating ship",
+      "show": "3.6 km",
+      "from": 4084
+    },
+    {
+      "say": "hundred and eighty-three meters",
+      "show": "183 m",
+      "from": 4084
+    },
+    {
+      "say": "nobody has ever drilled",
+      "show": "NOBODY YET",
+      "from": 4500
+    },
+    {
+      "say": "thirty-five kilometers",
+      "show": "35 km",
+      "from": 4743
+    },
+    {
+      "say": "only about seven",
+      "show": "7 km",
+      "from": 4743
+    },
+    {
+      "say": "hit the mantle",
+      "show": "THE MANTLE",
+      "from": 4743
+    },
+    {
+      "say": "solid rock",
+      "show": "SOLID",
+      "from": 5025
+    },
+    {
+      "say": "few centimeters a year",
+      "show": "a few cm / year",
+      "from": 5025
+    },
+    {
+      "say": "hundred million years",
+      "show": "100 million years",
+      "from": 5025
+    },
+    {
+      "say": "eighty percent",
+      "show": "84%",
+      "from": 5025
+    },
+    {
+      "say": "About half",
+      "show": "~50%",
+      "from": 5742
+    },
+    {
+      "say": "left over",
+      "show": "LEFT OVER",
+      "from": 5742
+    },
+    {
+      "say": "four and a half billion years",
+      "show": "4.5 billion years",
+      "from": 5742
+    },
+    {
+      "say": "radioactive elements",
+      "show": "RADIOACTIVE ROCK",
+      "from": 5742
+    },
+    {
+      "say": "very long way to fall",
+      "show": "6,300 km",
+      "from": 6230
+    },
+    {
+      "say": "hundred and fifty kilometers",
+      "show": "150 KM",
+      "from": 6338
+    },
+    {
+      "say": "most diamonds are born",
+      "show": "WHERE DIAMONDS ARE BORN",
+      "from": 6338
+    },
+    {
+      "say": "thousand degrees",
+      "show": "1,000+ °C",
+      "from": 6499
+    },
+    {
+      "say": "through the crust",
+      "show": "CRUST",
+      "from": 6780
+    },
+    {
+      "say": "only goes up",
+      "show": "UP",
+      "from": 6780
+    },
+    {
+      "say": "the deep Earth",
+      "show": "FROM 150 KM DOWN",
+      "from": 6972
+    },
+    {
+      "say": "four hundred and ten kilometers",
+      "show": "410 KM",
+      "from": 7202
+    },
+    {
+      "say": "tighter crystals",
+      "show": "TIGHTER",
+      "from": 7202
+    },
+    {
+      "say": "transition zone",
+      "show": "TRANSITION ZONE",
+      "from": 7202
+    },
+    {
+      "say": "two thousand fourteen",
+      "show": "2014",
+      "from": 7202
+    },
+    {
+      "say": "Brazil",
+      "show": "BRAZIL",
+      "from": 7202
+    },
+    {
+      "say": "ringwoodite",
+      "show": "RINGWOODITE",
+      "from": 7202
+    },
+    {
+      "say": "one and a half percent",
+      "show": "1.5% WATER",
+      "from": 7202
+    },
+    {
+      "say": "its weight",
+      "show": "BY WEIGHT",
+      "from": 7202
+    },
+    {
+      "say": "every ocean on the surface",
+      "show": "ALL OCEANS",
+      "from": 8045
+    },
+    {
+      "say": "that for sure",
+      "show": "IF",
+      "from": 8252
+    },
+    {
+      "say": "six hundred and seventy kilometers",
+      "show": "670 KM",
+      "from": 8504
+    },
+    {
+      "say": "earthquakes ever recorded",
+      "show": "M7.9",
+      "from": 8504
+    },
+    {
+      "say": "Fiji",
+      "show": "FIJI",
+      "from": 8504
+    },
+    {
+      "say": "twenty eighteen",
+      "show": "2018",
+      "from": 8504
+    },
+    {
+      "say": "old, cold ocean floor",
+      "show": "OLD, COLD OCEAN FLOOR",
+      "from": 8909
+    },
+    {
+      "say": "all the way down",
+      "show": "CORE",
+      "from": 9109
+    },
+    {
+      "say": "lost seafloor",
+      "show": "LOST OCEAN",
+      "from": 9215
+    },
+    {
+      "say": "two thousand kilometers of hot",
+      "show": "2,200 km",
+      "from": 9351
+    },
+    {
+      "say": "under Africa",
+      "show": "AFRICA",
+      "from": 9675
+    },
+    {
+      "say": "under the Pacific",
+      "show": "PACIFIC",
+      "from": 9675
+    },
+    {
+      "say": "a thousand kilometers tall",
+      "show": "~1,000 km",
+      "from": 9675
+    },
+    {
+      "say": "more than a hundred times",
+      "show": "100+",
+      "from": 9675
+    },
+    {
+      "say": "Mount Everest",
+      "show": "EVERESTS",
+      "from": 9675
+    },
+    {
+      "say": "old ocean floor",
+      "show": "OLD OCEAN FLOOR",
+      "from": 9675
+    },
+    {
+      "say": "size of Mars",
+      "show": "MARS-SIZED",
+      "from": 9675
+    },
+    {
+      "say": "may have crashed",
+      "show": "HYPOTHESIS",
+      "from": 9675
+    },
+    {
+      "say": "got the moon",
+      "show": "MOON",
+      "from": 9675
+    },
+    {
+      "say": "left of that other planet",
+      "show": "HYPOTHESIS",
+      "from": 10686
+    },
+    {
+      "say": "called plumes",
+      "show": "PLUME",
+      "from": 10935
+    },
+    {
+      "say": "feeds Hawaii",
+      "show": "HAWAII",
+      "from": 10935
+    },
+    {
+      "say": "six thousand kilometers",
+      "show": "6,000 km",
+      "from": 11600
+    },
+    {
+      "say": "eighty million years",
+      "show": "80 million years",
+      "from": 11600
+    },
+    {
+      "say": "eight hundred and ninety kilometers",
+      "show": "2,890 km",
+      "from": 11944
+    },
+    {
+      "say": "liquid metal",
+      "show": "LIQUID IRON",
+      "from": 11944
+    },
+    {
+      "say": "more than two thousand kilometers",
+      "show": "2,260 km",
+      "from": 12220
+    },
+    {
+      "say": "thousands of degrees hot",
+      "show": "THOUSANDS OF °C",
+      "from": 12220
+    },
+    {
+      "say": "travel through liquids",
+      "show": "LIQUID",
+      "from": 12362
+    },
+    {
+      "say": "leaves a shadow",
+      "show": "SHADOW",
+      "from": 12600
+    },
+    {
+      "say": "makes electricity",
+      "show": "ELECTRICITY",
+      "from": 12657
+    },
+    {
+      "say": "helps shield us",
+      "show": "SHIELD",
+      "from": 12657
+    },
+    {
+      "say": "eighty thousand years",
+      "show": "780,000 years ago",
+      "from": 13332
+    },
+    {
+      "say": "pointed to Antarctica",
+      "show": "ANTARCTICA",
+      "from": 13332
+    },
+    {
+      "say": "gold ended up in the core",
+      "show": "in the core",
+      "from": 13910
+    },
+    {
+      "say": "four meters",
+      "show": "4 m",
+      "from": 13910
+    },
+    {
+      "say": "hundred and fifty kilometers",
+      "show": "5,150 km",
+      "from": 14641
+    },
+    {
+      "say": "nineteen thirty-six",
+      "show": "1936",
+      "from": 14791
+    },
+    {
+      "say": "Inge Lehmann",
+      "show": "Inge Lehmann",
+      "from": 14791
+    },
+    {
+      "say": "a solid ball",
+      "show": "SOLID",
+      "from": 14791
+    },
+    {
+      "say": "iron and nickel",
+      "show": "Ni",
+      "from": 15188
+    },
+    {
+      "say": "seventy percent",
+      "show": "70%",
+      "from": 15188
+    },
+    {
+      "say": "thousand degrees Celsius",
+      "show": "5,200 °C",
+      "from": 15188
+    },
+    {
+      "say": "surface of the sun",
+      "show": "5,500 °C",
+      "from": 15188
+    },
+    {
+      "say": "three million",
+      "show": "3,000,000×",
+      "from": 15188
+    },
+    {
+      "say": "one millimeter",
+      "show": "1 mm",
+      "from": 15188
+    },
+    {
+      "say": "hundred and seventy-one kilometers",
+      "show": "6,371 km",
+      "from": 16162
+    },
+    {
+      "say": "center of the Earth",
+      "show": "CENTER",
+      "from": 16200
+    },
+    {
+      "say": "no air",
+      "show": "NO AIR",
+      "from": 16692
+    },
+    {
+      "say": "no heat",
+      "show": "NO HEAT",
+      "from": 16692
+    },
+    {
+      "say": "twenty-eight thousand kilometers an hour",
+      "show": "28,000+ km/h",
+      "from": 16692
+    },
+    {
+      "say": "thirty-eight minutes",
+      "show": "38 min",
+      "from": 16692
+    },
+    {
+      "say": "billions of kilometers away",
+      "show": "25 billion km",
+      "from": 17391
+    },
+    {
+      "say": "our own planet",
+      "show": "6,371 km",
+      "from": 17391
+    },
+    {
+      "say": "New York to Berlin",
+      "show": "6,385 km",
+      "from": 17391
+    }
+  ]
+}

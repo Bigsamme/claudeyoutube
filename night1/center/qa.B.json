@@ -1,0 +1,27 @@
+{
+  "entry": "night1/center/src/B.entry.ts", "composition": "CenterB", "publicDir": "night1/center/public",
+  "timing": "night1/center/src/timing.json", "storyboard": "night1/center/script_storyboard.md", "every": 3, "range": [3445, 6338],
+  "checks": [
+    { "say": "nineteen oh nine", "show": "1909", "from": 3445 },
+    { "say": "Andrija Mohorovicic", "show": "ANDRIJA MOHOROVIČIĆ", "from": 3445 },
+    { "say": "too early", "show": "EARLY", "from": 3445 },
+    { "say": "bottom of the crust", "show": "BOTTOM OF THE CRUST", "from": 3445 },
+    { "say": "call it the Moho", "show": "MOHO", "from": 3445 },
+    { "say": "nineteen sixty-one", "show": "1961", "from": 4084 },
+    { "say": "floating ship", "show": "3.6 km", "from": 4084 },
+    { "say": "hundred and eighty-three meters", "show": "183 m", "from": 4084 },
+    { "say": "nobody has ever drilled", "show": "NOBODY YET", "from": 4500 },
+    { "say": "thirty-five kilometers", "show": "35 km", "from": 4743 },
+    { "say": "only about seven", "show": "7 km", "from": 4743 },
+    { "say": "hit the mantle", "show": "THE MANTLE", "from": 4743 },
+    { "say": "solid rock", "show": "SOLID", "from": 5025 },
+    { "say": "few centimeters a year", "show": "a few cm / year", "from": 5025 },
+    { "say": "hundred million years", "show": "100 million years", "from": 5025 },
+    { "say": "eighty percent", "show": "84%", "from": 5025 },
+    { "say": "About half", "show": "~50%", "from": 5742 },
+    { "say": "left over", "show": "LEFT OVER", "from": 5742 },
+    { "say": "four and a half billion years", "show": "4.5 billion years", "from": 5742 },
+    { "say": "radioactive elements", "show": "RADIOACTIVE ROCK", "from": 5742 },
+    { "say": "very long way to fall", "show": "6,300 km", "from": 6230 }
+  ]
+}

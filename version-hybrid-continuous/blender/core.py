@@ -362,12 +362,15 @@ class Stage:
         sc = self.sc = bpy.context.scene
         r = sc.render
         r.resolution_x, r.resolution_y, r.fps = W, H, 30
-        r.engine = "BLENDER_EEVEE_NEXT"
+        r.engine = "BLENDER_EEVEE" if bpy.app.version >= (5, 0) else "BLENDER_EEVEE_NEXT"  # renamed back in 5.0
         e = sc.eevee
         e.taa_render_samples = 40
         e.use_raytracing = True
         e.ray_tracing_options.resolution_scale = "2"
         e.use_shadows = True
+        r.image_settings.compression = 1
+        if hasattr(r, "compositor_device"):
+            r.compositor_device = os.environ.get("COMP_DEVICE", "GPU")
         sc.view_settings.view_transform = "Standard"
         sc.view_settings.look = "None"
         r.film_transparent = False
