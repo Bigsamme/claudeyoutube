@@ -1,1 +1,178 @@
-{ "entry": "night1/medsea/src/index.ts", "composition": "Medsea", "publicDir": "night1/medsea/public", "timing": "night1/medsea/src/timing.json", "storyboard": "night1/medsea/script_storyboard.md", "every": 3, "checks": [] }
+{
+ "entry": "night1/medsea/src/index.ts",
+ "composition": "Medsea",
+ "publicDir": "night1/medsea/public",
+ "timing": "night1/medsea/src/timing.json",
+ "storyboard": "night1/medsea/script_storyboard.md",
+ "every": 3,
+ "checks": [
+  {
+   "say": "mediterranean sea",
+   "show": "MEDITERRANEAN SEA"
+  },
+  {
+   "say": "two years",
+   "show": "2 YEARS"
+  },
+  {
+   "say": "one natural opening",
+   "show": "1 OPENING"
+  },
+  {
+   "say": "this gap",
+   "show": "STRAIT OF GIBRALTAR"
+  },
+  {
+   "say": "spain",
+   "show": "SPAIN"
+  },
+  {
+   "say": "morocco",
+   "show": "MOROCCO"
+  },
+  {
+   "say": "fourteen kilometers",
+   "show": "14 km"
+  },
+  {
+   "say": "six million years ago",
+   "show": "6 MILLION"
+  },
+  {
+   "say": "six million years ago",
+   "show": "YEARS AGO"
+  },
+  {
+   "say": "gap shut",
+   "show": "SHUT"
+  },
+  {
+   "say": "than its rivers",
+   "show": "GAINED"
+  },
+  {
+   "say": "water to the sun",
+   "show": "LOST"
+  },
+  {
+   "say": "seventy percent",
+   "show": "70%"
+  },
+  {
+   "say": "about a kilometer",
+   "show": "1 km"
+  },
+  {
+   "say": "ocean next door",
+   "show": "ATLANTIC",
+   "from": 1190
+  },
+  {
+   "say": "three eiffel towers",
+   "show": "3 EIFFEL TOWERS"
+  },
+  {
+   "say": "behind was salt",
+   "show": "SALT"
+  },
+  {
+   "say": "three kilometers",
+   "show": "3 km"
+  },
+  {
+   "say": "under the seafloor",
+   "show": "SEAFLOOR"
+  },
+  {
+   "say": "under the seafloor",
+   "show": "SALT"
+  },
+  {
+   "say": "a million cubic kilometers",
+   "show": "1,000,000 km³"
+  },
+  {
+   "say": "over the united states",
+   "show": "USA"
+  },
+  {
+   "say": "a hundred meters",
+   "show": "100 m"
+  },
+  {
+   "say": "five point three million years ago",
+   "show": "5.3 MILLION"
+  },
+  {
+   "say": "five point three million years ago",
+   "show": "YEARS AGO",
+   "from": 1800
+  },
+  {
+   "say": "more water came",
+   "show": "MORE WATER"
+  },
+  {
+   "say": "cut even deeper",
+   "show": "DEEPER CUT"
+  },
+  {
+   "say": "a hundred million cubic meters",
+   "show": "100,000,000 m³"
+  },
+  {
+   "say": "every second",
+   "show": "EVERY SECOND"
+  },
+  {
+   "say": "that's hundreds",
+   "show": "HUNDREDS"
+  },
+  {
+   "say": "amazon river",
+   "show": "AMAZON RIVER"
+  },
+  {
+   "say": "more than ten meters",
+   "show": "10+ m"
+  },
+  {
+   "say": "a single day",
+   "show": "IN ONE DAY"
+  },
+  {
+   "say": "every day",
+   "show": "DAY 3"
+  },
+  {
+   "say": "ninety percent",
+   "show": "90%"
+  },
+  {
+   "say": "under two years",
+   "show": "UNDER 2 YEARS"
+  },
+  {
+   "say": "near sicily",
+   "show": "SICILY"
+  },
+  {
+   "say": "three hundred ridges",
+   "show": "300+ RIDGES"
+  },
+  {
+   "say": "loses more water",
+   "show": "LOST",
+   "from": 3100
+  },
+  {
+   "say": "gets back",
+   "show": "GAINED"
+  },
+  {
+   "say": "just fourteen kilometers",
+   "show": "14 km",
+   "from": 3300
+  }
+ ]
+}

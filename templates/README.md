@@ -25,6 +25,19 @@ Import into a video, or copy the file if it needs changing. Sizes assume 1080x19
 | `Smoke.tsx` | Soft drifting texture over flat backdrops | `strength` |
 | `Grain.tsx` | Film grain, last layer | |
 | `math.ts` | `ramp`, `springAt`, `hit`, `hits`, seeded `rnd` | |
+| `cues.ts` | `makeCues(timing)`: `cue(scene, phrase)` / `cueEnd` = frame a phrase starts or ends, from `timing.json` | `timing` |
+| `Film.tsx` | `Film` (scenes, captions, QA stage in one wrapper), `Plate` (Blender clip with a drawn fallback), `CaptionShade` | `timing`, `scenes`, `over` |
+| `EarthCut.tsx` | True-scale section through the Earth, `depthR(km)` gives the radius of a depth | see file |
+| `JourneyGauge.tsx` | Side ruler that tracks a long journey (16:9) | see file |
+| `Person.tsx` | The traveller in the orange jacket, posable | see file |
+| `shorts/scene.tsx` | **Start here for a Short.** `Shot` (timed beat with cut, iris, slide or zoom entry), `T` (outlined pop-in text), `Chip`, `Dim` (measuring line), `Arrow`, `Sun`, `Steam`, `Man`, `Clip`, `wave` | `a`, `b`, `enter`; `x`, `y`, `at`, `out` |
+| `shorts/Tub.tsx` | Bathtub that fills or drains with tap, rain and heat, plus a tipping `Balance` | `level` 0..1, `tap`, `heat`, `rain` |
+| `shorts/crystal.tsx` | `Beam`/`Cluster` crystals, `Thermo`, `Facets` rock wall, `Cavern` section, `Finger`, `Bubbles`, `Motes`, `Flash` | `tone`, `seed`, `t` 0..1 |
+| `shorts/globe.tsx` | `Globe` with clouds and spreading rings, `aeqd` map projection + `coast` for real coastlines anywhere, `RingWipe`, `Rose`, `Stars`, `Man` | `yaw`, `pitch`, `rings`; view `c`, `k`, `rot` |
+| `shorts/volcano.tsx` | `Ash` column, `Mount`, `Palm`, `SeaLines`, `Dial` (brass gauge that can crack), `Sparks`, `PushUp`/`FlyIn` transitions | `f`, `ang`, `crack` |
+| `shorts/lake.tsx` | Lake cross-section (`Section`) by day, dusk or morning, `Cliff`, `Bottle`, `Bubbles`, `Puff`, `Mist`, `MistWipe`, `NightSky`, `Hut`, `Tree` | `look`, `t`, `gasTop` |
+| `shorts/atoms.tsx` | Atoms and neutrons (`Core`, `Neutron`, `Ball`), `Boulder`, rock `Layers`, `Gauge` tube, `Lens`, `Cross` | see file |
+| `shorts/AfricaMap.tsx` | Africa zooming to Cameroon with a pin (change the outline and pin for another country) | `zoom`, `pin`, `lit` |
 
 ## blender/ (4.2, EEVEE Next)
 
@@ -36,6 +49,10 @@ Import into a video, or copy the file if it needs changing. Sizes assume 1080x19
 | `kit.py` | Product-style builds: softbox lighting, depth-of-field camera, gears, plates, turned and lofted shapes, metal/enamel materials (EEVEE or Cycles) | `setup(engine, samples, look, exposure, transparent)`, `animate(update, total)`; env `PREVIEW=0.5` for quick drafts |
 | `extras.py` | `struts`, `box`, `merge` (fast meshes), `fog` (haze by distance), `bloom` for Blender 4.x and 5.0 | see the top of the file |
 | `shots/` | Whole finished EEVEE shots, ready to restage: `lift_cage` (falling mine cage, two angles), `mine_tunnel` (thermal heat, then racing frost), `microbe` (glowing bacterium, uranium grain, particles), `cutaway_planets` (Mars with a cut wedge, Europa) | env `OUT`, `FRAMES`, `TOTAL`, `SPP`, `PREVIEW`; cue frames are listed at the top of each file |
+| `sets/cavelib.py` | Crystal cave, dry, white-lit or flooded, with walking cavers | `Cave(look)`, `level(z)`, `view(...)` |
+| `sets/kraklib.py` | Volcano island: sky, sea with shock ring, gullied cone, ash clouds, flying rocks, shock dome | see the top of the file |
+| `sets/world.py` | Crater lake with a valley, trees, houses, soft gas clouds (`Puffs`) and a gas `River`, day or night | `world(day)` |
+| `sets/gorgelib.py` + `medlib.py` | Banded cliffs and a rushing white-water torrent; `medlib.Land` needs terrain made by `night1/medsea/blender/gen.mjs` | see the top of each file |
 
 On light backdrops, glow, rings and the hero light wash out to white. Use lit objects and shadow there instead, and raise `env_power` to about 3.
 

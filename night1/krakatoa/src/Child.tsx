@@ -47,7 +47,7 @@ const Inner: React.FC = () => {
       <AbsoluteFill style={{ scale: `${1.02 + 0.03 * hit(f, ACT, 9)}` }}><Plate name="child" fallback="linear-gradient(#33508A,#F2A07A 40%,#FFC67A 59%,#1D5E80 60%)" style={{ filter: GRADE }} /></AbsoluteFill>
       <T x={540} y={330} size={270} at={12} out={SEA + 2} color="#FFFFFF" edge="#4A2A4A" w={18} font={serif}>{yr}</T>
       <Ghost f={f} />
-      {f >= NAME - 3 && f < CHILD + 2 ? <AbsoluteFill style={{ clipPath: `inset(0px ${(1 - w) * 1000 + 40}px 0px 0px)` }}>
+      {f >= NAME - 3 && f < CHILD + 2 ? <AbsoluteFill style={{ clipPath: `inset(0px ${(1 - w) * 800 + 40}px 0px 0px)` }}>
         <T x={540} y={270} size={225} out={CHILD - 5} color="#FFFFFF" edge="#4A2A4A" w={18} font={serif}>ANAK</T><T x={540} y={470} size={178} out={CHILD - 5} color="#FFFFFF" edge="#4A2A4A" w={18} font={serif}>KRAKATOA</T>
       </AbsoluteFill> : null}
       <T x={540} y={330} size={104} at={CHILD + 6} out={ACT - 24} color="#FFFFFF" edge="#4A2A4A" w={15}>KRAKATOA 1883</T>

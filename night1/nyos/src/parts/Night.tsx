@@ -63,8 +63,8 @@ export const Night: React.FC = () => {
   const dark = (k: number) => ramp(f, killed + k * 10 - 4, killed + k * 10 + 18, (t) => t);
   return (
     <AbsoluteFill style={{ background: "#0A1C38" }}>
-      {f < lake + 10 ? <><Plate name="burst" fallback="linear-gradient(#10264a 0%, #37659a 38%, #cfe2f7 44%, #274d7c 56%, #0a1c38 100%)" style={{ translate: `0 ${-up * 700}px` }} /><CaptionShade strength={0.35} color="4,14,34" /></> : null}
-      {f > lake - 6 && f < flood + 12 ? <><Full><g transform={`translate(0 ${(1 - up) * 1960}) translate(540 1900) scale(${1 + 0.0007 * (f - lake)}) translate(-540 -1900)`}><Valley f={f} dark={dark} /></g></Full><CaptionShade strength={0.5} color="4,14,34" /></> : null}
+      {f < lake + 10 ? <><Plate name="burst" fallback="linear-gradient(#10264a 0%, #37659a 38%, #cfe2f7 44%, #274d7c 56%, #0a1c38 100%)" style={{ translate: `0 ${-up * 700}px`, filter: "brightness(1.12) contrast(1.12)" }} /><CaptionShade strength={0.35} color="4,14,34" /></> : null}
+      {f > lake - 6 && f < flood + 12 ? <><Full><g transform={`translate(0 ${(1 - up) * 1960}) translate(540 1900) scale(${1 + 0.0007 * (f - lake)}) translate(-540 -1900)`}><Valley f={f} dark={dark} /></g>{up < 1 ? <Mist id="seam" pts={new Array(22).fill(0).map((_, i): [number, number, number, number] => [((i * 197) % 1200) - 60, (1 - up) * 1960 - 310 + rnd(`se${i}`) * 90, 330, 1])} flat={0.75} color="#C9DAF0" /> : null}</Full><CaptionShade strength={0.5} color="4,14,34" /></> : null}
       {f >= killed ? <><Big y={190} text={n.toLocaleString("en-US")} at={killed} out={flood + 8} size={230} /><Big y={430} text="PEOPLE" at={killed + 4} out={flood + 8} size={96} /></> : null}
       {f >= flood - 3 ? <Flood f={f} at={flood - 1} x1={c("wasn't") + 1} x2={c("flood") + 1} out={220} /> : null}
     </AbsoluteFill>

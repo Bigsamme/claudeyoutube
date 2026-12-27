@@ -78,8 +78,8 @@ export const Trigger: React.FC = () => {
             </div>
           ) : null}
         </>
-      ) : <><Sequence from={cut} layout="none"><Plate name="burst" offset={36} fallback="linear-gradient(#10264a, #cfe2f7 44%, #0a1c38)" style={{ scale: `${1.12 + 0.002 * (f - cut)}` }} /></Sequence><CaptionShade strength={0.35} color="4,14,34" /></>}
-      {f >= cut - 4 && f < cut + 8 ? <AbsoluteFill style={{ background: "#fff", opacity: f < cut ? (f - cut + 4) / 4 : 1 - (f - cut) / 8 }} /> : null}
+      ) : <><Sequence from={cut} layout="none"><Plate name="burst" offset={36} fallback="linear-gradient(#10264a, #cfe2f7 44%, #0a1c38)" style={{ filter: "brightness(1.12) contrast(1.12)", scale: `${1.12 + 0.002 * (f - cut)}` }} /></Sequence><CaptionShade strength={0.35} color="4,14,34" /></>}
+      {f >= cut - 4 && f < cut + 8 ? <AbsoluteFill style={{ background: "#fff", opacity: 0.8 * (f < cut ? (f - cut + 4) / 4 : 1 - (f - cut) / 8) }} /> : null}
     </AbsoluteFill>
   );
 };

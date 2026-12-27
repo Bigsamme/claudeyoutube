@@ -1,1 +1,35 @@
-{ "entry": "night1/naica/src/index.ts", "composition": "Naica", "publicDir": "night1/naica/public", "timing": "night1/naica/src/timing.json", "storyboard": "night1/naica/script_storyboard.md", "every": 3, "checks": [] }
+{
+  "entry": "night1/naica/src/index.ts", "composition": "Naica", "publicDir": "night1/naica/public", "timing": "night1/naica/src/timing.json", "storyboard": "night1/naica/script_storyboard.md", "every": 3,
+  "checks": [
+    { "say": "cave of crystals", "show": "CAVE OF CRYSTALS" },
+    { "say": "three hundred meters", "show": "300 m" },
+    { "say": "naica mexico", "show": "NAICA, MEXICO" },
+    { "say": "over eleven meters", "show": "11.4 m" },
+    { "say": "city bus", "show": "CITY BUS" },
+    { "say": "they're soft", "show": "SOFT!" },
+    { "say": "made of selenite", "show": "SELENITE" },
+    { "say": "kind of gypsum", "show": "a kind of gypsum" },
+    { "say": "inside drywall", "show": "DRYWALL" },
+    { "say": "heat and", "show": "HEAT" },
+    { "say": "and time", "show": "TIME" },
+    { "say": "there's magma", "show": "MAGMA" },
+    { "say": "fifty-eight degrees celsius", "show": "58 °C" },
+    { "say": "one mineral", "show": "ANHYDRITE" },
+    { "say": "gypsum slowly grows", "show": "GYPSUM" },
+    { "say": "hundreds of thousands of years", "show": "400,000 years" },
+    { "say": "half a million years", "show": "500,000 years" },
+    { "say": "when they started", "show": "500,000 years ago" },
+    { "say": "didn't exist yet", "show": "300,000 years ago" },
+    { "say": "at the silver", "show": "SILVER" },
+    { "say": "and lead", "show": "LEAD" },
+    { "say": "year two thousand", "show": "2000" },
+    { "say": "up to fifty-eight degrees", "show": "58 °C" },
+    { "say": "over ninety percent", "show": "90%+ humidity" },
+    { "say": "about ten minutes", "show": "10 minutes" },
+    { "say": "packed with ice", "show": "ICE" },
+    { "say": "less than an hour", "show": "< 60 minutes" },
+    { "say": "go in at all", "show": "CLOSED" },
+    { "say": "pumps went off", "show": "OFF" },
+    { "say": "by twenty seventeen", "show": "2017" }
+  ]
+}
