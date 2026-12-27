@@ -1,0 +1,21 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# Render queue state and logs
+render-queue/
+__pycache__/
+
+# Showcase intermediates
+showcase/public/*.png
+showcase/frames/
+showcase/public/films/
+
+# GPS film intermediates (rebuilt by gps/scripts)
+gps/frames/
+public/gps/
+public/voiceover/gps_narration.wav
