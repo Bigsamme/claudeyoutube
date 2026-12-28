@@ -23,8 +23,8 @@ const chunk = (WORDS: Word[]): Chunk[] => {
   return out;
 };
 
-/** Shorts captions, 1-3 words at a time, spoken word highlighted. words: {t: text, s/e: start/end film frame}. Sits in the reserved caption band (SafeZone.tsx) unless `top` (px) overrides it. */
-export const Captions: React.FC<{ words: Word[]; top?: number; size?: number; accent?: string }> = ({ words, top, size = 92, accent = "#FFD43B" }) => {
+/** Shorts captions, 1-3 words at a time, spoken word highlighted. words: {t: text, s/e: start/end film frame}. Sits in the reserved caption band (SafeZone.tsx) unless `top` (px) overrides it; `box` {left, width} (px) then keeps it inside a platform safe area. */
+export const Captions: React.FC<{ words: Word[]; top?: number; size?: number; accent?: string; box?: { left: number; width: number } }> = ({ words, top, size = 92, accent = "#FFD43B", box = { left: 60, width: 960 } }) => {
   const f = useCurrentFrame();
   const CHUNKS = useMemo(() => chunk(words), [words]);
   const c = CHUNKS.find((k, i) => f >= k.s - 2 && f < Math.max(k.e + 6, (CHUNKS[i + 1]?.s ?? Infinity) - 2) && f < k.e + 20);
@@ -43,5 +43,5 @@ export const Captions: React.FC<{ words: Word[]; top?: number; size?: number; ac
       })}
     </div>
   );
-  return top === undefined ? <CaptionBand>{body}</CaptionBand> : <div data-qa="caption" style={{ position: "absolute", left: 60, right: 60, top }}>{body}</div>;
+  return top === undefined ? <CaptionBand>{body}</CaptionBand> : <div data-qa="caption" style={{ position: "absolute", ...box, top }}>{body}</div>;
 };

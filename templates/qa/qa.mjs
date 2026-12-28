@@ -3,6 +3,7 @@
 // qa.json: { "entry", "composition", "publicDir", "timing", "storyboard", "every": 5, "checks": [{ "say": "sixty-two metres", "show": "12,262 m", "from": 0 }] }
 //   timing: JSON with words [{t, s, e}] (text, start and end film frame) and cuts {scene: frame}. from: ignore words before this frame.
 //   A check passes when `show` is on screen, fully counted up, by the frame `say` finishes being spoken.
+//   safe: [x0, y0, x1, y1, captionTop] px: platform safe area. All text must stay inside it, and only captions may go below captionTop (replaces the bottom band).
 //   range: [from, to] film frames: test only a part while building. A part never writes pass.json, so it can never be uploaded.
 // Tests a frame every `every` seconds, after each cut and at each check: flat empty pictures (unbuilt scenes), clipped text, overlapping text, anything but captions
 // in the caption band, captions outside it, contrast against the real background, counters that trail the voice.
@@ -32,7 +33,7 @@ const base = { serveUrl, puppeteerInstance: browser, chromiumOptions: { gl: "ang
 const comp = await selectComposition({ ...base, id: cfg.composition, inputProps: {} });
 fps = comp.fps;
 const { width: W, height: H, durationInFrames: total } = comp;
-const bandTop = H - Math.round(H * (H > W ? 0.18 : 0.12)); // same numbers as SafeZone.tsx
+const safe = cfg.safe, bandTop = safe?.[4] ?? H - Math.round(H * (H > W ? 0.18 : 0.12)); // same numbers as SafeZone.tsx
 
 const marks = new Map();
 const [lo, hi] = cfg.range ?? [0, total];
@@ -73,6 +74,7 @@ frames.forEach((frame, n) => {
   boxes.forEach((b, i) => {
     const name = `"${b.text.trim().slice(0, 40)}"`;
     if (b.x < 4 || b.y < 4 || b.x + b.w > W - 4 || b.y + b.h > H - 4) flag(frame, "clipped", name);
+    if (safe && (b.x < safe[0] - 1 || b.y < safe[1] - 1 || b.x + b.w > safe[2] + 1 || b.y + b.h > safe[3] + 1)) flag(frame, "outside safe area", `${name} ${[b.x, b.y, b.x + b.w, b.y + b.h].map(Math.round)}`);
     if (!b.caption && b.y + b.h > bandTop) flag(frame, "in caption band", name);
     if (b.caption && b.y < bandTop) flag(frame, "caption outside band", name);
     for (const c of boxes.slice(i + 1)) {

@@ -7,9 +7,9 @@ import { QaStage } from "./SafeZone";
 /**
  * Whole film from a timing.json: one component per scene key in timing.cuts, each in its own Sequence (useCurrentFrame starts at 0 in every scene),
  * captions on top, wrapped for the QA gate. Missing scenes show as grey, so parts of a film can be built and tested alone.
- * over: drawn above the scenes on the film clock (gauges, grain). captionAccent: highlight colour. captionSize: px.
+ * over: drawn above the scenes on the film clock (gauges, grain). captionAccent: highlight colour. captionSize: px. captionBox: {left, width, top} px, to keep captions inside a platform safe area instead of the bottom band (set "safe" in qa.json too).
  */
-export const Film: React.FC<{ timing: Timing; scenes: Record<string, React.FC>; over?: React.ReactNode; captionSize?: number; captionAccent?: string }> = ({ timing, scenes, over, captionSize, captionAccent }) => {
+export const Film: React.FC<{ timing: Timing; scenes: Record<string, React.FC>; over?: React.ReactNode; captionSize?: number; captionAccent?: string; captionBox?: { left: number; width: number; top: number } }> = ({ timing, scenes, over, captionSize, captionAccent, captionBox }) => {
   const { width, height } = useVideoConfig();
   const keys = Object.keys(timing.cuts).filter((k) => k !== "end");
   return (
@@ -21,7 +21,7 @@ export const Film: React.FC<{ timing: Timing; scenes: Record<string, React.FC>; 
           return S && to > from ? <Sequence key={k} name={k} from={from} durationInFrames={to - from} premountFor={45}><S /></Sequence> : null;
         })}
         {over}
-        <Captions words={timing.words} size={captionSize ?? (height > width ? 92 : 60)} accent={captionAccent} />
+        <Captions words={timing.words} size={captionSize ?? (height > width ? 92 : 60)} accent={captionAccent} top={captionBox?.top} box={captionBox} />
       </AbsoluteFill>
     </QaStage>
   );
