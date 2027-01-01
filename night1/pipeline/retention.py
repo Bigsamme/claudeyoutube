@@ -15,7 +15,7 @@ read = lambda f: json.loads(Path(f).read_text(encoding="utf8"))
 
 
 def pull():
-    f = OUT / f"strata_live_{datetime.datetime.now():%Y-%m-%d_%H%M}.json"; r = subprocess.run([sys.executable, str(OUT / "pull_details.py"), str(f)], cwd=ROOT, capture_output=True, text=True, encoding="utf8", errors="replace", timeout=240)
+    f = OUT / f"strata_live_{datetime.datetime.now():%Y-%m-%d_%H%M}.json"; r = subprocess.run([sys.executable, str(ROOT / "scripts/pull_details.py"), str(f)], cwd=ROOT, capture_output=True, text=True, encoding="utf8", errors="replace", timeout=240)
     if r.returncode or not f.exists(): sys.exit("STOPPED: no fresh numbers. " + (r.stderr.strip().splitlines() or ["unknown reason"])[-1][:200])
     print(f"fetched {f.relative_to(ROOT).as_posix()}")
 
