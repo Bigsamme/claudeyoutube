@@ -4,7 +4,7 @@
 # Frames: %LOCALAPPDATA%/night1-frames/SLUG/NAME. Log: night1/SLUG/plates.log
 cd "$(dirname "$0")/../.." || exit 1
 B=${BLENDER:-/c/Program Files/Blender Foundation/Blender 5.0/blender.exe}; S=$1; shift
-FR=$(cygpath -m "$LOCALAPPDATA")/night1-frames/$S; LOG=night1/$S/plates.log; mkdir -p "night1/$S/public/plates"; bad=0
+FR=$(cygpath -m "$LOCALAPPDATA")/night1-frames/$S; LOG=night1/$S/plates.log; export STRATA_FILM=night1/$S; mkdir -p "night1/$S/public/plates"; bad=0
 for a in "$@"; do
   s=${a%=*}; n=${a#*=}; t0=$SECONDS; mkdir -p "$FR/$s"
   for try in 1 2; do

@@ -20,7 +20,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 sys.path[:0] = [str(Path(__file__).resolve().parents[2] / "scripts"), str(Path(__file__).resolve().parent)]
-import batch, continuity, engage, fetch_archival_media as archive, hook_lab, narrators, niches, pacing_audit, post_comments, roles, thumbnail, thumbnail_art, upload_youtube as up
+import batch, continuity, engage, fetch_3d_asset as assets3d, fetch_archival_media as archive, hook_lab, narrators, niches, pacing_audit, post_comments, roles, thumbnail, thumbnail_art, upload_youtube as up
 from batch import B, ROOT, die, rows, sh
 
 LOCK, LOG, PAUSE = B / "auto.lock", B / "auto_log.jsonl", B / "PAUSE"
@@ -78,7 +78,7 @@ def new(slug, tag=None):
     shutil.copy(src / "index.ts", d / "src/index.ts")
     n = f"night1/{slug}"
     (d / "qa.json").write_text(json.dumps({"entry": f"{n}/src/index.ts", "composition": comp, "publicDir": f"{n}/public", "timing": f"{n}/src/timing.json", "storyboard": f"{n}/script_storyboard.md", "every": 3, "checks": []}, indent=2), encoding="utf8")
-    (d / "video.json").write_text(json.dumps({"title": "", **({"niche": f"NICHE_{want}"} if want else {}), **({"length": size} if size else {}), "gap": 0.45, "pause": 0.3, "lead": 0, "tail": 36, "loop": 14, "narrator": narrators.AUTOMATIC}), encoding="utf8")
+    (d / "video.json").write_text(json.dumps({"title": "", **({"niche": f"NICHE_{want}"} if want else {}), **({"length": size} if size else {}), "gap": 0.45, "pause": 0.3, "lead": 0, "tail": 14, "loop": 14, "narrator": narrators.AUTOMATIC}), encoding="utf8")
     print(f"claimed. Made {n} (composition {comp})." + (f" Length test, {size}: {niches.LENGTHS[size][0]} to {niches.LENGTHS[size][1]} s." if size else "") + " Next: script.txt, hook, beats.txt, voice.")
 
 
@@ -225,7 +225,8 @@ def check(slug):
         if not any(letters(c["who"]) in letters(str(q.get("show", ""))) for q in cfg["checks"]): die(f'qa.json needs a check that "{c["who"]}" is on screen when their words end')
     if others and "synthetic voices" not in text.lower(): die('with quotes the description says: "Animated reconstruction with synthetic voices. The quotes are real words from the sources."')
     if wrong := archive.problems(slug): die("real photos and clips: " + "; ".join(wrong))
-    m["description"] = archive.with_credits(slug, text)  # the credit of every real picture on screen, from real.json
+    if wrong := assets3d.problems(slug): die("3D models: " + "; ".join(wrong))
+    m["description"] = assets3d.with_credits(slug, archive.with_credits(slug, text))  # the credit of every real picture (real.json) and 3D model (assets_3d.json)
     if len(m["description"].encode()) > 4900: die("the description is over 4,900 bytes with the credits of the real pictures: shorten the text")
     ok = d / "sheets_ok.txt"
     if not ok.exists() or ok.stat().st_mtime < changed(slug): die("the contact sheets have not been looked at since the last change")
@@ -258,6 +259,7 @@ def release(slug):
         path, problem, text = thumbnail.check(out)
         if problem: die(f"no usable thumbnail ({problem}); not uploaded")
         if thumbnail.blank_opening(out): die(f"blank opening: {thumbnail.blank_opening(out)}")
+        row["narrator"] = narrators.of(json.loads((slug_ok(slug) / "video.json").read_text(encoding="utf8")))["key"]
         hook = opening(slug); row |= ({"niche": f"NICHE_{n}"} if (n := niche_of(slug)) else {}) | ({"length": size} if (size := json.loads((slug_ok(slug) / "video.json").read_text(encoding="utf8")).get("length")) else {}) | {"hook": hook["spoken_line"], "hook_score": hook["score"], "audit": audit(slug, out, log)["status"]}
         base = [sys.executable, "scripts/upload_youtube.py", "--file", out]
         send = base + ["--qa", qa, "--title", m["title"], "--description", m["description"], "--tags", ",".join(m["tags"]), "--noon-midnight"]

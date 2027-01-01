@@ -78,6 +78,12 @@ def after(r, counts, hours=48):
     k = (goal - a[0]) / (b[0] - a[0]); return {"views": round(a[1] + k * (b[1] - a[1])), "likes": round(a[2] + k * (b[2] - a[2]))}
 
 
+def narrator(r):
+    """who reads this video: from the log, for older ones from the film's own video.json"""
+    f = ROOT / "night1" / str(r.get("slug")) / "video.json"
+    return r.get("narrator") or (json.loads(f.read_text(encoding="utf8")).get("narrator") if f.exists() else None) or "todd"
+
+
 def report():
     vids, counts = made(), rows(COUNTS); n = upcoming()
     print(f"Blast-style test: {len(vids)} of {len(ORDER)} videos made. " + (f"Next: [NICHE_{n}] {NAMES[n]}" if n else "All 12 are made."))
@@ -90,6 +96,11 @@ def report():
         mine = [(r, after(r, counts)) for r in long if r["length"] == k]; v = sorted(a["views"] for _, a in mine if a)
         print(f"\n{k} ({lo} to {hi} s): {len(mine)} of {sum(p[1] == k for p in PLAN)}" + (f", after 48 h {sum(v) / len(v):,.0f} views on average, {v[0]:,} to {v[-1]:,}" if v else ""))
         for r, a in mine: print(f"   [NICHE_{number(r['niche'])}] {r.get('duration', 0):.0f} s  {r['title']}: " + (f"{a['views']:,} views, {a['likes']} likes after 48 h" if a else "no 48-hour count yet"))
+    by = {}
+    for r in vids + long: by.setdefault(narrator(r), []).append(after(r, counts))
+    if len(by) > 1:
+        print("\nBy narrator (later videos meet a bigger channel, and the topics differ: a hint, no proof)")
+        for k, got in by.items(): v = sorted(a["views"] for a in got if a); print(f"   {k}: {len(got)} videos" + (f", after 48 h {sum(v) / len(v):,.0f} views on average, {v[0]:,} to {v[-1]:,} ({len(v)} measured)" if v else ", no 48-hour count yet"))
 
 
 if __name__ == "__main__":

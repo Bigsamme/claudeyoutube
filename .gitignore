@@ -49,3 +49,10 @@ tracker/data/
 
 # Painted Earth cache (templates/blender/earth_bake.py rebuilds it)
 templates/blender/earth_cache/
+
+# Downloaded 3D models and skies (scripts/fetch_3d_asset.py fetches them again; manifest.json stays tracked)
+assets/blender/characters/*
+assets/blender/animations/*
+assets/blender/props/*
+assets/blender/hdris/*
+!assets/blender/*/.gitkeep

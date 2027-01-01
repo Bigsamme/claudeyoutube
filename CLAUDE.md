@@ -128,6 +128,11 @@ Worked example: `night1/example/` (never upload it). Storyboards with the old th
 
 **No raw plastic in Blender.** New rock, ground and metal start from `templates/blender/lookdev.py` (`use()`, then `terrain`, `scatter`, `edges` and the `SC_` materials), not from a plain `pbr` colour. After a Blender update run its `-- check` first. No add-ons, and no code or node groups copied from GPL projects (`out/staging/blender_upgrade/vendor_manifest.md`).
 
+**Ready-made 3D models before hand-built ones** (from 1 January 2027, tested side by side in `out/staging/old_vs_new/`). For furniture, plants, rocks, tools and spacecraft look first at `python scripts/fetch_3d_asset.py list` and `search` (Poly Haven CC0, NASA) and load them with `templates/blender/assets.py`: close up they look far better than shapes built in Python. Sizes are true metres, licences and credits are checked before an upload.
+
+- **Real skies (`hdri`) are a tool, not the default.** At full strength they washed out both test shots. Keep the scene's own sun, start at a strength of 0.1 to 0.3, and use one only if a test frame beats the built sky.
+- **No people or hands built from simple shapes in close-up.** Show them from behind, small or as a silhouette, as a drawn figure, or in a real photo.
+
 ## 9. Thumbnails: made to be clicked (every StrataCurious video)
 
 The user's rule since 29 December 2026, after a dark film frame that only repeated the title: a thumbnail is a visual promise plus a question left open. It must say **one clear idea in under a second at phone size**, and it works **with** the title, never as a copy of it.
@@ -190,7 +195,7 @@ The user's order: better Shorts, more ways to make them for different situations
 
 2. **The first ten seconds decide.** Nearly all viewers who leave do it there. A second picture within 3.6 s, at least three beats in the first 10 s, and no line that only gives a name, a size, a date or a place: such lines stand at the steepest early loss of every film measured so far.
 3. **Something turns at least every 12 s:** a new act, a label, a *but*, *so* or question.
-4. **End on the answer, on the thing the film began with.** No extra line after it. `"loop": 14` in `video.json` then makes the Short run into itself.
+4. **End on the answer, on the thing the film began with.** No extra line after it. `"loop": 14` in `video.json` then makes the Short run into itself. Keep `"tail"` at 14 as well: the flight back starts as the last word ends. Shorter, and the answer flies away while it is still being said.
 5. **These are hints (WARN), not a machine.** The dry run shows them (`night1/pipeline/engage.py`). They come from few films: never bend a true or clear sentence for them.
 6. **Learn from every film.** `python night1/pipeline/retention.py --pull` lays YouTube's audience curve over the words, two to three days after publishing. When the numbers disagree with a rule here, tell the user and change the rule.
 7. **Satellite pictures** come only from `scripts/fetch_map.py` (NASA, and Sentinel-2 cloudless 2016 by EOX under CC BY 4.0; its later years forbid commercial use).

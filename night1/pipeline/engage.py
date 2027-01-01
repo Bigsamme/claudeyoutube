@@ -12,7 +12,7 @@ FIRST, OPENING, TURN, SAME, LONG = 3.6, 3, 12.0, 6, 90.0  # seconds the first pi
 TURNS = re.compile(r"(^|[.?!]\s+)(but|so|instead|because|except|only|then|now|no,|not|until|suddenly|nobody|here's|and yet|yet|still)\b|\?", re.I)
 
 PLATE = re.compile(r"^(this is (?!not\b|a simulation\b|how\b|why\b|what\b|where\b)[^.]*|it'?s called|its name is|it'?s about [\w -]+ (wide|deep|long|tall|high)|(january|february|march|april|may|june|july|august|september|october|november|december)\b[^.]{0,40}\.?$|in (nineteen|eighteen|seventeen|twenty|1\d|20)[\w -]*\.?$|an? [\w ]+ called )", re.I)  # a name, size, date or place and nothing else
-EXTRA = re.compile(r"^(and (it'?s|he'?s|she'?s|they'?re|nobody|no one|that'?s|to this day)|to this day|today,? it'?s|so next time)\b", re.I)
+EXTRA = re.compile(r"^(and (it'?s|he'?s|she'?s|they'?re|nobody|no one|that'?s|to this day)|to this day|today,? it'?s|so next time|and that'?s (how|why)|which (means|proves|shows) that)\b", re.I)
 
 
 def said(b):

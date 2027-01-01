@@ -14,7 +14,7 @@ A paid-for explainer (think top science channels), not a slide deck. Per beat: a
 - One act is one world with one light and one camera (`CLAUDE.md` section 8, Continuity; worked example `night1/example/`). Transitions between beats: move the camera, morph, wipe or match-cut one thing into the next. Comparisons stand in the scene as ghosts, rulers and outlines, not on a card. Do not just fade cards in and out, and do not clear to an empty frame. The first frame of every scene must already show a full picture.
 - Text on screen is short (1-4 words or a number with its unit), large (min 34 px at 1080p; headline numbers 90-180), and specific. No sentences: the captions carry the words. One text layer per beat, the captions or one label: the storyboard's Text layer column says which. No filler labels, no "Fig. 1", no lorem.
 - Colour follows the scene's "look" row. No default dark charcoal. Use `makeTheme` or a solid chip/`Panel` behind text on busy pictures: contrast must be at least 3:1 against what is really behind it.
-- People: use `Person` (the traveller in the orange jacket) so the film has one hero.
+- People: use `Person` (the traveller in the orange jacket) so the film has one hero. In Blender no close-up people or hands made of simple shapes: from behind, small, as a silhouette, or a real photo.
 
 ## Tools
 

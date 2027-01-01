@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "assets": {
+    "clear_sky": {
+      "path": "assets/blender/hdris/kloppenheim_06_puresky_2k.exr",
+      "category": "hdri",
+      "source": "polyhaven",
+      "author": "Greg Zaal, Jarod Guest",
+      "license": "CC0",
+      "source_url": "https://polyhaven.com/a/kloppenheim_06_puresky",
+      "attribution_text": "clear_sky (CC0)",
+      "forward_axis": "+Y",
+      "tags": [
+        "low contrast",
+        "natural light",
+        "nature",
+        "outdoor",
+        "partly cloudy",
+        "pure skies",
+        "skies",
+        "sunrise-sunset"
+      ]
+    },
+    "overcast_sky": {
+      "path": "assets/blender/hdris/kloofendal_overcast_puresky_2k.exr",
+      "category": "hdri",
+      "source": "polyhaven",
+      "author": "Greg Zaal",
+      "license": "CC0",
+      "source_url": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+      "attribution_text": "overcast_sky (CC0)",
+      "forward_axis": "+Y",
+      "tags": [
+        "low contrast",
+        "morning-afternoon",
+        "natural light",
+        "nature",
+        "outdoor",
+        "overcast",
+        "pure skies",
+        "skies"
+      ]
+    },
+    "sunset_sky": {
+      "path": "assets/blender/hdris/belfast_sunset_puresky_2k.exr",
+      "category": "hdri",
+      "source": "polyhaven",
+      "author": "Greg Zaal, Dimitrios Savva, Jarod Guest",
+      "license": "CC0",
+      "source_url": "https://polyhaven.com/a/belfast_sunset_puresky",
+      "attribution_text": "sunset_sky (CC0)",
+      "forward_axis": "+Y",
+      "tags": [
+        "low contrast",
+        "natural light",
+        "nature",
+        "outdoor",
+        "partly cloudy",
+        "pure skies",
+        "skies",
+        "sunrise-sunset"
+      ]
+    },
+    "night_sky": {
+      "path": "assets/blender/hdris/qwantani_night_puresky_2k.exr",
+      "category": "hdri",
+      "source": "polyhaven",
+      "author": "Greg Zaal, Jarod Guest",
+      "license": "CC0",
+      "source_url": "https://polyhaven.com/a/qwantani_night_puresky",
+      "attribution_text": "night_sky (CC0)",
+      "forward_axis": "+Y",
+      "tags": [
+        "clear",
+        "low contrast",
+        "natural light",
+        "nature",
+        "night",
+        "outdoor",
+        "pure skies",
+        "skies"
+      ]
+    },
+    "studio_soft": {
+      "path": "assets/blender/hdris/studio_small_09_2k.exr",
+      "category": "hdri",
+      "source": "polyhaven",
+      "author": "Sergej Majboroda",
+      "license": "CC0",
+      "source_url": "https://polyhaven.com/a/studio_small_09",
+      "attribution_text": "studio_soft (CC0)",
+      "forward_axis": "+Y",
+      "tags": [
+        "artificial light",
+        "indoor",
+        "infinity",
+        "lamp",
+        "medium contrast",
+        "photo",
+        "softbox",
+        "studio",
+        "umbrella",
+        "urban"
+      ]
+    },
+    "potted_plant_01": {
+      "path": "assets/blender/props/potted_plant_01/potted_plant_01_1k.gltf",
+      "category": "prop",
+      "source": "polyhaven",
+      "author": "Rico Cilliers",
+      "license": "CC0",
+      "source_url": "https://polyhaven.com/a/potted_plant_01",
+      "attribution_text": "potted_plant_01 (CC0)",
+      "forward_axis": "+Y",
+      "tags": [
+        "decorative",
+        "green",
+        "leaf",
+        "medium",
+        "nature",
+        "plant",
+        "plants",
+        "pot",
+        "potplant",
+        "potted plants",
+        "terracotta",
+        "vase"
+      ],
+      "default_height_m": 0.45
+    },
+    "greenchair_01": {
+      "path": "assets/blender/props/GreenChair_01/GreenChair_01_1k.gltf",
+      "category": "prop",
+      "source": "polyhaven",
+      "author": "Kirill Sannikov",
+      "license": "CC0",
+      "source_url": "https://polyhaven.com/a/GreenChair_01",
+      "attribution_text": "greenchair_01 (CC0)",
+      "forward_axis": "+Y",
+      "tags": [
+        "chair",
+        "decorative",
+        "fabric",
+        "furniture",
+        "gothic",
+        "seating",
+        "vintage",
+        "wood"
+      ],
+      "default_height_m": 0.95
+    },
+    "boulder_01": {
+      "path": "assets/blender/props/boulder_01/boulder_01_1k.gltf",
+      "category": "prop",
+      "source": "polyhaven",
+      "author": "Rico Cilliers",
+      "license": "CC0",
+      "source_url": "https://polyhaven.com/a/boulder_01",
+      "attribution_text": "boulder_01 (CC0)",
+      "forward_axis": "+Y",
+      "tags": [
+        "boulder",
+        "cliff",
+        "collection: verdant_trail",
+        "formation",
+        "geology",
+        "landscape",
+        "lichen",
+        "nature",
+        "rock",
+        "rock face",
+        "rocks",
+        "weathered"
+      ],
+      "default_length_m": 2.0
+    },
+    "wooden_crate_01": {
+      "path": "assets/blender/props/wooden_crate_01/wooden_crate_01_1k.gltf",
+      "category": "prop",
+      "source": "polyhaven",
+      "author": "James Ray Cock",
+      "license": "CC0",
+      "source_url": "https://polyhaven.com/a/wooden_crate_01",
+      "attribution_text": "wooden_crate_01 (CC0)",
+      "forward_axis": "+Y",
+      "tags": [
+        "antique",
+        "box",
+        "chest",
+        "collection: smugglers_cove",
+        "colonial",
+        "commercial",
+        "container",
+        "containers",
+        "crate",
+        "fancy",
+        "farmhouse",
+        "maritime",
+        "old",
+        "prop",
+        "vintage",
+        "wood",
+        "wooden"
+      ],
+      "default_height_m": 0.6
+    },
+    "nasa_astronaut": {
+      "path": "assets/blender/props/Astronaut.glb",
+      "category": "prop",
+      "source": "nasa",
+      "author": "NASA",
+      "license": "Public Domain",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D Models/Astronaut/Astronaut.glb",
+      "attribution_text": "nasa_astronaut (Public Domain)",
+      "forward_axis": "+Y",
+      "tags": [
+        "nasa",
+        "space"
+      ],
+      "default_height_m": 1.9
+    },
+    "lunar_module": {
+      "path": "assets/blender/props/Apollo Lunar Module.glb",
+      "category": "prop",
+      "source": "nasa",
+      "author": "NASA",
+      "license": "Public Domain",
+      "source_url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D Models/Apollo Lunar Module/Apollo Lunar Module.glb",
+      "attribution_text": "lunar_module (Public Domain)",
+      "forward_axis": "+Y",
+      "tags": [
+        "nasa",
+        "space"
+      ],
+      "default_height_m": 7.0
+    }
+  }
+}
