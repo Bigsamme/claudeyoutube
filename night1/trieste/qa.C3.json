@@ -1,0 +1,49 @@
+{
+  "entry": "night1/trieste/src/index_C.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    15575,
+    17428
+  ],
+  "checks": [
+    {
+      "say": "walked on the moon",
+      "show": "12 ON THE MOON",
+      "from": 15575
+    },
+    {
+      "say": "the bottom of the sea",
+      "show": "2 AT THE BOTTOM",
+      "from": 15575
+    },
+    {
+      "say": "It took fifty-two years",
+      "show": "52 YEARS",
+      "from": 15575
+    },
+    {
+      "say": "only twenty-seven people",
+      "show": "27 PEOPLE",
+      "from": 15575
+    },
+    {
+      "say": "They found plastic",
+      "show": "PLASTIC",
+      "from": 15575
+    },
+    {
+      "say": "one thousandth of one percent",
+      "show": "0.001 %",
+      "from": 15575
+    },
+    {
+      "say": "we've seen a patch about",
+      "show": "ALL WE HAVE SEEN",
+      "from": 15575
+    }
+  ]
+}

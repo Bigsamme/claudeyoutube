@@ -1,0 +1,58 @@
+{
+ "map_manhattan": {
+  "file": "map/manhattan/0.jpg",
+  "src": "maps/manhattan.json",
+  "kind": "map",
+  "size": [
+   2048,
+   2048
+  ],
+  "badge": "EOX, NASA",
+  "filename": "0.jpg",
+  "source_url": "https://cloudless.eox.at",
+  "creator/agency": "EOX, NASA",
+  "license": "CC BY 4.0",
+  "attribution_text": "Satellite pictures: Sentinel-2 cloudless by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0, colours adjusted; far views NASA EOSDIS GIBS: https://cloudless.eox.at",
+  "title": "Satellite pictures of the place",
+  "about": "Satellite pictures of the place",
+  "date": "",
+  "sha256": "fd94ce42e82ce6a36d51fc5e10db475ee3f69ddba5e58a52e2a4ef98adb16dcb"
+ },
+ "terrain_manhattan": {
+  "file": "../blender/terrain/manhattan/color.jpg",
+  "src": "blender/terrain/manhattan",
+  "kind": "map",
+  "size": [
+   2048,
+   2048
+  ],
+  "badge": "NASA, USGS, NOAA",
+  "filename": "color.jpg",
+  "source_url": "https://registry.opendata.aws/terrain-tiles/",
+  "creator/agency": "NASA, USGS, NOAA",
+  "license": "Attribution",
+  "attribution_text": "Relief: Terrain Tiles by Mapzen on AWS (SRTM, GMTED2010 and ETOPO1 courtesy of NASA, USGS and NOAA): https://registry.opendata.aws/terrain-tiles/",
+  "title": "The real relief of the place",
+  "about": "The real relief of the place",
+  "date": "",
+  "sha256": "e14539e1371ae2aa9d02c0397d377812ce7ae955fc8c5e7f30482d866bc859a6"
+ },
+ "star": {
+  "file": "real/star.jpg",
+  "kind": "photo",
+  "size": [
+   2080,
+   2600
+  ],
+  "badge": "F. Walter and NASA, Hubble",
+  "filename": "1997neutronstar-cbb1e7.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1997NeutronStar.jpg",
+  "creator/agency": "F. Walter (State University of New York at Stony Brook) and NASA",
+  "license": "Public domain",
+  "attribution_text": "Photo: \"1997NeutronStar\" by F. Walter (State University of New York at Stony Brook) and NASA, public domain, cropped, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:1997NeutronStar.jpg",
+  "title": "1997NeutronStar",
+  "about": "",
+  "date": "1997-09-24",
+  "sha256": "98e766d8d0312539de0d6b31af2dcee4dc2ad760273f3fb5815fd6883ad2474b"
+ }
+}

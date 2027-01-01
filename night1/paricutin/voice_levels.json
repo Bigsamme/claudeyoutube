@@ -1,0 +1,16 @@
+{
+ "target_lufs": -14.0,
+ "most_dbtp": -1.0,
+ "clips": [
+  {
+   "clip": "take1",
+   "voice": "narrator",
+   "from_s": 0.0,
+   "seconds": 76.17,
+   "lufs": -13.99,
+   "dbtp": -1.37,
+   "raw_lufs": -21.03,
+   "raw_dbtp": -1.49
+  }
+ ]
+}

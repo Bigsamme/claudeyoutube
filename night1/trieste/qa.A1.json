@@ -1,0 +1,39 @@
+{
+  "entry": "night1/trieste/src/index_A.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    1135,
+    2632
+  ],
+  "checks": [
+    {
+      "say": "full of gasoline",
+      "show": "GASOLINE",
+      "from": 1135
+    },
+    {
+      "say": "hundred and thirty thousand liters",
+      "show": "130,000 LITERS",
+      "from": 1135
+    },
+    {
+      "say": "thirteen centimeters",
+      "show": "12.7 cm OF STEEL",
+      "from": 1135
+    },
+    {
+      "say": "a CD is wide",
+      "show": "CD: 12 cm",
+      "from": 1135
+    },
+    {
+      "say": "held in by magnets",
+      "show": "MAGNET ON",
+      "from": 1135
+    }
+  ]
+}

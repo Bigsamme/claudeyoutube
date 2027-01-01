@@ -1,0 +1,848 @@
+{
+ "schema": 2,
+ "film": "neutron",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "total": 2224,
+ "timed_by": "voice",
+ "declared": true,
+ "sequences": [
+  {
+   "scene": "hook",
+   "act": "hook",
+   "from": 0,
+   "to": 290,
+   "method": "scene_3d",
+   "beats": [
+    "hook-1",
+    "hook-2",
+    "hook-3",
+    "hook-4"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "scale",
+   "act": "scale",
+   "from": 290,
+   "to": 589,
+   "method": "cutaway",
+   "beats": [
+    "scale-1",
+    "scale-2",
+    "scale-3"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "pan",
+    "frames": 10,
+    "anchor": "star_skin",
+    "axis": "pan_right"
+   }
+  },
+  {
+   "scene": "heart",
+   "act": "origin",
+   "from": 589,
+   "to": 843,
+   "method": "cutaway",
+   "beats": [
+    "heart-1",
+    "heart-2",
+    "heart-3"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "sugar_cube",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "gravity",
+   "act": "gravity",
+   "from": 843,
+   "to": 1085,
+   "method": "versus",
+   "beats": [
+    "gravity-1",
+    "gravity-2",
+    "gravity-3"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "crushed_atoms",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "guess",
+   "act": "guess",
+   "from": 1085,
+   "to": 1153,
+   "method": "scene_3d",
+   "beats": [
+    "guess-1"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "star_coin",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "tear",
+   "act": "tear",
+   "from": 1153,
+   "to": 1532,
+   "method": "scene_3d",
+   "beats": [
+    "tear-1",
+    "tear-2",
+    "tear-3",
+    "tear-4",
+    "tear-5"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "towers_below",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "photo",
+   "act": "proof",
+   "from": 1532,
+   "to": 1755,
+   "method": "real_picture",
+   "beats": [
+    "photo-1",
+    "photo-2"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "crash",
+   "act": "crash",
+   "from": 1755,
+   "to": 2015,
+   "method": "scene_3d",
+   "beats": [
+    "crash-1",
+    "crash-2",
+    "crash-3",
+    "crash-4"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "real_dot",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "payoff",
+   "act": "payoff",
+   "from": 2015,
+   "to": 2224,
+   "method": "scene_3d",
+   "beats": [
+    "payoff-1",
+    "payoff-2",
+    "payoff-3"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "gold_cloud",
+    "axis": "zoom_out"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "id": "hook-1",
+   "scene": "hook",
+   "from": 0,
+   "to": 67,
+   "start_s": 0.0,
+   "end_s": 2.23,
+   "duration_s": 2.23,
+   "say": "This ball outweighs the Sun.",
+   "visual": "the glowing ball hangs over the lit island, its light on the rivers",
+   "text": {
+    "layer": "label",
+    "show": [
+     "HEAVIER THAN THE SUN"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "star_over_city",
+    "exit_anchor": "star_over_city",
+    "media_mode": "blender_3d"
+   },
+   "enters": "opening"
+  },
+  {
+   "id": "hook-2",
+   "scene": "hook",
+   "from": 67,
+   "to": 135,
+   "start_s": 2.23,
+   "end_s": 4.5,
+   "duration_s": 2.27,
+   "say": "And it would fit right over Manhattan.",
+   "visual": "the camera backs off and rises: ball and island side by side, a ruler on each",
+   "text": {
+    "layer": "label",
+    "show": [
+     "STAR: 12 MILES",
+     "MANHATTAN: 13 MILES"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "star_over_city",
+    "exit_anchor": "island_length",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-3",
+   "scene": "hook",
+   "from": 135,
+   "to": 195,
+   "start_s": 4.5,
+   "end_s": 6.5,
+   "duration_s": 2.0,
+   "say": "So what happens if we park it there?",
+   "visual": "down over the harbour towards the towers, the ball becomes the sky",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "island_length",
+    "exit_anchor": "towers_below",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-4",
+   "scene": "hook",
+   "from": 195,
+   "to": 290,
+   "start_s": 6.5,
+   "end_s": 9.73,
+   "duration_s": 3.23,
+   "say": "This is a simulation, but stars like this are real.",
+   "visual": "low over the roofs, looking up at its mottled skin",
+   "text": {
+    "layer": "label",
+    "show": [
+     "SIMULATION"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "towers_below",
+    "exit_anchor": "star_skin",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "scale-1",
+   "scene": "scale",
+   "from": 290,
+   "to": 405,
+   "start_s": 9.73,
+   "end_s": 13.5,
+   "duration_s": 3.77,
+   "say": "At highway speed, you could drive across one in about twelve minutes.",
+   "visual": "a road round the ball's edge, a small red car drives over it, a clock runs with it",
+   "text": {
+    "layer": "label",
+    "show": [
+     "12 MINUTES ACROSS"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "pan_right",
+    "entry_anchor": "star_skin",
+    "exit_anchor": "far_edge",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "pan"
+  },
+  {
+   "id": "scale-2",
+   "scene": "scale",
+   "from": 405,
+   "to": 498,
+   "start_s": 13.5,
+   "end_s": 16.6,
+   "duration_s": 3.1,
+   "say": "Yet it's as heavy as half a million Earths.",
+   "visual": "back: the ball sits on one pan of a giant balance, Earths pour onto the other until the beam is level",
+   "text": {
+    "layer": "label",
+    "show": [
+     "500,000 EARTHS"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "far_edge",
+    "exit_anchor": "earth_pile",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "scale-3",
+   "scene": "scale",
+   "from": 498,
+   "to": 589,
+   "start_s": 16.6,
+   "end_s": 19.87,
+   "duration_s": 3.27,
+   "say": "A single sugar cube of it weighs as much as a mountain.",
+   "visual": "a cube the size of a sugar lump on a small balance, a whole mountain on the other side, and it holds",
+   "text": {
+    "layer": "label",
+    "show": [
+     "ONE SUGAR CUBE"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "earth_pile",
+    "exit_anchor": "sugar_cube",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "heart-1",
+   "scene": "heart",
+   "from": 589,
+   "to": 696,
+   "start_s": 19.87,
+   "end_s": 23.2,
+   "duration_s": 3.33,
+   "say": "How? Because this was once the heart of a giant star.",
+   "visual": "a giant star cut open, a white heart beating in the middle",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "origin",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "sugar_cube",
+    "exit_anchor": "star_heart",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "heart-2",
+   "scene": "heart",
+   "from": 696,
+   "to": 781,
+   "start_s": 23.2,
+   "end_s": 26.03,
+   "duration_s": 2.83,
+   "say": "Then the fuel ran out, and the heart fell in on itself,",
+   "visual": "the glow dies, the layers rush inwards and the heart shrinks to a hard blue ball",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "origin",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "star_heart",
+    "exit_anchor": "shrunken_heart",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "heart-3",
+   "scene": "heart",
+   "from": 781,
+   "to": 843,
+   "start_s": 26.03,
+   "end_s": 28.27,
+   "duration_s": 2.23,
+   "say": "until even its atoms were crushed.",
+   "visual": "inside the ball: atoms with wide empty shells are pressed flat until only packed grains are left",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "origin",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "shrunken_heart",
+    "exit_anchor": "crushed_atoms",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "gravity-1",
+   "scene": "gravity",
+   "from": 843,
+   "to": 905,
+   "start_s": 28.27,
+   "end_s": 30.17,
+   "duration_s": 1.9,
+   "say": "So what does that do to gravity?",
+   "visual": "the crushed grains become the ground of the star; above it the Earth's lawn, a person holds a coin on each",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "gravity",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "crushed_atoms",
+    "exit_anchor": "two_worlds",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "gravity-2",
+   "scene": "gravity",
+   "from": 905,
+   "to": 1024,
+   "start_s": 30.17,
+   "end_s": 34.13,
+   "duration_s": 3.97,
+   "say": "On Earth, a coin dropped from your waist lands at ten miles an hour.",
+   "visual": "the coin falls to the grass and bounces",
+   "text": {
+    "layer": "label",
+    "show": [
+     "10 MPH"
+    ]
+   },
+   "continuity": {
+    "act": "gravity",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "two_worlds",
+    "exit_anchor": "earth_coin",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "gravity-3",
+   "scene": "gravity",
+   "from": 1024,
+   "to": 1085,
+   "start_s": 34.13,
+   "end_s": 36.33,
+   "duration_s": 2.2,
+   "say": "Here, it hits at more than three million.",
+   "visual": "the same coin is a streak, then a white flash",
+   "text": {
+    "layer": "label",
+    "show": [
+     "3,000,000+ MPH"
+    ]
+   },
+   "continuity": {
+    "act": "gravity",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "earth_coin",
+    "exit_anchor": "star_coin",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "guess-1",
+   "scene": "guess",
+   "from": 1085,
+   "to": 1153,
+   "start_s": 36.33,
+   "end_s": 38.57,
+   "duration_s": 2.23,
+   "say": "So surely, this thing would flatten New York.",
+   "visual": "the ball comes down on the towers, the streets turn white under it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "guess",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "star_coin",
+    "exit_anchor": "towers_below",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "tear-1",
+   "scene": "tear",
+   "from": 1153,
+   "to": 1244,
+   "start_s": 38.57,
+   "end_s": 41.47,
+   "duration_s": 2.9,
+   "say": "But it never gets the chance. Watch what happens on the way in.",
+   "visual": "back out: the whole Earth, still in one piece, a bright point high above it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "tear",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "towers_below",
+    "exit_anchor": "whole_earth",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "tear-2",
+   "scene": "tear",
+   "from": 1244,
+   "to": 1306,
+   "start_s": 41.47,
+   "end_s": 43.53,
+   "duration_s": 2.07,
+   "say": "It's still farther away than the Moon,",
+   "visual": "the Moon's path lies between them, the star is outside it",
+   "text": {
+    "layer": "label",
+    "show": [
+     "FARTHER THAN THE MOON"
+    ]
+   },
+   "continuity": {
+    "act": "tear",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "whole_earth",
+    "exit_anchor": "moon_path",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "tear-3",
+   "scene": "tear",
+   "from": 1306,
+   "to": 1445,
+   "start_s": 43.53,
+   "end_s": 48.17,
+   "duration_s": 4.63,
+   "say": "and already it pulls so much harder on the near side of the Earth than on the far side,",
+   "visual": "closer to the Earth: the near side swells towards the star",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "tear",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "moon_path",
+    "exit_anchor": "near_side",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "tear-4",
+   "scene": "tear",
+   "from": 1445,
+   "to": 1499,
+   "start_s": 48.17,
+   "end_s": 49.97,
+   "duration_s": 1.8,
+   "say": "that the whole planet stretches,",
+   "visual": "the globe is drawn out like an egg, cracks glow, the crust lifts off in plates",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "tear",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "near_side",
+    "exit_anchor": "breaking_earth",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "tear-5",
+   "scene": "tear",
+   "from": 1499,
+   "to": 1532,
+   "start_s": 49.97,
+   "end_s": 51.47,
+   "duration_s": 1.5,
+   "say": "and comes apart.",
+   "visual": "the pieces stream towards the star",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "tear",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "breaking_earth",
+    "exit_anchor": "breaking_earth",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "photo-1",
+   "scene": "photo",
+   "from": 1532,
+   "to": 1670,
+   "start_s": 51.47,
+   "end_s": 55.67,
+   "duration_s": 4.2,
+   "say": "This tiny dot is a real one, photographed by the Hubble telescope.",
+   "visual": "the real Hubble photo, closer and closer to one white dot",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "proof",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "real_dot",
+    "exit_anchor": "real_dot",
+    "media_mode": "archival_plate"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "photo-2",
+   "scene": "photo",
+   "from": 1670,
+   "to": 1755,
+   "start_s": 55.67,
+   "end_s": 58.9,
+   "duration_s": 3.23,
+   "say": "Luckily, it's hundreds of light-years away.",
+   "visual": "back out, the dot is lost among the stars",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "proof",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "real_dot",
+    "exit_anchor": "real_dot",
+    "media_mode": "archival_plate"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "crash-1",
+   "scene": "crash",
+   "from": 1755,
+   "to": 1810,
+   "start_s": 58.9,
+   "end_s": 60.33,
+   "duration_s": 1.43,
+   "say": "But here's the strange part.",
+   "visual": "one dot becomes two balls that circle each other",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "crash",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "real_dot",
+    "exit_anchor": "star_pair",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "crash-2",
+   "scene": "crash",
+   "from": 1810,
+   "to": 1901,
+   "start_s": 60.33,
+   "end_s": 63.37,
+   "duration_s": 3.03,
+   "say": "Sometimes, two of these stars crash into each other.",
+   "visual": "they spiral in and touch, a white flash",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "crash",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "star_pair",
+    "exit_anchor": "flash_point",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "crash-3",
+   "scene": "crash",
+   "from": 1901,
+   "to": 1976,
+   "start_s": 63.37,
+   "end_s": 65.87,
+   "duration_s": 2.5,
+   "say": "And in the wreck, new atoms are forged.",
+   "visual": "a shell of glowing wreckage opens, its sparks turn to gold",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "crash",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "flash_point",
+    "exit_anchor": "gold_cloud",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "crash-4",
+   "scene": "crash",
+   "from": 1976,
+   "to": 2015,
+   "start_s": 65.87,
+   "end_s": 67.33,
+   "duration_s": 1.47,
+   "say": "Atoms like gold.",
+   "visual": "gold grains sail past the lens",
+   "text": {
+    "layer": "label",
+    "show": [
+     "GOLD"
+    ]
+   },
+   "continuity": {
+    "act": "crash",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "gold_cloud",
+    "exit_anchor": "gold_cloud",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "payoff-1",
+   "scene": "payoff",
+   "from": 2015,
+   "to": 2108,
+   "start_s": 67.33,
+   "end_s": 70.27,
+   "duration_s": 2.93,
+   "say": "So no, this star will never park over Manhattan.",
+   "visual": "the empty sky over the lit island",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "gold_cloud",
+    "exit_anchor": "empty_sky",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "payoff-2",
+   "scene": "payoff",
+   "from": 2108,
+   "to": 2177,
+   "start_s": 70.27,
+   "end_s": 72.57,
+   "duration_s": 2.3,
+   "say": "But pieces of one are probably already there.",
+   "visual": "a gold ring stands on a ledge in front of the city, light runs round it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "empty_sky",
+    "exit_anchor": "gold_ring",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "payoff-3",
+   "scene": "payoff",
+   "from": 2177,
+   "to": 2224,
+   "start_s": 72.57,
+   "end_s": 74.13,
+   "duration_s": 1.57,
+   "say": "In the wedding rings.",
+   "visual": "the camera goes through the ring, and in the ring hangs the ball: the first picture",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "gold_ring",
+    "exit_anchor": "star_over_city",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  }
+ ],
+ "loop": 14
+}

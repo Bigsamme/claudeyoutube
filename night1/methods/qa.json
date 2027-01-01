@@ -1,0 +1,31 @@
+{
+  "entry": "night1/methods/src/index.ts",
+  "composition": "Methods",
+  "publicDir": "night1/methods/public",
+  "timing": "night1/methods/src/timing.json",
+  "storyboard": "night1/methods/script_storyboard.md",
+  "every": 2,
+  "hook": "DOWN HERE?",
+  "checks": [
+    {
+      "say": "beside it is lava.",
+      "show": "LAVA"
+    },
+    {
+      "say": "a million years.",
+      "show": "EXPECTED"
+    },
+    {
+      "say": "needed one day.",
+      "show": "REAL: 1 DAY"
+    },
+    {
+      "say": "Eiffel Tower.",
+      "show": "1 YEAR: 336 m"
+    },
+    {
+      "say": "in the lava.",
+      "show": "REAL PHOTO, 2026"
+    }
+  ]
+}

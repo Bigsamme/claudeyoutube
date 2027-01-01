@@ -1,0 +1,711 @@
+{
+ "schema": 2,
+ "film": "derinkuyu",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "total": 2365,
+ "timed_by": "voice",
+ "declared": true,
+ "sequences": [
+  {
+   "scene": "hook",
+   "act": "hook",
+   "from": 0,
+   "to": 80,
+   "method": "scene_3d",
+   "beats": [
+    "hook-1"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "wall",
+   "act": "discovery",
+   "from": 80,
+   "to": 421,
+   "method": "scene_3d",
+   "beats": [
+    "wall-1",
+    "wall-2",
+    "wall-3",
+    "wall-4"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "basement_wall",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "depth",
+   "act": "scale",
+   "from": 421,
+   "to": 698,
+   "method": "scene_3d",
+   "beats": [
+    "depth-1",
+    "depth-2",
+    "depth-3"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "pan",
+    "frames": 10,
+    "anchor": "stairs_down",
+    "axis": "pan_left"
+   }
+  },
+  {
+   "scene": "rooms",
+   "act": "life",
+   "from": 698,
+   "to": 1044,
+   "method": "scene_3d",
+   "beats": [
+    "rooms-1",
+    "rooms-2",
+    "rooms-3",
+    "rooms-4"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "whole_city",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "raid",
+   "act": "mechanism",
+   "from": 1044,
+   "to": 1656,
+   "method": "scene_3d",
+   "beats": [
+    "raid-1",
+    "raid-2",
+    "raid-3",
+    "raid-4",
+    "raid-5",
+    "raid-6",
+    "raid-7"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "full_city",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "air",
+   "act": "payoff",
+   "from": 1656,
+   "to": 2365,
+   "method": "scene_3d",
+   "beats": [
+    "air-1",
+    "air-2",
+    "air-3",
+    "air-4",
+    "air-5",
+    "air-6"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "id": "hook-1",
+   "scene": "hook",
+   "from": 0,
+   "to": 80,
+   "start_s": 0.0,
+   "end_s": 2.93,
+   "duration_s": 2.93,
+   "say": "This basement wall is hiding a city.",
+   "visual": "the house on top and the glowing city under it fill the frame; the camera pushes into the basement and its left wall",
+   "text": {
+    "layer": "label",
+    "show": [
+     "UNDER THIS HOUSE"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_city",
+    "exit_anchor": "basement_wall",
+    "media_mode": "blender_3d"
+   },
+   "enters": "opening"
+  },
+  {
+   "id": "wall-1",
+   "scene": "wall",
+   "from": 80,
+   "to": 203,
+   "start_s": 2.93,
+   "end_s": 6.77,
+   "duration_s": 3.83,
+   "say": "In nineteen sixty-three, a man in Turkey is fixing up his house",
+   "visual": "a man in shirt sleeves swings a sledgehammer at the basement wall",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "discovery",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "basement_wall",
+    "exit_anchor": "basement_wall",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "wall-2",
+   "scene": "wall",
+   "from": 203,
+   "to": 250,
+   "start_s": 6.77,
+   "end_s": 8.33,
+   "duration_s": 1.57,
+   "say": "when he knocks right through it.",
+   "visual": "the wall bursts, stones fall, his bulb throws light into the dark",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "discovery",
+    "camera_axis": "pan_left",
+    "entry_anchor": "basement_wall",
+    "exit_anchor": "dark_room",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "wall-3",
+   "scene": "wall",
+   "from": 250,
+   "to": 334,
+   "start_s": 8.33,
+   "end_s": 11.13,
+   "duration_s": 2.8,
+   "say": "Behind the wall is a room he has never seen.",
+   "visual": "the light reaches a carved room with niches",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "discovery",
+    "camera_axis": "pan_left",
+    "entry_anchor": "dark_room",
+    "exit_anchor": "second_room",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "wall-4",
+   "scene": "wall",
+   "from": 334,
+   "to": 421,
+   "start_s": 11.13,
+   "end_s": 14.33,
+   "duration_s": 3.2,
+   "say": "Behind that room, another one. And another.",
+   "visual": "the next room and the next, always darker, a stairway goes down",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "discovery",
+    "camera_axis": "pan_left",
+    "entry_anchor": "second_room",
+    "exit_anchor": "stairs_down",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "depth-1",
+   "scene": "depth",
+   "from": 421,
+   "to": 539,
+   "start_s": 14.33,
+   "end_s": 17.97,
+   "duration_s": 3.63,
+   "say": "So people start digging. The tunnels go down, and down again,",
+   "visual": "down the first stairs, the lamps come on level by level",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "stairs_down",
+    "exit_anchor": "middle_levels",
+    "media_mode": "blender_3d"
+   },
+   "enters": "pan"
+  },
+  {
+   "id": "depth-2",
+   "scene": "depth",
+   "from": 539,
+   "to": 577,
+   "start_s": 17.97,
+   "end_s": 19.23,
+   "duration_s": 1.27,
+   "say": "for eighteen levels.",
+   "visual": "on down to the lowest hall",
+   "text": {
+    "layer": "label",
+    "show": [
+     "18 LEVELS"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "middle_levels",
+    "exit_anchor": "lowest_hall",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "depth-3",
+   "scene": "depth",
+   "from": 577,
+   "to": 698,
+   "start_s": 19.23,
+   "end_s": 23.5,
+   "duration_s": 4.27,
+   "say": "Lower the Statue of Liberty in here, and little more than her torch would stick out.",
+   "visual": "the camera rises back until everything is in sight; the statue stands as a ghost in the hill, only torch and arm above the house roofs",
+   "text": {
+    "layer": "label",
+    "show": [
+     "280 FEET DEEP"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "lowest_hall",
+    "exit_anchor": "whole_city",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rooms-1",
+   "scene": "rooms",
+   "from": 698,
+   "to": 827,
+   "start_s": 23.5,
+   "end_s": 27.57,
+   "duration_s": 4.07,
+   "say": "But this is no cave. Somebody cut every single room by hand.",
+   "visual": "a chisel cuts the last corner of a room, chips fall",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "life",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_city",
+    "exit_anchor": "chisel_wall",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "rooms-2",
+   "scene": "rooms",
+   "from": 827,
+   "to": 892,
+   "start_s": 27.57,
+   "end_s": 29.73,
+   "duration_s": 2.17,
+   "say": "Kitchens. Stables full of animals.",
+   "visual": "past a woman at a clay oven, smoke in the vent, to sheep and a cow at a stone trough",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "life",
+    "camera_axis": "pan_right",
+    "entry_anchor": "chisel_wall",
+    "exit_anchor": "stable",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rooms-3",
+   "scene": "rooms",
+   "from": 892,
+   "to": 950,
+   "start_s": 29.73,
+   "end_s": 31.67,
+   "duration_s": 1.93,
+   "say": "Wine presses. Even churches.",
+   "visual": "past a man treading grapes, the juice runs into the vat, to a vaulted hall with a cross cut in the rock",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "life",
+    "camera_axis": "pan_right",
+    "entry_anchor": "stable",
+    "exit_anchor": "church",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rooms-4",
+   "scene": "rooms",
+   "from": 950,
+   "to": 1044,
+   "start_s": 31.67,
+   "end_s": 35.2,
+   "duration_s": 3.53,
+   "say": "There was space for up to twenty thousand people.",
+   "visual": "the camera pulls back: room beside room, level under level, full of people",
+   "text": {
+    "layer": "label",
+    "show": [
+     "UP TO 20,000 PEOPLE"
+    ]
+   },
+   "continuity": {
+    "act": "life",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "church",
+    "exit_anchor": "full_city",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "raid-1",
+   "scene": "raid",
+   "from": 1044,
+   "to": 1144,
+   "start_s": 35.2,
+   "end_s": 38.13,
+   "duration_s": 2.93,
+   "say": "Who builds a whole city where the sun never shines?",
+   "visual": "the lit city shrinks under a dark, empty plain; then dust on the horizon",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "full_city",
+    "exit_anchor": "empty_plain",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "raid-2",
+   "scene": "raid",
+   "from": 1144,
+   "to": 1268,
+   "start_s": 38.13,
+   "end_s": 42.27,
+   "duration_s": 4.13,
+   "say": "People who were being hunted. For centuries, armies kept raiding this land.",
+   "visual": "a line of riders with torches rises out of the dust",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "empty_plain",
+    "exit_anchor": "riders",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "raid-3",
+   "scene": "raid",
+   "from": 1268,
+   "to": 1388,
+   "start_s": 42.27,
+   "end_s": 46.27,
+   "duration_s": 4.0,
+   "say": "So when the riders came, entire villages vanished into the ground.",
+   "visual": "families with sheep and bundles run to a hole in the ground and climb down; the plain is empty",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "pan_right",
+    "entry_anchor": "riders",
+    "exit_anchor": "hole_in_ground",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "raid-4",
+   "scene": "raid",
+   "from": 1388,
+   "to": 1463,
+   "start_s": 46.27,
+   "end_s": 48.77,
+   "duration_s": 2.5,
+   "say": "And if you followed them down, you met this.",
+   "visual": "down the narrow tunnel behind them, a soldier's torch lights the way",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "hole_in_ground",
+    "exit_anchor": "stone_door",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "raid-5",
+   "scene": "raid",
+   "from": 1463,
+   "to": 1550,
+   "start_s": 48.77,
+   "end_s": 51.67,
+   "duration_s": 2.9,
+   "say": "A giant stone wheel, rolled across the tunnel.",
+   "visual": "three people inside roll a stone wheel across the tunnel",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "stone_door",
+    "exit_anchor": "stone_door",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "raid-6",
+   "scene": "raid",
+   "from": 1550,
+   "to": 1606,
+   "start_s": 51.67,
+   "end_s": 53.53,
+   "duration_s": 1.87,
+   "say": "From the inside, it moved.",
+   "visual": "seen from the inside it moves with one push of a pole",
+   "text": {
+    "layer": "label",
+    "show": [
+     "OPENS FROM INSIDE"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "stone_door",
+    "exit_anchor": "stone_door",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "raid-7",
+   "scene": "raid",
+   "from": 1606,
+   "to": 1656,
+   "start_s": 53.53,
+   "end_s": 55.43,
+   "duration_s": 1.9,
+   "say": "From your side, it didn't.",
+   "visual": "the soldiers push with all their weight, the wheel does not move",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "pan_left",
+    "entry_anchor": "stone_door",
+    "exit_anchor": "soldiers",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "air-1",
+   "scene": "air",
+   "from": 1656,
+   "to": 1770,
+   "start_s": 55.43,
+   "end_s": 59.0,
+   "duration_s": 3.57,
+   "say": "But thousands of people in a sealed hole need air.",
+   "visual": "the full lit city from close, people in every room",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "middle_levels",
+    "exit_anchor": "shaft",
+    "media_mode": "blender_3d"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "air-2",
+   "scene": "air",
+   "from": 1770,
+   "to": 1917,
+   "start_s": 59.0,
+   "end_s": 63.9,
+   "duration_s": 4.9,
+   "say": "So they cut more than fifty shafts to the surface, and the whole city could breathe.",
+   "visual": "light blue air streams down the shafts and spreads through the rooms",
+   "text": {
+    "layer": "label",
+    "show": [
+     "50+ AIR SHAFTS"
+    ]
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "shaft",
+    "exit_anchor": "whole_city",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "air-3",
+   "scene": "air",
+   "from": 1917,
+   "to": 2061,
+   "start_s": 63.9,
+   "end_s": 68.7,
+   "duration_s": 4.8,
+   "say": "Then, in nineteen twenty-three, its last people were forced to leave the country.",
+   "visual": "small figures leave over the plain with their bundles",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_city",
+    "exit_anchor": "surface_road",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "air-4",
+   "scene": "air",
+   "from": 2061,
+   "to": 2157,
+   "start_s": 68.7,
+   "end_s": 71.9,
+   "duration_s": 3.2,
+   "say": "The lamps went out, and the city was forgotten.",
+   "visual": "the lamps go out from the lowest level to the top",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "surface_road",
+    "exit_anchor": "whole_city",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "air-5",
+   "scene": "air",
+   "from": 2157,
+   "to": 2258,
+   "start_s": 71.9,
+   "end_s": 75.27,
+   "duration_s": 3.37,
+   "say": "For forty years, families cooked dinner right on top of it.",
+   "visual": "only the kitchen window of the house is lit, black below it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_city",
+    "exit_anchor": "house_window",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "air-6",
+   "scene": "air",
+   "from": 2258,
+   "to": 2365,
+   "start_s": 75.27,
+   "end_s": 78.83,
+   "duration_s": 3.57,
+   "say": "Until one man picked up a hammer, and hit this wall.",
+   "visual": "into the open basement: the man swings, and on the last word the wall bursts and light falls into the dark; then the film is back at its first picture",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "house_window",
+    "exit_anchor": "basement_wall",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  }
+ ]
+}

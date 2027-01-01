@@ -1,0 +1,41 @@
+// Air Canada 143, 23 July 1983. Blender: one jet (jetlib.py) over evening clouds (hook, payoff) and at the airfield (camp, land). Drawn: the cockpit, the parked jet cut open in metres. Real satellite pictures: the glide.
+## hook | tense | - | low evening sun over a sea of clouds, white jet with a red tail, warm rim light | the impossible thing itself: an airliner far up with two dead engines | hook | scene_3d
+Both engines just | the jet from the front quarter, big; the near engine coughs a last puff and its fan runs down | blender_3d | zoom_in | dead_engine | BOTH ENGINES DEAD
+And sixty-nine people | along the lit cabin windows with heads behind them to the cockpit glass | blender_3d | pan_left | dead_engine > cockpit_glass
+## cockpit | tense | - | the dark flight deck against a glowing evening sky, two pilots from behind | from outside into the room where it has to be solved | cockpit | first_person
+The screens go | screen after screen goes out, only four small dials stay lit | continuous_camera_rig | zoom_in | cockpit_glass > dead_screens
+The pilots search | across to the open manual on the copilot's knees, pages fly over | continuous_camera_rig | pan_right | dead_screens > flight_manual
+But that page | the page they need is blank, only a torn shadow of a jet without engines | continuous_camera_rig | zoom_in | flight_manual | NO SUCH PAGE
+## fuel | warm | - | the same jet hours earlier on a sunny apron, cut open, blue sky, long shadows | rewind: how can this happen at all | fuel | cutaway
+So how does | the whole jet stands there new and shining, a fuel hose under the wing | continuous_camera_rig | zoom_out | flight_manual > parked_jet
+Its fuel gauges | into the nose: three fuel gauges, all blank | continuous_camera_rig | zoom_in | parked_jet > blank_gauges | FUEL: BLANK
+So the crew | back to the wing, cut open: a mechanic pulls a measuring stick out of the tank | continuous_camera_rig | pan_right | blank_gauges > wing_tank
+But this jet | the same number stands on a sheet, a kilogram weight beside a pound weight less than half as big | continuous_camera_rig | zoom_in | wing_tank | KILOGRAMS / POUNDS
+They took off | the full tank they believed in is only a dashed ghost, the real fuel drops to half of it | continuous_camera_rig | zoom_out | wing_tank | HALF THE FUEL
+## glide | low | - | real satellite pictures of Manitoba, dark lakes and green fields | where can it still get to | glide | map_dive
+Now it's a | the dead jet over lakes and forest, its reach is a circle that keeps shrinking | continuous_camera_rig | zoom_out | wing_tank > gliding_jet
+Winnipeg is too | the circle ends far short of the city | continuous_camera_rig | tilt_down | gliding_jet > winnipeg_city | WINNIPEG: TOO FAR
+But the copilot | up along the shore of the lake, a ring closes round a small airfield inside the circle | continuous_camera_rig | tilt_up | winnipeg_city > old_airbase
+What he doesn't | the fall onto the real runways, one of them lights up amber | continuous_camera_rig | zoom_in | old_airbase > old_runway
+## camp | warm | - | the airfield at eye level, golden evening, tents, campers, dry grass | the last calm minute on the ground | camp | scene_3d
+And today, there's | down on the runway: a barrier in the middle, tyre marks, race cars at the side | blender_3d | zoom_in | old_runway > race_strip | RACE DAY
+Families are camping | tents, campers and people round a grill right behind the end of the runway | blender_3d | pan_right | race_strip > camp_tents
+Kids are riding | three kids on bikes roll out onto the concrete | blender_3d | pan_left | camp_tents > kids_on_bikes
+And nobody hears | the camera looks up over their heads: a jet hangs in the sky, coming straight at them without a sound | blender_3d | tilt_up | kids_on_bikes > silent_jet
+## deck | tense | - | the flight deck again, the runway now stands in the glass | the only chance is about to be missed | danger | first_person
+Up in the | the pilots from behind, the dead screens, ahead the runway far too low in the glass | continuous_camera_rig | zoom_out | silent_jet > runway_ahead
+They're too high, | the wanted path is an amber line onto the runway, their own path shoots far over it | continuous_camera_rig | zoom_in | runway_ahead | TOO HIGH / TOO FAST
+And there's no | the way round again is drawn and breaks off in the ground | continuous_camera_rig | tilt_down | runway_ahead > captain_hands
+But the captain | up to the glass: the pale ghost of a slim glider sails beside them, tilted on one wing | continuous_camera_rig | tilt_up | captain_hands > ghost_glider
+## land | tense | - | the same airfield from the air in the same golden light | the manoeuvre and the landing, one unbroken shot that stays with the jet | land | scene_3d
+So he does | from behind and above: the huge jet over the runway, still far too high | blender_3d | zoom_out | ghost_glider > jet_from_behind
+He turns it | one wing drops, the nose swings out to the side, the jet slides down like a lift | blender_3d | orbit | jet_from_behind > sliding_jet | SIDEWAYS
+The wheels hit. | straight again at the last moment, the main wheels slam down, tyres smoke and burst | blender_3d | tilt_down | sliding_jet > main_wheels
+The front wheel | forward along the belly: the nose wheel folds, the nose drops onto the concrete, sparks | blender_3d | pan_left | main_wheels > scraping_nose
+It looks like | from low in front: a wall of sparks, the kids pedal for their lives | blender_3d | zoom_out | scraping_nose > jet_head_on
+But that scraping | close to the nose: it grinds, sparks fan out, the ground runs slower and slower | blender_3d | zoom_in | jet_head_on > scraping_nose | THE NOSE IS THE BRAKE
+The jet stops | back behind the first tents: the nose comes to rest in front of them | blender_3d | zoom_out | scraping_nose > jet_and_tents
+All sixty-nine get | slides at the doors, the people stand on the concrete beside the jet with its tail in the air | blender_3d | zoom_in | jet_and_tents > people_out | 69 OF 69 ALIVE
+## payoff | bright | - | the sea of clouds of the first picture, same low sun | back to the first picture, this time with fuel | payoff | scene_3d
+And the jet? | the same jet over the clouds, both engines turning | blender_3d | orbit | whole_jet
+They fixed it, | it banks with both engines running, the camera closes in on the turning fan: the first picture again | blender_3d | zoom_in | whole_jet > dead_engine

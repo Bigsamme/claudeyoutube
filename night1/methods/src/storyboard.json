@@ -1,0 +1,547 @@
+{
+ "schema": 2,
+ "film": "methods",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "total": 1492,
+ "timed_by": "voice",
+ "declared": true,
+ "sequences": [
+  {
+   "scene": "dive",
+   "act": "hook",
+   "from": 0,
+   "to": 185,
+   "method": "map_dive",
+   "beats": [
+    "dive-1",
+    "dive-2"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "land",
+   "act": "relief",
+   "from": 185,
+   "to": 356,
+   "method": "real_terrain",
+   "beats": [
+    "land-1",
+    "land-2"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "valley_spot",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "guess",
+   "act": "guess",
+   "from": 356,
+   "to": 510,
+   "method": "versus",
+   "beats": [
+    "guess-1",
+    "guess-2"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "pan",
+    "frames": 10,
+    "anchor": "lava_edge",
+    "axis": "pan_right"
+   }
+  },
+  {
+   "scene": "row",
+   "act": "scale",
+   "from": 510,
+   "to": 708,
+   "method": "line_up",
+   "beats": [
+    "row-1",
+    "row-2"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "needle",
+   "act": "shaking",
+   "from": 708,
+   "to": 827,
+   "method": "instrument",
+   "beats": [
+    "needle-1"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "night",
+   "act": "night",
+   "from": 827,
+   "to": 994,
+   "method": "first_person",
+   "beats": [
+    "night-1",
+    "night-2"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "lake",
+   "act": "drain",
+   "from": 994,
+   "to": 1168,
+   "method": "simulation",
+   "beats": [
+    "lake-1",
+    "lake-2"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "prints",
+   "act": "proof",
+   "from": 1168,
+   "to": 1314,
+   "method": "photo_board",
+   "beats": [
+    "prints-1",
+    "prints-2"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "back",
+   "act": "payoff",
+   "from": 1314,
+   "to": 1492,
+   "method": "map_dive",
+   "beats": [
+    "back-1"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "id": "dive-1",
+   "scene": "dive",
+   "from": 0,
+   "to": 75,
+   "start_s": 0.0,
+   "end_s": 2.5,
+   "duration_s": 2.5,
+   "say": "Yesterday, this volcano was a cornfield.",
+   "visual": "the whole Earth, then the fall begins",
+   "text": {
+    "layer": "label",
+    "show": [
+     "DOWN HERE?"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "globe",
+    "exit_anchor": "globe",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "opening"
+  },
+  {
+   "id": "dive-2",
+   "scene": "dive",
+   "from": 75,
+   "to": 185,
+   "start_s": 2.5,
+   "end_s": 6.17,
+   "duration_s": 3.67,
+   "say": "In 1943, the ground in this Mexican valley split open.",
+   "visual": "down through the clouds to the valley, an amber ring closes round the spot",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "globe",
+    "exit_anchor": "valley_spot",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "land-1",
+   "scene": "land",
+   "from": 185,
+   "to": 273,
+   "start_s": 6.17,
+   "end_s": 9.1,
+   "duration_s": 2.93,
+   "say": "This is the real mountain, measured from space,",
+   "visual": "the flat picture turns into a landscape, the camera sinks and circles",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "relief",
+    "camera_axis": "orbit",
+    "entry_anchor": "valley_spot",
+    "exit_anchor": "cone_side",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "land-2",
+   "scene": "land",
+   "from": 273,
+   "to": 356,
+   "start_s": 9.1,
+   "end_s": 11.87,
+   "duration_s": 2.77,
+   "say": "and the black scar beside it is lava.",
+   "visual": "along the edge of the black lava field",
+   "text": {
+    "layer": "label",
+    "show": [
+     "LAVA"
+    ]
+   },
+   "continuity": {
+    "act": "relief",
+    "camera_axis": "pan_right",
+    "entry_anchor": "cone_side",
+    "exit_anchor": "lava_edge",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "guess-1",
+   "scene": "guess",
+   "from": 356,
+   "to": 446,
+   "start_s": 11.87,
+   "end_s": 14.87,
+   "duration_s": 3.0,
+   "say": "People thought a mountain needs a million years.",
+   "visual": "a flat green field, nothing happens",
+   "text": {
+    "layer": "label",
+    "show": [
+     "EXPECTED"
+    ]
+   },
+   "continuity": {
+    "act": "guess",
+    "camera_axis": "pan_right",
+    "entry_anchor": "lava_edge",
+    "exit_anchor": "field_middle",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "pan"
+  },
+  {
+   "id": "guess-2",
+   "scene": "guess",
+   "from": 446,
+   "to": 510,
+   "start_s": 14.87,
+   "end_s": 17.0,
+   "duration_s": 2.13,
+   "say": "But this one needed one day.",
+   "visual": "an edge sweeps across: the same field with a smoking cone in it",
+   "text": {
+    "layer": "label",
+    "show": [
+     "REAL: 1 DAY"
+    ]
+   },
+   "continuity": {
+    "act": "guess",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "field_middle",
+    "exit_anchor": "whole_cone",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "row-1",
+   "scene": "row",
+   "from": 510,
+   "to": 601,
+   "start_s": 17.0,
+   "end_s": 20.03,
+   "duration_s": 3.03,
+   "say": "In a week it beat the Statue of Liberty.",
+   "visual": "beside the cone stands the Statue of Liberty",
+   "text": {
+    "layer": "label",
+    "show": [
+     "1 WEEK: 100+ m"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "person",
+    "exit_anchor": "with_liberty",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "row-2",
+   "scene": "row",
+   "from": 601,
+   "to": 708,
+   "start_s": 20.03,
+   "end_s": 23.6,
+   "duration_s": 3.57,
+   "say": "In a year, it stood taller than the Eiffel Tower.",
+   "visual": "pull back: the cone grows past the Eiffel Tower",
+   "text": {
+    "layer": "label",
+    "show": [
+     "1 YEAR: 336 m"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "with_liberty",
+    "exit_anchor": "with_cone",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "needle-1",
+   "scene": "needle",
+   "from": 708,
+   "to": 827,
+   "start_s": 23.6,
+   "end_s": 27.57,
+   "duration_s": 3.97,
+   "say": "Nobody nearby could sleep, because the ground never stopped shaking.",
+   "visual": "the pen writes, quiet at first, then it goes wild",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "shaking",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "paper",
+    "exit_anchor": "paper",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "night-1",
+   "scene": "night",
+   "from": 827,
+   "to": 939,
+   "start_s": 27.57,
+   "end_s": 31.3,
+   "duration_s": 3.73,
+   "say": "Now stand there at night. You can hear it breathing.",
+   "visual": "corn in the beam of a torch, the picture sways",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "night",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "corn_row",
+    "exit_anchor": "corn_row",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "night-2",
+   "scene": "night",
+   "from": 939,
+   "to": 994,
+   "start_s": 31.3,
+   "end_s": 33.13,
+   "duration_s": 1.83,
+   "say": "Then the dark lights up.",
+   "visual": "the torch goes out, behind the corn the mountain throws fire",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "night",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "corn_row",
+    "exit_anchor": "red_sky",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "lake-1",
+   "scene": "lake",
+   "from": 994,
+   "to": 1086,
+   "start_s": 33.13,
+   "end_s": 36.2,
+   "duration_s": 3.07,
+   "say": "And if a hole opens under a lake instead?",
+   "visual": "a quiet lake, a cavern under it",
+   "text": {
+    "layer": "label",
+    "show": [
+     "SIMULATION"
+    ]
+   },
+   "continuity": {
+    "act": "drain",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "lake_top",
+    "exit_anchor": "lake_top",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "lake-2",
+   "scene": "lake",
+   "from": 1086,
+   "to": 1168,
+   "start_s": 36.2,
+   "end_s": 38.93,
+   "duration_s": 2.73,
+   "say": "The water does not leak. It falls.",
+   "visual": "the plug breaks and the lake falls into the cavern",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "drain",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "lake_top",
+    "exit_anchor": "cavern_floor",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "prints-1",
+   "scene": "prints",
+   "from": 1168,
+   "to": 1217,
+   "start_s": 38.93,
+   "end_s": 40.57,
+   "duration_s": 1.63,
+   "say": "The photographs are real.",
+   "visual": "the first print, the camera travels along the thread to the second",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "proof",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "first_print",
+    "exit_anchor": "first_print",
+    "media_mode": "archival_plate"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "prints-2",
+   "scene": "prints",
+   "from": 1217,
+   "to": 1314,
+   "start_s": 40.57,
+   "end_s": 43.8,
+   "duration_s": 3.23,
+   "say": "So is the church, still standing in the lava.",
+   "visual": "the church tower in the lava",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "proof",
+    "camera_axis": "pan_right",
+    "entry_anchor": "first_print",
+    "exit_anchor": "second_print",
+    "media_mode": "archival_plate"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "back-1",
+   "scene": "back",
+   "from": 1314,
+   "to": 1492,
+   "start_s": 43.8,
+   "end_s": 49.73,
+   "duration_s": 5.93,
+   "say": "And all of it came out of one small crack, in one field, right here.",
+   "visual": "from the crack back out into space until the whole globe hangs there",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "valley_spot",
+    "exit_anchor": "globe",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "cut"
+  }
+ ],
+ "loop": 14
+}

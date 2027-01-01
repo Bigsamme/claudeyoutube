@@ -1,0 +1,60 @@
+{
+ "entry": "night1/gimli/src/index.ts",
+ "composition": "Gimli",
+ "publicDir": "night1/gimli/public",
+ "timing": "night1/gimli/src/timing.json",
+ "storyboard": "night1/gimli/script_storyboard.md",
+ "every": 2,
+ "checks": [
+  {
+   "say": "that page",
+   "show": "NO SUCH PAGE"
+  },
+  {
+   "say": "fuel gauges",
+   "show": "FUEL: BLANK"
+  },
+  {
+   "say": "kilograms",
+   "show": "KILOGRAMS"
+  },
+  {
+   "say": "pounds",
+   "show": "POUNDS"
+  },
+  {
+   "say": "half the",
+   "show": "HALF THE FUEL"
+  },
+  {
+   "say": "too far",
+   "show": "WINNIPEG: TOO FAR"
+  },
+  {
+   "say": "there's a race",
+   "show": "RACE DAY"
+  },
+  {
+   "say": "too high",
+   "show": "TOO HIGH"
+  },
+  {
+   "say": "and too",
+   "show": "TOO FAST"
+  },
+  {
+   "say": "sideways",
+   "show": "SIDEWAYS"
+  },
+  {
+   "say": "the brake",
+   "show": "THE NOSE IS THE BRAKE"
+  },
+  {
+   "say": "get out",
+   "show": "69 OF 69 ALIVE"
+  }
+ ],
+ "hook": "BOTH ENGINES DEAD",
+ "thumb": "night1/gimli/thumb.json"
+}

@@ -1,0 +1,69 @@
+{
+  "entry": "night1/trieste/src/index_B.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    2632,
+    4305
+  ],
+  "checks": [
+    {
+      "say": "one meter every second",
+      "show": "1 METER A SECOND",
+      "from": 2632
+    },
+    {
+      "say": "At forty meters",
+      "show": "40 m",
+      "from": 2632
+    },
+    {
+      "say": "Every ten meters",
+      "show": "EVERY 10 m",
+      "from": 2632
+    },
+    {
+      "say": "a whole extra atmosphere",
+      "show": "+1 ATMOSPHERE",
+      "from": 2632
+    },
+    {
+      "say": "At two hundred",
+      "show": "200 m",
+      "from": 2632
+    },
+    {
+      "say": "Three hundred and thirty-two",
+      "show": "332 m",
+      "from": 2632
+    },
+    {
+      "say": "deepest any scuba diver",
+      "show": "DEEPEST SCUBA DIVE",
+      "from": 2632
+    },
+    {
+      "say": "about twelve minutes",
+      "show": "DOWN: 12 MIN",
+      "from": 2632
+    },
+    {
+      "say": "almost fifteen hours",
+      "show": "UP: 15 HOURS",
+      "from": 2632
+    },
+    {
+      "say": "nineteen thirty-four",
+      "show": "923 m, 1934",
+      "from": 2632
+    },
+    {
+      "say": "one thousand meters",
+      "show": "1,000 m",
+      "from": 2632
+    }
+  ]
+}

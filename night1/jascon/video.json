@@ -1,0 +1,11 @@
+{
+ "title": "60 Hours Alive Inside a Sunken Ship",
+ "niche": "NICHE_2",
+ "gap": 0.1,
+ "pause": 0.15,
+ "lead": 0,
+ "tail": 24,
+ "gaps": {
+  "But the thing that": 0.9
+ }
+}

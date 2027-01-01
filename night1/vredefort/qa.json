@@ -1,0 +1,32 @@
+{
+ "entry": "night1/vredefort/src/index.ts",
+ "composition": "Vredefort",
+ "publicDir": "night1/vredefort/public",
+ "timing": "night1/vredefort/src/timing.json",
+ "storyboard": "night1/vredefort/script_storyboard.md",
+ "every": 2,
+ "checks": [
+  {
+   "say": "fifteen miles",
+   "show": "15 MILES"
+  },
+  {
+   "say": "ring of hills",
+   "show": "REAL PHOTO, 2018"
+  },
+  {
+   "say": "as Manhattan",
+   "show": "MANHATTAN"
+  },
+  {
+   "say": "a hundred and fifty",
+   "show": "150+ MILES"
+  },
+  {
+   "say": "leave the surface",
+   "show": "15 MILES DOWN"
+  }
+ ],
+ "hook": "15 MILES",
+ "thumb": "night1/vredefort/thumb.json"
+}

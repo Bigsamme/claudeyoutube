@@ -1,0 +1,19 @@
+{
+  "entry": "night1/trieste/src/index_D.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    12265,
+    13028
+  ],
+  "checks": [
+    {
+      "say": "nine hundred and sixteen",
+      "show": "10,916 m",
+      "from": 12265
+    }
+  ]
+}

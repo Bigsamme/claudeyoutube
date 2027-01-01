@@ -1,0 +1,24 @@
+{
+  "entry": "night1/trieste/src/index_B.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    13028,
+    13475
+  ],
+  "checks": [
+    {
+      "say": "as long as a ruler",
+      "show": "30 cm",
+      "from": 13028
+    },
+    {
+      "say": "remember the limit",
+      "show": "NO FISH BELOW 8,400 m",
+      "from": 13028
+    }
+  ]
+}

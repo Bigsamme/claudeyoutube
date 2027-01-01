@@ -1,0 +1,35 @@
+// Tunguska, 1908. Grown from the worked example: the same flight, with a witness, a night in London and a drained pit.
+## hook | tense | - | a green summer forest from the air, clear light, amber ring in the middle | the strangest picture first: a star of fallen trees with nothing in its middle | hook
+This blast | the star of fallen trees from above, the shock wave still racing outwards; an amber ring closes round the middle that stayed up | blender_3d | zoom_in | blast_ring_center | NO CRATER / ?
+## scale | tense | - | the same forest as a drawn map in the greens of summer, white clouds between it and the camera | the size only lands when a city lies on the same ground | scale
+Siberia, | out of the ring: the camera rises through the clouds, the star of fallen trees shrinks in an endless forest | continuous_camera_rig | zoom_out | blast_ring_center > flattened_area | SIBERIA, 1908
+One explosion | the front lays the trees down up to the butterfly-shaped edge, then London's outline is drawn on the same ground at the same scale | continuous_camera_rig | zoom_out | flattened_area | 830 SQ MI / LONDON, 607 SQ MI
+## witness | tense | - | a log house at the edge of the taiga, clear early morning, the light comes from behind the far hills | one person at human scale makes the distance and the heat real | witness
+Forty miles | from the far hills back to a log house: a farmer sits on the porch steps, a dashed amber line measures the distance to the hills | continuous_camera_rig | zoom_out | flattened_area > farmer_porch
+Suddenly he's | a white fire climbs behind the hills, the light turns everything orange, heat shimmers off his shirt | continuous_camera_rig | zoom_in | farmer_porch
+Then the shock | the wall of air bends the trees one after the other, the window bursts, he is thrown off the steps into the grass | continuous_camera_rig | pan_right | farmer_porch > thrown_farmer
+And that night, | the camera looks up from the grass: evening falls in seconds, but the sky stays bright, pale green and rose with silver clouds | continuous_camera_rig | tilt_up | thrown_farmer > glowing_sky
+## midnight | alien | - | London by the river, the whole sky glows pale green and rose although the clock says twelve | the strangest side effect needs a place everybody knows | midnight
+Thousands of miles | the same glowing sky, the camera sinks along a clock tower by the river: both hands stand on twelve | continuous_camera_rig | tilt_down | glowing_sky > clock_tower
+people can read | past the tower to the wall by the river: a woman reads a newspaper without a lamp, the street lamp beside her is dark | continuous_camera_rig | zoom_in | clock_tower > newspaper
+## evidence | low | - | the same forest in 1927: silver dead wood, pale sky, patches of snow | cold and still, so the standing trunks come as a surprise | evidence
+Whatever did | flight over the dead forest: the crater they hope for stands as an amber ghost in the real ground of the middle | blender_3d | zoom_in | flattened_area | EXPECTED CRATER
+But it takes | on towards the middle, the ghost thins to a dashed rim | blender_3d | zoom_in | flattened_area > fallen_rows | 19 YEARS LATER
+For miles and | amber arrows run along the fallen trunks, all away from the middle | blender_3d | zoom_in | fallen_rows > blast_center
+And right on | the ghost of the crater lights up once more and dissolves: solid ground | blender_3d | zoom_in | blast_center
+The trees are | the camera sinks to eye level between bare trunks that stand like poles, two explorers walk in | blender_3d | tilt_up | blast_center > standing_trunks
+## mechanism | bright | - | one clear cut through ground and sky, from a pit in the swamp up to eight kilometres | the answer is a height, so the picture is one tall world: down into the pit first, then all the way up | mechanism
+So they search | the row of bare trunks from the side, the ground is cut open: between them a round pit full of dark water | continuous_camera_rig | zoom_in | standing_trunks > swamp_pit
+They drain it. | the water sinks and runs off through a trench; an old stump with its roots still in the ground comes out of it | continuous_camera_rig | zoom_in | swamp_pit > tree_stump
+Nothing ever landed | an amber line closes round the stump, the layers of ground under it run on without a break | continuous_camera_rig | zoom_in | tree_stump
+Because it | out of the pit, up a ruler into the sky; a glowing trail comes in and stops high above the ground | continuous_camera_rig | zoom_out | tree_stump > burst_point
+Most likely, | into the head of the trail: the rock, and beside it the pale ghost of an apartment building at the same scale | continuous_camera_rig | zoom_in | burst_point > space_rock
+burst about | it bursts; the camera is thrown back until the ruler shows how high, next to the ghost of Everest | continuous_camera_rig | zoom_out | space_rock > burst_point | 5 MILES UP / EVEREST
+Straight below, | down with the wave: it comes straight from above and hits the tree line | continuous_camera_rig | zoom_in | burst_point > stripped_trunks
+It stripped | the branches fly off every tree, the trunks hold | continuous_camera_rig | zoom_in | stripped_trunks
+Everywhere else, | the same camera glides on along the tree line: here the wave comes from the side and the trees topple outwards one after the other | continuous_camera_rig | pan_right | stripped_trunks > fallen_trunks
+## photo | low | - | the real black and white photograph in its slate frame | right after the reconstruction the real thing | proof
+This is the | the real photo of 1929: trunks lying side by side, all in one direction | archival_plate | match_cut | fallen_trunks
+## payoff | warm | - | the green forest from the air again, clear light | the question is answered, and the picture leads back into the first frame | payoff
+The biggest | out of the photo into the star from above, the amber ring closes round the untouched middle | blender_3d | zoom_out | fallen_trunks > blast_ring_center
+never even | time runs back into the first frame of the film | blender_3d | zoom_out | blast_ring_center | CRATER: NONE

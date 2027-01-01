@@ -1,0 +1,40 @@
+{
+ "entry": "night1/everest/src/index.ts",
+ "composition": "Everest",
+ "publicDir": "night1/everest/public",
+ "timing": "night1/everest/src/timing.json",
+ "storyboard": "night1/everest/script_storyboard.md",
+ "every": 2,
+ "checks": [
+  {
+   "say": "a simulation",
+   "show": "SIMULATION"
+  },
+  {
+   "say": "two whole kilometers",
+   "show": "2 km OF WATER"
+  },
+  {
+   "say": "hundred meters short",
+   "show": "STILL 100 m SHORT"
+  },
+  {
+   "say": "width of your finger",
+   "show": "LESS THAN A FINGER"
+  },
+  {
+   "say": "everest has been underwater before",
+   "show": "REAL PHOTO, 2012"
+  },
+  {
+   "say": "four hundred million",
+   "show": "OVER 400 MILLION"
+  },
+  {
+   "say": "eleven kilometers under",
+   "show": "10,935 m DOWN"
+  }
+ ],
+ "hook": "WILL IT FIT?",
+ "thumb": "night1/everest/thumb.json"
+}

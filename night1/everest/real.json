@@ -1,0 +1,20 @@
+{
+ "summit": {
+  "file": "real/summit.jpg",
+  "kind": "photo",
+  "size": [
+   1610,
+   1610
+  ],
+  "badge": "Ralf Kayser, 2012",
+  "filename": "mount-everest-morning-debee0.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Everest_morning.jpg",
+  "creator/agency": "Ralf Kayser",
+  "license": "CC BY 2.0",
+  "attribution_text": "Photo: \"Mount Everest morning\" by Ralf Kayser, 2012, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), cropped, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mount_Everest_morning.jpg",
+  "title": "Mount Everest morning",
+  "about": "View northward of Nuptse , Mt. Everest and Lhotse in the early morning, in the foreground Thamserku (left) and Kangtega (right of center) and Ama Dablam right behind the latter.",
+  "date": "2012-03-30 02:30:21",
+  "sha256": "359782936483fedb10117f77fb86920343f780cd53c59329639da74b1603f035"
+ }
+}

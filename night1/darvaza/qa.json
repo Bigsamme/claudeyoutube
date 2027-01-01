@@ -1,0 +1,71 @@
+{
+ "entry": "night1/darvaza/src/index.ts",
+ "composition": "Darvaza",
+ "publicDir": "night1/darvaza/public",
+ "timing": "night1/darvaza/src/timing.json",
+ "storyboard": "night1/darvaza/script_storyboard.md",
+ "every": 3,
+ "checks": [
+  {
+   "say": "turkmenistan",
+   "show": "TURKMENISTAN"
+  },
+  {
+   "say": "forty years",
+   "show": "40 YEARS"
+  },
+  {
+   "say": "darvaza crater",
+   "show": "DARVAZA"
+  },
+  {
+   "say": "seventy meters",
+   "show": "70 m"
+  },
+  {
+   "say": "thirty meters",
+   "show": "30 m"
+  },
+  {
+   "say": "hell",
+   "show": "HELL"
+  },
+  {
+   "say": "nineteen seventy-one",
+   "show": "1971"
+  },
+  {
+   "say": "nineteen seventy-two",
+   "show": "1972"
+  },
+  {
+   "say": "eighty-seven",
+   "show": "1987"
+  },
+  {
+   "say": "missing",
+   "show": "MISSING"
+  },
+  {
+   "say": "or secret",
+   "show": "SECRET"
+  },
+  {
+   "say": "twenty thirteen",
+   "show": "2013"
+  },
+  {
+   "say": "living bacteria",
+   "show": "BACTERIA"
+  },
+  {
+   "say": "mostly methane",
+   "show": "METHANE"
+  },
+  {
+   "say": "twenty-eight",
+   "show": "28×"
+  }
+ ],
+ "thumb": 5.4
+}

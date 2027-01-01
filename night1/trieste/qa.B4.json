@@ -1,0 +1,49 @@
+{
+  "entry": "night1/trieste/src/index_B.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    8924,
+    10450
+  ],
+  "checks": [
+    {
+      "say": "Six thousand meters",
+      "show": "6,000 m",
+      "from": 8924
+    },
+    {
+      "say": "almost seven thousand",
+      "show": "6,890 m",
+      "from": 8924
+    },
+    {
+      "say": "three hundred and thirty-six meters",
+      "show": "8,336 m",
+      "from": 8924
+    },
+    {
+      "say": "eighty-four hundred meters",
+      "show": "8,400 m",
+      "from": 8924
+    },
+    {
+      "say": "any fish can live",
+      "show": "NO FISH BELOW",
+      "from": 8924
+    },
+    {
+      "say": "eighty-eight hundred and forty-nine",
+      "show": "8,849 m",
+      "from": 8924
+    },
+    {
+      "say": "Mount Everest",
+      "show": "EVEREST",
+      "from": 8924
+    }
+  ]
+}

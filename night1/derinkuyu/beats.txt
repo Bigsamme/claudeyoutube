@@ -1,0 +1,32 @@
+// Derinkuyu, Turkey. One cut-open hill for the whole film: the same city in 3D (hook, depth, air, dark) and drawn close up (wall, rooms, raid).
+## hook | tense | - | a small stone house at dusk, the ground under it cut open, amber lamps in hundreds of carved rooms | the impossible thing itself: an ordinary house, a city under it | hook | scene_3d
+This basement wall | the house on top and the glowing city under it fill the frame; the camera pushes into the basement and its left wall | blender_3d | zoom_in | whole_city > basement_wall | UNDER THIS HOUSE
+## wall | warm | - | the basement from the side, one bare bulb, whitewashed stones; behind the wall black rooms in brown tuff | the man, at eye level, is the way into the story | discovery | scene_3d
+In nineteen sixty-three, | a man in shirt sleeves swings a sledgehammer at the basement wall | blender_3d | zoom_in | basement_wall
+when he knocks | the wall bursts, stones fall, his bulb throws light into the dark | blender_3d | pan_left | basement_wall > dark_room
+Behind the wall | the light reaches a carved room with niches | blender_3d | pan_left | dark_room > second_room
+Behind that room, | the next room and the next, always darker, a stairway goes down | blender_3d | pan_left | second_room > stairs_down
+## depth | tense | - | the 3D city again, dusk above, lamps lighting level after level | the depth only lands when the camera falls through all of it | scale | scene_3d
+So people start | down the first stairs, the lamps come on level by level | blender_3d | tilt_down | stairs_down > middle_levels
+for eighteen levels. | on down to the lowest hall | blender_3d | tilt_down | middle_levels > lowest_hall | 18 LEVELS
+Lower the Statue | the camera rises back until everything is in sight; the statue stands as a ghost in the hill, only torch and arm above the house roofs | blender_3d | zoom_out | lowest_hall > whole_city | 280 FEET DEEP
+## rooms | warm | - | lamp-lit rooms from the side, honey-coloured tuff, chisel marks | life in detail, before the reason for it | life | scene_3d
+But this is | a chisel cuts the last corner of a room, chips fall | blender_3d | zoom_in | whole_city > chisel_wall
+Kitchens. Stables | past a woman at a clay oven, smoke in the vent, to sheep and a cow at a stone trough | blender_3d | pan_right | chisel_wall > stable
+Wine presses. | past a man treading grapes, the juice runs into the vat, to a vaulted hall with a cross cut in the rock | blender_3d | pan_right | stable > church
+There was space | the camera pulls back: room beside room, level under level, full of people | blender_3d | zoom_out | church > full_city | UP TO 20,000 PEOPLE
+## raid | low | - | the plain at dusk, red sky, rock cones; below it the tunnel in the dark | the answer: fear, told from outside, then from inside | mechanism | scene_3d
+Who builds a | the lit city shrinks under a dark, empty plain; then dust on the horizon | blender_3d | tilt_up | full_city > empty_plain
+People who were | a line of riders with torches rises out of the dust | blender_3d | zoom_in | empty_plain > riders
+So when the | families with sheep and bundles run to a hole in the ground and climb down; the plain is empty | blender_3d | pan_right | riders > hole_in_ground
+And if you | down the narrow tunnel behind them, a soldier's torch lights the way | blender_3d | tilt_down | hole_in_ground > stone_door
+A giant stone | three people inside roll a stone wheel across the tunnel | blender_3d | zoom_in | stone_door
+From the inside, | seen from the inside it moves with one push of a pole | blender_3d | zoom_in | stone_door | OPENS FROM INSIDE
+From your side, | the soldiers push with all their weight, the wheel does not move | blender_3d | pan_left | stone_door > soldiers
+## air | bright | - | the 3D city, still dusk above, blue air in the shafts | the engineering surprise: it breathes | payoff | scene_3d
+But thousands of | the full lit city from close, people in every room | blender_3d | zoom_out | middle_levels > shaft
+So they cut | light blue air streams down the shafts and spreads through the rooms | blender_3d | zoom_out | shaft > whole_city | 50+ AIR SHAFTS
+Then, in nineteen | small figures leave over the plain with their bundles | blender_3d | zoom_in | whole_city > surface_road
+The lamps went | the lamps go out from the lowest level to the top | blender_3d | zoom_out | surface_road > whole_city
+For forty years, | only the kitchen window of the house is lit, black below it | blender_3d | zoom_in | whole_city > house_window
+Until one man | into the open basement: the man swings, and on the last word the wall bursts and light falls into the dark; then the film is back at its first picture | blender_3d | zoom_in | house_window > basement_wall

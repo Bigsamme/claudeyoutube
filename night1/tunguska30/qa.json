@@ -1,0 +1,60 @@
+{
+  "entry": "night1/tunguska30/src/index.ts",
+  "composition": "Tunguska30",
+  "publicDir": "night1/tunguska30/public",
+  "timing": "night1/tunguska30/src/timing.json",
+  "storyboard": "night1/tunguska30/script_storyboard.md",
+  "every": 3,
+  "checks": [
+    {
+      "say": "nineteen oh eight",
+      "show": "SIBERIA, 1908"
+    },
+    {
+      "say": "bigger than london",
+      "show": "830 sq mi"
+    },
+    {
+      "say": "bigger than london",
+      "show": "607 sq mi"
+    },
+    {
+      "say": "nineteen years later",
+      "show": "1927"
+    },
+    {
+      "say": "a giant hole",
+      "show": "EXPECTED CRATER"
+    },
+    {
+      "say": "apartment building",
+      "show": "ABOUT 165 FT"
+    },
+    {
+      "say": "five miles",
+      "show": "5 MILES"
+    },
+    {
+      "say": "straight below",
+      "show": "PUSHED FROM ABOVE"
+    },
+    {
+      "say": "everywhere else",
+      "show": "PUSHED FROM THE SIDE"
+    },
+    {
+      "say": "fell outward",
+      "show": "REAL PHOTO, 1929"
+    },
+    {
+      "say": "recorded history",
+      "show": "830 SQ MI"
+    },
+    {
+      "say": "never even landed",
+      "show": "CRATER: NONE"
+    }
+  ],
+  "hook": "NO CRATER",
+  "thumb": 0.6
+}

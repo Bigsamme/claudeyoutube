@@ -1,0 +1,3 @@
+- Several ropes (four to eight), each able to hold the car: https://science.howstuffworks.com/transport/engines-equipment/elevator4.htm , https://www.scienceabc.com/innovation/how-safe-are-you-in-an-elevator
+- The governor trips at 15 to 25% over the rated speed, stops its rope, the lever pulls wedges against the guide rails: https://arlweb.msha.gov/s&hinfo/paper7.htm , https://patents.google.com/patent/US5230406
+- Holds for ordinary rope elevators with a wedge safety; faster ones brake more gently.

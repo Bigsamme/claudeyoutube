@@ -1,0 +1,20 @@
+{
+ "fragment": {
+  "file": "real/fragment.jpg",
+  "kind": "photo",
+  "size": [
+   872,
+   1260
+  ],
+  "badge": "Joan Rosell , from rosellminerals.com, 2024",
+  "filename": "rm1886-meteorit-chelyabinsk-ba2811.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:RM1886-Meteorit-chelyabinsk.jpg",
+  "creator/agency": "Joan Rosell , from rosellminerals.com",
+  "license": "CC BY 4.0",
+  "attribution_text": "Photo: \"RM1886-Meteorit-chelyabinsk\" by Joan Rosell , from rosellminerals.com, 2024, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), cropped, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:RM1886-Meteorit-chelyabinsk.jpg",
+  "title": "RM1886-Meteorit-chelyabinsk",
+  "about": "Este es uno de los fragmentos del famoso meteorito de Chelyabinsk, caído el 15 de febrero de 2013. Estos fragmentos son condritas ordinarias y contienen cerca de un 10% de hierro. En esta muestra podemos observar perfectamente los cóndrulos y la corteza de fusión resquebrajada por el enfriamiento. Excelente ejemplar y de buen tamaño (5.08 gramos).",
+  "date": "2024-07-01",
+  "sha256": "f7754c75484c58bcdf668150e8ebf89ecc012201355f6d704f87c9473f0f2d84"
+ }
+}

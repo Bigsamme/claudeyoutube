@@ -3,7 +3,12 @@
 One-time sign-in:  python scripts/upload_youtube.py --auth
 Upload:            python scripts/upload_youtube.py --file out/film.mp4 --qa film/qa.json --title "..." --description "..." --tags "a,b"
 Overnight:         add --morning-drop (private now, public at the next free 09:00 local time)
+Every 12 hours:    add --noon-midnight (private now, public at the next free 12:00 or 00:00 local time)
+Fix a thumbnail:   --set-thumbnail --file out/film.mp4 (only for a video in the upload log)
 Check only:        add --dry-run (runs every guard, never contacts YouTube)
+
+Thumbnail: scripts/thumbnail.py writes out/film.thumb.jpg beside the video; it is set right after the upload.
+A thumbnail problem is a warning (console and log) and never fails the upload.
 
 Only --auth opens a browser, so an unattended queue fails with a message instead of hanging.
 Install once: python -m pip install --user -r scripts/requirements-youtube.txt
@@ -18,6 +23,8 @@ import sys
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+import thumbnail
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "out"
@@ -61,6 +68,16 @@ def next_morning(hour):
         day += timedelta(days=1)
 
 
+def next_twelve(now=None):
+    """Next free 00:00 or 12:00 local time, at least 30 minutes away."""
+    taken = {parse_time(r["publish_at"]) for r in log_rows() if r.get("publish_at")}
+    now = now or datetime.now()
+    t = datetime(now.year, now.month, now.day)
+    while t <= now + timedelta(minutes=30) or t.astimezone() in taken:
+        t += timedelta(hours=12)
+    return t.astimezone()
+
+
 def probe(file):
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height:format=duration", "-of", "json", str(file)], capture_output=True, text=True)
     if r.returncode:
@@ -100,6 +117,56 @@ def check_qa(file, info, qa):
     changed = [f for f in parts if lo < f.stat().st_mtime < hi]
     if changed:
         die(f"{changed[0].relative_to(ROOT).as_posix()} changed between the QA gate and the render; {again}, then render again")
+
+
+def check_channel(file, qa, channel):
+    """This tool is for StrataCurious only: nothing from out/test_channel_* or AfterHoursLore, not even a copy of it."""
+    if thumbnail.off_limits(file) or (qa and thumbnail.off_limits(qa)) or "afterhourslore" in re.sub(r"[\W_]", "", channel).lower():
+        die("AfterHoursLore and out/test_channel_* videos are never uploaded by this tool")
+    size, sha = file.stat().st_size, None
+    for f in OUT.glob("test_channel_*/**/*.mp4"):
+        if f.stat().st_size == size:
+            sha = sha or digest(file)
+            if digest(f) == sha:
+                die(f"{file.name} is a copy of {f.relative_to(ROOT).as_posix()}, which is never uploaded by this tool")
+
+
+def digest(file):
+    h = hashlib.sha256()
+    with open(file, "rb") as f:
+        for part in iter(lambda: f.read(1 << 20), b""):
+            h.update(part)
+    return h.hexdigest()
+
+
+def set_thumbnail(yt, video_id, file):
+    """Set the film's thumbnail. Returns what to log; never raises, because the video is already up."""
+    try:
+        from googleapiclient.http import MediaFileUpload
+        path, problem, text = thumbnail.check(file)
+        if problem:
+            raise RuntimeError(f"{path.name}: {problem}")
+        yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(path), mimetype="image/jpeg", resumable=False)).execute(num_retries=2)
+        print(f"thumbnail set: {path.name} ({text})")
+        return {"thumbnail": "set", "thumbnail_file": f"out/{path.name}"}
+    except Exception as e:
+        why = f"{e.status_code} {e.reason}" if hasattr(e, "status_code") else f"{type(e).__name__}: {e}"
+        print(f"WARNING: the video is up, but its thumbnail was not set: {why}", file=sys.stderr)
+        return {"thumbnail": "failed", "thumbnail_warning": why[:300]}
+
+
+def log_thumbnail(video_id, result):
+    """Add the thumbnail result to the video's own log line."""
+    try:
+        rows = log_rows()
+        for r in rows:
+            if r.get("video_id") == video_id:
+                r.update(result)
+        tmp = LOG.with_suffix(".tmp")
+        tmp.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf8")
+        tmp.replace(LOG)
+    except Exception as e:
+        print(f"WARNING: could not log the thumbnail result: {e}", file=sys.stderr)
 
 
 def check_ignored(path):
@@ -167,6 +234,8 @@ def main():
     p.add_argument("--publish-at", help="ISO 8601 UTC; stays private until then")
     p.add_argument("--morning-drop", action="store_true", help="unless --privacy or --publish-at is given: private, public at the next free morning")
     p.add_argument("--morning-hour", type=int, default=9, choices=range(24), metavar="0-23", help="local hour for --morning-drop (9)")
+    p.add_argument("--noon-midnight", action="store_true", help="private, public at the next free 12:00 or 00:00 local time")
+    p.add_argument("--set-thumbnail", action="store_true", help="only set the thumbnail of a film already in the upload log")
     p.add_argument("--client-secret", type=Path, default=ROOT / "secrets" / "client_secret.json")
     p.add_argument("--token", type=Path, default=ROOT / "secrets" / "token.json")
     p.add_argument("--channel", default="StrataCurious", help="refuse to upload to any other channel")
@@ -192,6 +261,18 @@ def main():
         die("only out/*.mp4 can be uploaded")
     if not file.is_file() or file.stat().st_size == 0:
         die(f"{file.name} is missing or empty")
+    if a.set_thumbnail:
+        check_channel(file, a.qa, a.channel)
+        sha = digest(file)
+        row = next((r for r in reversed(log_rows()) if r.get("sha256") == sha), None) or die(f"{file.name} is not in the upload log")
+        if a.dry_run:
+            print(f"dry run: would set the thumbnail of {row['url']}: {thumbnail.check(file)[1:]}")
+            return
+        result = set_thumbnail(youtube(secret, token, a.auth, a.channel), row["video_id"], file)
+        log_thumbnail(row["video_id"], result)
+        sys.exit(result["thumbnail"] != "set")
+    if a.noon_midnight and (a.morning_drop or a.privacy or a.publish_at):
+        die("--noon-midnight picks the time itself: leave out --morning-drop, --privacy and --publish-at")
     if not a.title or len(a.title) > 100 or re.search("[<>]", a.title + a.description):
         die("--title is required, up to 100 characters; no < or > in the title or description")
     if len(a.description.encode()) > 5000:
@@ -202,28 +283,34 @@ def main():
     when = parse_time(a.publish_at) if a.publish_at else None
     if a.morning_drop and not a.privacy and not when:
         when = next_morning(a.morning_hour)
+    if a.noon_midnight:
+        when = next_twelve()
     privacy = a.privacy or "private"
     if when and privacy != "private":
         die("--publish-at only works with --privacy private (YouTube makes it public at that time)")
     if when and when <= datetime.now(timezone.utc) + timedelta(minutes=10):
         die("--publish-at must be at least 10 minutes ahead; YouTube publishes at once if the time has passed")
+    check_channel(file, a.qa, a.channel)
     info = probe(file)
     if a.test:
         if file != TEST_CLIP or privacy != "private" or when or info["secs"] > 10:
             die("--test only uploads out/test_clip.mp4 (10 s or less), private and unscheduled")
     else:
         check_qa(file, info, a.qa)
-    with open(file, "rb") as f:
-        h = hashlib.sha256()
-        for part in iter(lambda: f.read(1 << 20), b""):
-            h.update(part)
-    sha = h.hexdigest()
+    sha = digest(file)
     before = next((r for r in log_rows() if r.get("sha256") == sha), None)
     if before and not a.again and not a.test:
         die(f"already uploaded as {before['url']}; use --again to upload it twice")
     publish_at = utc(when) if when else None
     print(f"{file.name}: {file.stat().st_size / 1e6:.1f} MB, {info['secs']:.1f}s, {privacy}" + (f", public at {publish_at} ({when.astimezone():%a %d %b %H:%M} local)" if when else ""))
     if a.dry_run:
+        if not a.test:
+            path, problem, text = thumbnail.check(file)
+            print(f"WARNING: thumbnail {path.name}: {problem}. The video would go up without it; make one with: python scripts/thumbnail.py out/{file.name}" if problem
+                  else f"thumbnail: would upload {path.name} ({text}, limit {thumbnail.MAX_BYTES:,})")
+            blank = thumbnail.blank_opening(file)
+            if blank:
+                print(f"WARNING: opening of {file.name}: {blank}")
         print("dry run: all guards passed, nothing uploaded")
         return
 
@@ -250,7 +337,9 @@ def main():
     }
     with open(LOG, "a", encoding="utf8") as f:
         f.write(json.dumps(row, ensure_ascii=False) + "\n")
-    print(f"uploaded in {time.time() - t0:.0f}s: {row['url']} ({row['privacy']}) on {row['channel']}\nmanage: https://studio.youtube.com/video/{res['id']}/edit")
+    print(f"uploaded in {time.time() - t0:.0f}s: {row['url']} ({row['privacy']}) on {row['channel']}\nmanage: https://studio.youtube.com/video/{res['id']}/edit", flush=True)
+    if not a.test:
+        log_thumbnail(res["id"], set_thumbnail(yt, res["id"], file))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,67 @@
+{
+ "entry": "night1/lituya/src/index.ts",
+ "composition": "Lituya",
+ "publicDir": "night1/lituya/public",
+ "timing": "night1/lituya/src/timing.json",
+ "storyboard": "night1/lituya/script_storyboard.md",
+ "every": 3,
+ "checks": [
+  {
+   "say": "lituya bay",
+   "show": "LITUYA BAY"
+  },
+  {
+   "say": "seventeen hundred and twenty feet",
+   "show": "1,720 ft"
+  },
+  {
+   "say": "empire state building",
+   "show": "EMPIRE STATE BUILDING"
+  },
+  {
+   "say": "bare rock",
+   "show": "BARE ROCK"
+  },
+  {
+   "say": "seven-year-old",
+   "show": "SON, AGE 7"
+  },
+  {
+   "say": "fifty-eight",
+   "show": "1958"
+  },
+  {
+   "say": "a huge fault",
+   "show": "FAIRWEATHER FAULT"
+  },
+  {
+   "say": "two and a half minutes",
+   "show": "2:30"
+  },
+  {
+   "say": "ninety million",
+   "show": "90 MILLION"
+  },
+  {
+   "say": "two hundred and fifty",
+   "show": "250"
+  },
+  {
+   "say": "pocket of air",
+   "show": "AIR POCKET"
+  },
+  {
+   "say": "a hundred feet",
+   "show": "100 ft"
+  },
+  {
+   "say": "a hundred miles",
+   "show": "100 mph"
+  },
+  {
+   "say": "all the chain",
+   "show": "240 ft"
+  }
+ ],
+ "thumb": 8.9
+}

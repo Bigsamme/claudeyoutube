@@ -1,0 +1,1022 @@
+{
+ "schema": 2,
+ "film": "window",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "total": 2468,
+ "timed_by": "voice",
+ "declared": true,
+ "sequences": [
+  {
+   "scene": "hook",
+   "act": "hook",
+   "from": 0,
+   "to": 65,
+   "method": "scene_3d",
+   "beats": [
+    "hook-1"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "city",
+   "act": "city",
+   "from": 65,
+   "to": 363,
+   "method": "versus",
+   "beats": [
+    "city-1",
+    "city-2",
+    "city-3",
+    "city-4"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "window_person",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "class",
+   "act": "class",
+   "from": 363,
+   "to": 643,
+   "method": "cutaway",
+   "beats": [
+    "class-1",
+    "class-2",
+    "class-3",
+    "class-4"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "facade_windows",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "space",
+   "act": "space",
+   "from": 643,
+   "to": 902,
+   "method": "line_up",
+   "beats": [
+    "space-1",
+    "space-2",
+    "space-3",
+    "space-4"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "sky_in_window",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "fall",
+   "act": "fall",
+   "from": 902,
+   "to": 1489,
+   "method": "cutaway",
+   "beats": [
+    "fall-1",
+    "fall-2",
+    "fall-3",
+    "fall-4",
+    "fall-5",
+    "fall-6",
+    "fall-7"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "earth_edge",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "street",
+   "act": "city",
+   "from": 1489,
+   "to": 1582,
+   "method": "cutaway",
+   "beats": [
+    "street-1"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "city_below",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "land",
+   "act": "land",
+   "from": 1582,
+   "to": 1697,
+   "method": "scene_3d",
+   "beats": [
+    "land-1",
+    "land-2"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "facade_windows",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "burst",
+   "act": "burst",
+   "from": 1697,
+   "to": 1923,
+   "method": "cutaway",
+   "beats": [
+    "burst-1",
+    "burst-2",
+    "burst-3"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "room_window",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "after",
+   "act": "after",
+   "from": 1923,
+   "to": 2162,
+   "method": "cutaway",
+   "beats": [
+    "after-1",
+    "after-2",
+    "after-3",
+    "after-4"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "ambulance_street",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "proof",
+   "act": "proof",
+   "from": 2162,
+   "to": 2302,
+   "method": "real_picture",
+   "beats": [
+    "proof-1",
+    "proof-2"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "payoff",
+   "act": "payoff",
+   "from": 2302,
+   "to": 2468,
+   "method": "scene_3d",
+   "beats": [
+    "payoff-1",
+    "payoff-2"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "black_fragment",
+    "axis": "zoom_in"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "id": "hook-1",
+   "scene": "hook",
+   "from": 0,
+   "to": 65,
+   "start_s": 0.0,
+   "end_s": 2.43,
+   "duration_s": 2.43,
+   "say": "You have two minutes to leave this window.",
+   "visual": "from behind: a person right at a big window, over the snowy city a blazing fireball draws its trail",
+   "text": {
+    "layer": "label",
+    "show": [
+     "GET AWAY"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "window_person",
+    "exit_anchor": "window_person",
+    "media_mode": "blender_3d"
+   },
+   "enters": "opening"
+  },
+  {
+   "id": "city-1",
+   "scene": "city",
+   "from": 65,
+   "to": 143,
+   "start_s": 2.43,
+   "end_s": 4.77,
+   "duration_s": 2.33,
+   "say": "Nobody in this Russian city knows that.",
+   "visual": "back out of the window: one lit window becomes a wall of windows, the block stands in snow",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "city",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "window_person",
+    "exit_anchor": "whole_block",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "city-2",
+   "scene": "city",
+   "from": 143,
+   "to": 246,
+   "start_s": 4.77,
+   "end_s": 8.2,
+   "duration_s": 3.43,
+   "say": "They just saw a second sun tear across the morning sky.",
+   "visual": "up over the roofs: the fireball tears across the sky, shadows of the blocks swing round",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "city",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "whole_block",
+    "exit_anchor": "fireball_trail",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "city-3",
+   "scene": "city",
+   "from": 246,
+   "to": 287,
+   "start_s": 8.2,
+   "end_s": 9.57,
+   "duration_s": 1.37,
+   "say": "But there was no sound.",
+   "visual": "the double trail hangs there, the city lies still",
+   "text": {
+    "layer": "label",
+    "show": [
+     "NO SOUND"
+    ]
+   },
+   "continuity": {
+    "act": "city",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "fireball_trail",
+    "exit_anchor": "fireball_trail",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "city-4",
+   "scene": "city",
+   "from": 287,
+   "to": 363,
+   "start_s": 9.57,
+   "end_s": 12.3,
+   "duration_s": 2.73,
+   "say": "So they run to the glass, to see what it was.",
+   "visual": "down again: silhouette after silhouette appears behind the panes",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "city",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "fireball_trail",
+    "exit_anchor": "facade_windows",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "class-1",
+   "scene": "class",
+   "from": 363,
+   "to": 453,
+   "start_s": 12.3,
+   "end_s": 15.1,
+   "duration_s": 2.8,
+   "say": "In one classroom, forty-four kids are running too.",
+   "visual": "out of a school window into the room: the kids rush to the glass",
+   "text": {
+    "layer": "label",
+    "show": [
+     "44 KIDS"
+    ]
+   },
+   "continuity": {
+    "act": "class",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "facade_windows",
+    "exit_anchor": "whole_class",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "class-2",
+   "scene": "class",
+   "from": 453,
+   "to": 535,
+   "start_s": 15.1,
+   "end_s": 17.83,
+   "duration_s": 2.73,
+   "say": "But the teacher orders all of them under their desks.",
+   "visual": "the teacher points down, the kids turn round and dive under the desks",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "class",
+    "camera_axis": "pan_right",
+    "entry_anchor": "whole_class",
+    "exit_anchor": "class_teacher",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "class-3",
+   "scene": "class",
+   "from": 535,
+   "to": 601,
+   "start_s": 17.83,
+   "end_s": 20.03,
+   "duration_s": 2.2,
+   "say": "And then, nothing happens.",
+   "visual": "the clock over the door ticks, nobody moves",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "class",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "class_teacher",
+    "exit_anchor": "wall_clock",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "class-4",
+   "scene": "class",
+   "from": 601,
+   "to": 643,
+   "start_s": 20.03,
+   "end_s": 21.67,
+   "duration_s": 1.63,
+   "say": "So was she wrong?",
+   "visual": "across the still room to the window: only a trail of smoke behind it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "class",
+    "camera_axis": "pan_left",
+    "entry_anchor": "wall_clock",
+    "exit_anchor": "sky_in_window",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "space-1",
+   "scene": "space",
+   "from": 643,
+   "to": 712,
+   "start_s": 21.67,
+   "end_s": 23.73,
+   "duration_s": 2.07,
+   "say": "That second sun was a space rock,",
+   "visual": "through the window into space: the rock tumbles towards us",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "space",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "sky_in_window",
+    "exit_anchor": "space_rock",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "space-2",
+   "scene": "space",
+   "from": 712,
+   "to": 795,
+   "start_s": 23.73,
+   "end_s": 26.5,
+   "duration_s": 2.77,
+   "say": "as wide as a six-story building is tall.",
+   "visual": "a six-story house builds up beside it as a ghost, exactly as tall as the rock is wide",
+   "text": {
+    "layer": "label",
+    "show": [
+     "SIX STORIES WIDE"
+    ]
+   },
+   "continuity": {
+    "act": "space",
+    "camera_axis": "orbit",
+    "entry_anchor": "space_rock",
+    "exit_anchor": "space_rock",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "space-3",
+   "scene": "space",
+   "from": 795,
+   "to": 839,
+   "start_s": 26.5,
+   "end_s": 27.97,
+   "duration_s": 1.47,
+   "say": "No telescope saw it coming,",
+   "visual": "back: the rock shrinks to a speck in front of the blazing sun, the view of a telescope on Earth drowns in light",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "space",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "space_rock",
+    "exit_anchor": "sun_glare",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "space-4",
+   "scene": "space",
+   "from": 839,
+   "to": 902,
+   "start_s": 27.97,
+   "end_s": 30.27,
+   "duration_s": 2.3,
+   "say": "because it came from the direction of the sun.",
+   "visual": "its dashed path runs out of the sun straight to the Earth",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "space",
+    "camera_axis": "pan_right",
+    "entry_anchor": "sun_glare",
+    "exit_anchor": "earth_edge",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "fall-1",
+   "scene": "fall",
+   "from": 902,
+   "to": 996,
+   "start_s": 30.27,
+   "end_s": 33.2,
+   "duration_s": 2.93,
+   "say": "It hits the air at more than forty thousand miles an hour,",
+   "visual": "the rock ploughs into the first air and becomes a fireball",
+   "text": {
+    "layer": "label",
+    "show": [
+     "40,000+ MPH"
+    ]
+   },
+   "continuity": {
+    "act": "fall",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "earth_edge",
+    "exit_anchor": "burning_rock",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "fall-2",
+   "scene": "fall",
+   "from": 996,
+   "to": 1072,
+   "start_s": 33.2,
+   "end_s": 35.73,
+   "duration_s": 2.53,
+   "say": "and blows apart about eighteen miles up.",
+   "visual": "it bursts; a ruler runs up from the city, an airliner flies far below",
+   "text": {
+    "layer": "label",
+    "show": [
+     "18 MILES UP"
+    ]
+   },
+   "continuity": {
+    "act": "fall",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "burning_rock",
+    "exit_anchor": "burst_point",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "fall-3",
+   "scene": "fall",
+   "from": 1072,
+   "to": 1133,
+   "start_s": 35.73,
+   "end_s": 37.77,
+   "duration_s": 2.03,
+   "say": "The light gets down here instantly.",
+   "visual": "a sheet of light is on the ground in the same moment",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "fall",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "burst_point",
+    "exit_anchor": "city_below",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "fall-4",
+   "scene": "fall",
+   "from": 1133,
+   "to": 1229,
+   "start_s": 37.77,
+   "end_s": 40.97,
+   "duration_s": 3.2,
+   "say": "But the blast is slow, like thunder after lightning.",
+   "visual": "the shock wave crawls down from the trail, ring by ring",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "fall",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "city_below",
+    "exit_anchor": "blast_front",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "fall-5",
+   "scene": "fall",
+   "from": 1229,
+   "to": 1354,
+   "start_s": 40.97,
+   "end_s": 45.13,
+   "duration_s": 4.17,
+   "say": "Only this thunder comes from an explosion as big as thirty Hiroshima bombs.",
+   "visual": "thirty small fireballs light up one after the other inside the front",
+   "text": {
+    "layer": "label",
+    "show": [
+     "30",
+     "HIROSHIMA BOMBS"
+    ]
+   },
+   "continuity": {
+    "act": "fall",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "blast_front",
+    "exit_anchor": "blast_front",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "fall-6",
+   "scene": "fall",
+   "from": 1354,
+   "to": 1405,
+   "start_s": 45.13,
+   "end_s": 46.83,
+   "duration_s": 1.7,
+   "say": "And it's still on its way.",
+   "visual": "the front sinks on, the ruler shows how far it has come",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "fall",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "blast_front",
+    "exit_anchor": "blast_front",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "fall-7",
+   "scene": "fall",
+   "from": 1405,
+   "to": 1489,
+   "start_s": 46.83,
+   "end_s": 49.7,
+   "duration_s": 2.87,
+   "say": "Up here, there's just a silent trail of smoke.",
+   "visual": "the cold trail drifts, the camera sinks with the front towards the city",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "fall",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "blast_front",
+    "exit_anchor": "city_below",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "street-1",
+   "scene": "street",
+   "from": 1489,
+   "to": 1582,
+   "start_s": 49.7,
+   "end_s": 53.13,
+   "duration_s": 3.43,
+   "say": "Down there, faces against the glass.",
+   "visual": "close to the windows: a face behind every pane, the trail mirrored in the glass",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "city",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "city_below",
+    "exit_anchor": "facade_windows",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "land-1",
+   "scene": "land",
+   "from": 1582,
+   "to": 1644,
+   "start_s": 53.13,
+   "end_s": 54.8,
+   "duration_s": 1.67,
+   "say": "Then it lands.",
+   "visual": "the window from inside, an empty chair in front of it; it bulges and bursts into the room",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "land",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "facade_windows",
+    "exit_anchor": "room_window",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "land-2",
+   "scene": "land",
+   "from": 1644,
+   "to": 1697,
+   "start_s": 54.8,
+   "end_s": 56.63,
+   "duration_s": 1.83,
+   "say": "Windows explode inward,",
+   "visual": "the shards fly slowly past the camera, the curtain is thrown up",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "land",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "room_window",
+    "exit_anchor": "room_window",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "burst-1",
+   "scene": "burst",
+   "from": 1697,
+   "to": 1732,
+   "start_s": 56.63,
+   "end_s": 57.73,
+   "duration_s": 1.1,
+   "say": "all over the city.",
+   "visual": "the wave runs over the fronts, row after row of windows goes, snow falls off the roofs",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "burst",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "room_window",
+    "exit_anchor": "whole_block",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "burst-2",
+   "scene": "burst",
+   "from": 1732,
+   "to": 1818,
+   "start_s": 57.73,
+   "end_s": 60.6,
+   "duration_s": 2.87,
+   "say": "More than three thousand apartment buildings lose glass.",
+   "visual": "higher: block behind block goes dark",
+   "text": {
+    "layer": "label",
+    "show": [
+     "3,000+ BUILDINGS"
+    ]
+   },
+   "continuity": {
+    "act": "burst",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "whole_block",
+    "exit_anchor": "city_wide",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "burst-3",
+   "scene": "burst",
+   "from": 1818,
+   "to": 1923,
+   "start_s": 60.6,
+   "end_s": 64.4,
+   "duration_s": 3.8,
+   "say": "About fifteen hundred people get hurt, most of them by the windows.",
+   "visual": "blue lights of ambulances run through the streets",
+   "text": {
+    "layer": "label",
+    "show": [
+     "1,500 HURT"
+    ]
+   },
+   "continuity": {
+    "act": "burst",
+    "camera_axis": "pan_right",
+    "entry_anchor": "city_wide",
+    "exit_anchor": "ambulance_street",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "after-1",
+   "scene": "after",
+   "from": 1923,
+   "to": 2009,
+   "start_s": 64.4,
+   "end_s": 66.97,
+   "duration_s": 2.57,
+   "say": "And the classroom? The glass flies in there too.",
+   "visual": "the still room, all under the desks, then the window goes and the glass sails over the desks",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "after",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "ambulance_street",
+    "exit_anchor": "whole_class",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "after-2",
+   "scene": "after",
+   "from": 2009,
+   "to": 2088,
+   "start_s": 66.97,
+   "end_s": 69.6,
+   "duration_s": 2.63,
+   "say": "The teacher is still standing, and she's badly cut.",
+   "visual": "she stands at the door with her arm before her face, glass on the floor",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "after",
+    "camera_axis": "pan_right",
+    "entry_anchor": "whole_class",
+    "exit_anchor": "class_teacher",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "after-3",
+   "scene": "after",
+   "from": 2088,
+   "to": 2134,
+   "start_s": 69.6,
+   "end_s": 71.13,
+   "duration_s": 1.53,
+   "say": "But all forty-four kids?",
+   "visual": "the kids come out from under the desks one by one",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "after",
+    "camera_axis": "pan_left",
+    "entry_anchor": "class_teacher",
+    "exit_anchor": "class_desks",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "after-4",
+   "scene": "after",
+   "from": 2134,
+   "to": 2162,
+   "start_s": 71.13,
+   "end_s": 72.37,
+   "duration_s": 1.23,
+   "say": "Not a scratch.",
+   "visual": "all of them stand there, in one piece",
+   "text": {
+    "layer": "label",
+    "show": [
+     "NOT A SCRATCH"
+    ]
+   },
+   "continuity": {
+    "act": "after",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "class_desks",
+    "exit_anchor": "class_desks",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "proof-1",
+   "scene": "proof",
+   "from": 2162,
+   "to": 2238,
+   "start_s": 72.37,
+   "end_s": 74.6,
+   "duration_s": 2.23,
+   "say": "This is a real piece of that rock.",
+   "visual": "the real photo of a fragment of the meteorite",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "proof",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "black_fragment",
+    "exit_anchor": "black_fragment",
+    "media_mode": "archival_plate"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "proof-2",
+   "scene": "proof",
+   "from": 2238,
+   "to": 2302,
+   "start_s": 74.6,
+   "end_s": 77.0,
+   "duration_s": 2.4,
+   "say": "And somehow, it killed nobody.",
+   "visual": "back until the whole stone is there",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "proof",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "black_fragment",
+    "exit_anchor": "black_fragment",
+    "media_mode": "archival_plate"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "payoff-1",
+   "scene": "payoff",
+   "from": 2302,
+   "to": 2390,
+   "start_s": 77.0,
+   "end_s": 79.67,
+   "duration_s": 2.67,
+   "say": "So if the sky ever flashes without a sound,",
+   "visual": "the quiet room; without a sound the light flares up in the window, shadows sweep over the floor",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "black_fragment",
+    "exit_anchor": "quiet_room",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "payoff-2",
+   "scene": "payoff",
+   "from": 2390,
+   "to": 2468,
+   "start_s": 79.67,
+   "end_s": 82.27,
+   "duration_s": 2.6,
+   "say": "don't go and look. Start counting.",
+   "visual": "the camera moves up to somebody who already stands at the glass, the fireball in the sky: the first picture",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "quiet_room",
+    "exit_anchor": "window_person",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  }
+ ],
+ "loop": 14
+}

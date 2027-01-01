@@ -1,0 +1,30 @@
+{
+ "title": "One Drill Swallowed This Entire Lake",
+ "accent": "#FFC21A",
+ "idea": "A steel tower tips into a huge hole in water that is only ten feet deep: how can that be, and where does it go? The film answers both.",
+ "text": "ONLY 10 FT|DEEP?",
+ "mark": "DEEP?",
+ "text_box": [
+  0.05,
+  0.05,
+  0.95,
+  0.27
+ ],
+ "subject": [
+  0.2,
+  0.3,
+  0.9,
+  0.75
+ ],
+ "pictures": [
+  {
+   "image": "night1/peigneur/thumb_rig.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "pop": false
+  }
+ ]
+}

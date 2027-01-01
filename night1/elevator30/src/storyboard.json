@@ -1,0 +1,292 @@
+{
+ "schema": 2,
+ "film": "elevator30",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "total": 841,
+ "timed_by": "voice",
+ "declared": true,
+ "sequences": [
+  {
+   "scene": "shaft",
+   "act": "mechanism",
+   "from": 0,
+   "to": 841,
+   "beats": [
+    "shaft-1",
+    "shaft-2",
+    "shaft-3",
+    "shaft-4",
+    "shaft-5",
+    "shaft-6",
+    "shaft-7",
+    "shaft-8",
+    "shaft-9",
+    "shaft-10",
+    "shaft-11"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "id": "shaft-1",
+   "scene": "shaft",
+   "from": 0,
+   "to": 81,
+   "start_s": 0.0,
+   "end_s": 2.7,
+   "duration_s": 2.7,
+   "say": "The cable just snapped. You're still fine.",
+   "visual": "the bundle of ropes above a glass car whips apart in red sparks, a person stands inside",
+   "text": {
+    "layer": "label",
+    "show": [
+     "CABLE SNAPPED"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "car_roof",
+    "exit_anchor": "car_roof",
+    "media_mode": "blender_3d"
+   },
+   "enters": "opening"
+  },
+  {
+   "id": "shaft-2",
+   "scene": "shaft",
+   "from": 81,
+   "to": 200,
+   "start_s": 2.7,
+   "end_s": 6.67,
+   "duration_s": 3.97,
+   "say": "This elevator hangs from several steel ropes, and a single one could hold it.",
+   "visual": "time rolls back, the ropes are whole again and one of them lights up amber",
+   "text": {
+    "layer": "label",
+    "show": [
+     "1 ROPE HOLDS IT"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "car_roof",
+    "exit_anchor": "rope_bundle",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "shaft-3",
+   "scene": "shaft",
+   "from": 200,
+   "to": 280,
+   "start_s": 6.67,
+   "end_s": 9.33,
+   "duration_s": 2.67,
+   "say": "But say they all break. You drop.",
+   "visual": "all of them tear, the car starts to fall and the floors race upwards",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "rope_bundle",
+    "exit_anchor": "falling_car",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "shaft-4",
+   "scene": "shaft",
+   "from": 280,
+   "to": 351,
+   "start_s": 9.33,
+   "end_s": 11.7,
+   "duration_s": 2.37,
+   "say": "High above, a small wheel spins with you,",
+   "visual": "up the shaft to the governor: a toothed amber wheel spinning faster and faster",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "falling_car",
+    "exit_anchor": "governor_wheel",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "shaft-5",
+   "scene": "shaft",
+   "from": 351,
+   "to": 398,
+   "start_s": 11.7,
+   "end_s": 13.27,
+   "duration_s": 1.57,
+   "say": "and it feels the speed.",
+   "visual": "two weights inside the wheel swing outwards, the faster the wider",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "governor_wheel",
+    "exit_anchor": "governor_wheel",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "shaft-6",
+   "scene": "shaft",
+   "from": 398,
+   "to": 481,
+   "start_s": 13.27,
+   "end_s": 16.03,
+   "duration_s": 2.77,
+   "say": "Just a quarter too fast, and it bites its own rope.",
+   "visual": "jaws snap shut on the thin rope that runs over the wheel",
+   "text": {
+    "layer": "label",
+    "show": [
+     "25% TOO FAST"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "governor_wheel",
+    "exit_anchor": "governor_wheel",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "shaft-7",
+   "scene": "shaft",
+   "from": 481,
+   "to": 534,
+   "start_s": 16.03,
+   "end_s": 17.8,
+   "duration_s": 1.77,
+   "say": "That yanks a lever, and steel wedges",
+   "visual": "down along the taut rope to the lever at the car, which flips up",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "governor_wheel",
+    "exit_anchor": "wedge_brake",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "shaft-8",
+   "scene": "shaft",
+   "from": 534,
+   "to": 575,
+   "start_s": 17.8,
+   "end_s": 19.17,
+   "duration_s": 1.37,
+   "say": "slam into the rails.",
+   "visual": "both wedges hit the rail, sparks shoot up",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "wedge_brake",
+    "exit_anchor": "wedge_brake",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "shaft-9",
+   "scene": "shaft",
+   "from": 575,
+   "to": 672,
+   "start_s": 19.17,
+   "end_s": 22.4,
+   "duration_s": 3.23,
+   "say": "The harder you fall, the tighter they grip.",
+   "visual": "wedges climb their taper and press on the rail from both sides, sparks fly",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "wedge_brake",
+    "exit_anchor": "wedge_brake",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "shaft-10",
+   "scene": "shaft",
+   "from": 672,
+   "to": 788,
+   "start_s": 22.4,
+   "end_s": 26.27,
+   "duration_s": 3.87,
+   "say": "You stop. Shaken, stuck between floors, alive.",
+   "visual": "back out: the car hangs still between two floors, both brakes glow, the person straightens up",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "wedge_brake",
+    "exit_anchor": "falling_car",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "shaft-11",
+   "scene": "shaft",
+   "from": 788,
+   "to": 841,
+   "start_s": 26.27,
+   "end_s": 28.03,
+   "duration_s": 1.77,
+   "say": "Now watch it again.",
+   "visual": "in again to the roof where the ropes are whole for one last moment",
+   "text": {
+    "layer": "none"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "falling_car",
+    "exit_anchor": "car_roof",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  }
+ ]
+}

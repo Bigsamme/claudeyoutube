@@ -1,0 +1,25 @@
+// Vredefort. World units are kilometres, everything at true scale unless a comment in scenes.tsx says otherwise.
+## hook | tense | - | cut through the crust: blue morning sky on top, slate rock that glows amber with depth | the depth itself is the strangest thing, so the first picture is one deep cut | hook
+Fifteen miles | the crust cut open: a drill hole stops halfway, an amber line lies at fifteen miles, Everest stands on it as a ghost and is far too short | continuous_camera_rig | zoom_out | deep_line | 15 MILES
+At Vredefort, | up to the surface: a farm with a tractor, tiny on top of the cut | continuous_camera_rig | zoom_in | deep_line > farm_ground
+Nobody dug | back down: a glowing column of rock rushes up from the amber line and stops right under the farm | continuous_camera_rig | zoom_out | farm_ground > rock_column
+## space | low | - | the real satellite picture in its slate frame, tan fields and dark hills | right after the claim the real scar | proof
+From space, | the real NASA picture: half a ring of dark hills around pale fields | archival_plate | match_cut | rock_column > ring_of_hills
+## impact | tense | - | two billion years ago: bare red land without a plant, hazy orange sky, black space above | an alien Earth, so nobody expects farms here | mechanism
+Two billion | the space rock hangs above the air, the outline of Manhattan beside it is just as long | continuous_camera_rig | zoom_in | space_rock | MANHATTAN
+From the | it falls the whole way, a ruler counts down, the camera falls with it | continuous_camera_rig | zoom_out | space_rock > ground_zero
+It punched | flash; the ground is thrown aside and a bowl opens, Everest stands on its floor and does not reach the rim | continuous_camera_rig | zoom_in | ground_zero > hole_floor
+But a | the walls crack and start to slide, the floor trembles | continuous_camera_rig | zoom_in | hole_floor
+The floor | the floor shoots up through the hole, layers and all | continuous_camera_rig | zoom_out | hole_floor > middle_peak
+## drop | bright | - | a drop of water, macro, cool blue morning light | the same movement everybody has seen in a sink | drop
+Hit hard | the peak of rock becomes a peak of water that sinks back into a still surface | continuous_camera_rig | zoom_in | middle_peak
+Think of | a drop falls, the surface sinks into a bowl, then the middle jumps up as a column | continuous_camera_rig | zoom_out | middle_peak > water_column
+## rebound | tense | - | the red land again, dust in the air, glowing melt | back at the real size of it, now the viewer knows the movement | rebound
+Here, the | the same column, made of rock layers bent upwards | continuous_camera_rig | zoom_out | water_column > rock_mountain
+Within minutes, | it stands far above the land, falls back, and the bent layers stop on end | continuous_camera_rig | zoom_in | rock_mountain > crater_middle
+## scar | low | - | the crater from straight above, red land, dark rings, glowing melt in the middle | only from above the width can be seen | scar
+The scar | ring after ring appears, a ruler crosses all of it, the outline of Manhattan lies in the middle | continuous_camera_rig | zoom_out | crater_middle > whole_crater | 150+ MILES / MANHATTAN
+So where's | rain clouds cross, rivers cut, the rings fade away and pale land with the half ring of hills is left | continuous_camera_rig | zoom_in | whole_crater > ring_roots
+## home | warm | - | cut through the land of today, clear light, every layer in its own colour, standing on end | the answer has to be seen in one line: the drive leads into the deep | payoff
+Today, you | a car crosses the upright layers from left to right, the depth its rock came from counts up | continuous_camera_rig | pan_right | ring_roots > deep_core | 15 MILES DOWN
+And in | down to the field in the middle: the tractor pulls its plow, amber rock right under the soil | continuous_camera_rig | zoom_in | deep_core > farm_ground

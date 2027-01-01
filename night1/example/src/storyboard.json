@@ -1,0 +1,458 @@
+{
+ "schema": 2,
+ "film": "example",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "total": 943,
+ "timed_by": "voice",
+ "declared": true,
+ "sequences": [
+  {
+   "scene": "hook",
+   "act": "hook",
+   "from": 0,
+   "to": 72,
+   "beats": [
+    "hook-1"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "scale",
+   "act": "scale",
+   "from": 72,
+   "to": 217,
+   "beats": [
+    "scale-1",
+    "scale-2"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "blast_ring_center",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "evidence",
+   "act": "evidence",
+   "from": 217,
+   "to": 441,
+   "beats": [
+    "evidence-1",
+    "evidence-2",
+    "evidence-3"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "flattened_area",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "mechanism",
+   "act": "mechanism",
+   "from": 441,
+   "to": 805,
+   "beats": [
+    "mechanism-1",
+    "mechanism-2",
+    "mechanism-3",
+    "mechanism-4",
+    "mechanism-5",
+    "mechanism-6"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "standing_trunks",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "photo",
+   "act": "proof",
+   "from": 805,
+   "to": 858,
+   "beats": [
+    "photo-1"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "anchor_lock",
+    "frames": 12,
+    "anchor": "fallen_trunks",
+    "axis": "match_cut"
+   }
+  },
+  {
+   "scene": "payoff",
+   "act": "payoff",
+   "from": 858,
+   "to": 943,
+   "beats": [
+    "payoff-1"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "fallen_trunks",
+    "axis": "zoom_out"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "id": "hook-1",
+   "scene": "hook",
+   "from": 0,
+   "to": 72,
+   "start_s": 0.0,
+   "end_s": 2.57,
+   "duration_s": 2.57,
+   "say": "This blast left no crater. How?",
+   "visual": "the star of fallen trees from above; an amber ring closes round the middle that stayed up",
+   "text": {
+    "layer": "label",
+    "show": [
+     "NO CRATER",
+     "?"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "blast_ring_center",
+    "exit_anchor": "blast_ring_center",
+    "media_mode": "blender_3d"
+   },
+   "enters": "opening"
+  },
+  {
+   "id": "scale-1",
+   "scene": "scale",
+   "from": 72,
+   "to": 134,
+   "start_s": 2.57,
+   "end_s": 4.47,
+   "duration_s": 1.9,
+   "say": "Siberia, nineteen oh eight.",
+   "visual": "out of the ring: the camera rises through the clouds, the star of fallen trees shrinks in an endless forest",
+   "text": {
+    "layer": "label",
+    "show": [
+     "SIBERIA, 1908"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "blast_ring_center",
+    "exit_anchor": "flattened_area",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "scale-2",
+   "scene": "scale",
+   "from": 134,
+   "to": 217,
+   "start_s": 4.47,
+   "end_s": 7.4,
+   "duration_s": 2.93,
+   "say": "One explosion flattens a forest bigger than London.",
+   "visual": "the front runs outwards and lays the trees down up to the butterfly-shaped edge, then London's outline is drawn on the same ground at the same scale",
+   "text": {
+    "layer": "label",
+    "show": [
+     "830 SQ MI",
+     "LONDON, 607 SQ MI"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "flattened_area",
+    "exit_anchor": "flattened_area",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "evidence-1",
+   "scene": "evidence",
+   "from": 217,
+   "to": 309,
+   "start_s": 7.4,
+   "end_s": 10.3,
+   "duration_s": 2.9,
+   "say": "Nineteen years later, scientists finally reach the center,",
+   "visual": "flight over the dead forest towards the middle, every trunk points away from it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "evidence",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "flattened_area",
+    "exit_anchor": "blast_center",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "evidence-2",
+   "scene": "evidence",
+   "from": 309,
+   "to": 349,
+   "start_s": 10.3,
+   "end_s": 11.63,
+   "duration_s": 1.33,
+   "say": "expecting a giant hole.",
+   "visual": "the crater they hoped for, drawn as a ghost into the real ground of the middle",
+   "text": {
+    "layer": "label",
+    "show": [
+     "EXPECTED CRATER"
+    ]
+   },
+   "continuity": {
+    "act": "evidence",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "blast_center",
+    "exit_anchor": "blast_center",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "evidence-3",
+   "scene": "evidence",
+   "from": 349,
+   "to": 441,
+   "start_s": 11.63,
+   "end_s": 15.1,
+   "duration_s": 3.47,
+   "say": "Instead, they find the trees still standing.",
+   "visual": "the ghost dissolves, the camera sinks to eye level between bare trunks that stand like poles, two explorers walk in",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "evidence",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "blast_center",
+    "exit_anchor": "standing_trunks",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "mechanism-1",
+   "scene": "mechanism",
+   "from": 441,
+   "to": 499,
+   "start_s": 15.1,
+   "end_s": 16.63,
+   "duration_s": 1.53,
+   "say": "It never hit the ground.",
+   "visual": "the trunks shrink to a tree line, the camera climbs a ruler into the sky, a glowing trail comes in and stops high above the ground",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "standing_trunks",
+    "exit_anchor": "burst_point",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "mechanism-2",
+   "scene": "mechanism",
+   "from": 499,
+   "to": 580,
+   "start_s": 16.63,
+   "end_s": 19.33,
+   "duration_s": 2.7,
+   "say": "Most likely, a space rock the size of an apartment building",
+   "visual": "into the head of the trail: the rock, and beside it the pale ghost of an apartment building at the same scale",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "burst_point",
+    "exit_anchor": "space_rock",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "mechanism-3",
+   "scene": "mechanism",
+   "from": 580,
+   "to": 634,
+   "start_s": 19.33,
+   "end_s": 21.13,
+   "duration_s": 1.8,
+   "say": "burst about five miles up.",
+   "visual": "it bursts; the camera is thrown back until the ruler shows how high, next to the ghost of Everest",
+   "text": {
+    "layer": "label",
+    "show": [
+     "5 MILES UP",
+     "EVEREST"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "space_rock",
+    "exit_anchor": "burst_point",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "mechanism-4",
+   "scene": "mechanism",
+   "from": 634,
+   "to": 659,
+   "start_s": 21.13,
+   "end_s": 21.97,
+   "duration_s": 0.83,
+   "say": "Straight below,",
+   "visual": "down with the wave: it comes straight from above and hits the tree line",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "burst_point",
+    "exit_anchor": "stripped_trunks",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "mechanism-5",
+   "scene": "mechanism",
+   "from": 659,
+   "to": 746,
+   "start_s": 21.97,
+   "end_s": 24.87,
+   "duration_s": 2.9,
+   "say": "the blast stripped the branches but left the trunks upright.",
+   "visual": "the branches fly off every tree, the trunks hold",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "stripped_trunks",
+    "exit_anchor": "stripped_trunks",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "mechanism-6",
+   "scene": "mechanism",
+   "from": 746,
+   "to": 805,
+   "start_s": 24.87,
+   "end_s": 27.23,
+   "duration_s": 2.37,
+   "say": "Everywhere else, trees fell outward.",
+   "visual": "the same camera glides on along the tree line: here the wave comes from the side and the trees topple outwards one after the other",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "pan_right",
+    "entry_anchor": "stripped_trunks",
+    "exit_anchor": "fallen_trunks",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "photo-1",
+   "scene": "photo",
+   "from": 805,
+   "to": 858,
+   "start_s": 27.23,
+   "end_s": 28.67,
+   "duration_s": 1.43,
+   "say": "The biggest impact in recorded",
+   "visual": "the real photo of 1929: trunks lying side by side, all in one direction",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "proof",
+    "camera_axis": "match_cut",
+    "entry_anchor": "fallen_trunks",
+    "exit_anchor": "fallen_trunks",
+    "media_mode": "archival_plate"
+   },
+   "enters": "anchor_lock"
+  },
+  {
+   "id": "payoff-1",
+   "scene": "payoff",
+   "from": 858,
+   "to": 943,
+   "start_s": 28.67,
+   "end_s": 31.43,
+   "duration_s": 2.77,
+   "say": "history never even landed.",
+   "visual": "out of the photo into the star from above, time runs back into the first frame of the film",
+   "text": {
+    "layer": "label",
+    "show": [
+     "CRATER: NONE"
+    ]
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "fallen_trunks",
+    "exit_anchor": "blast_ring_center",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  }
+ ]
+}

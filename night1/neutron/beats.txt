@@ -1,0 +1,38 @@
+// A neutron star (20 km) over Manhattan (21.6 km). Blender: the city set in kilometres (hook, guess, payoff), the Earth in space (tear), two stars (crash). Drawn: the scales, the dying star, the coin. The star is dimmed: a real one would blind you.
+## hook | alien | - | blue hour over New York: amber city lights, dark rivers, one pale blue ball that lights everything from above | the whole claim is one picture: a ball as wide as the island is long | hook | scene_3d
+This ball outweighs | the glowing ball hangs over the lit island, its light on the rivers | blender_3d | zoom_in | star_over_city | HEAVIER THAN THE SUN
+And it would | the camera backs off and rises: ball and island side by side, a ruler on each | blender_3d | zoom_out | star_over_city > island_length | STAR: 12 MILES / MANHATTAN: 13 MILES
+So what happens | down over the harbour towards the towers, the ball becomes the sky | blender_3d | zoom_in | island_length > towers_below
+This is a | low over the roofs, looking up at its mottled skin | blender_3d | tilt_up | towers_below > star_skin | SIMULATION
+## scale | alien | - | dark blue hall of space, the ball lit from inside, a brass balance | things everybody knows on the other pan | scale | cutaway
+At highway speed, | a road round the ball's edge, a small red car drives over it, a clock runs with it | continuous_camera_rig | pan_right | star_skin > far_edge | 12 MINUTES ACROSS
+Yet it's as | back: the ball sits on one pan of a giant balance, Earths pour onto the other until the beam is level | continuous_camera_rig | zoom_out | far_edge > earth_pile | 500,000 EARTHS
+A single sugar | a cube the size of a sugar lump on a small balance, a whole mountain on the other side, and it holds | continuous_camera_rig | zoom_in | earth_pile > sugar_cube | ONE SUGAR CUBE
+## heart | warm | - | the hot inside of a giant star, orange to white | from the cube to where it came from: inside a star | origin | cutaway
+How? Because this | a giant star cut open, a white heart beating in the middle | continuous_camera_rig | zoom_in | sugar_cube > star_heart
+Then the fuel | the glow dies, the layers rush inwards and the heart shrinks to a hard blue ball | continuous_camera_rig | zoom_in | star_heart > shrunken_heart
+until even its | inside the ball: atoms with wide empty shells are pressed flat until only packed grains are left | continuous_camera_rig | zoom_in | shrunken_heart > crushed_atoms
+## gravity | tense | - | a sunny lawn above, the blue glowing ground of the star below | the same coin, the same height, two worlds in one tall picture | gravity | versus
+So what does | the crushed grains become the ground of the star; above it the Earth's lawn, a person holds a coin on each | continuous_camera_rig | zoom_out | crushed_atoms > two_worlds
+On Earth, a | the coin falls to the grass and bounces | continuous_camera_rig | tilt_up | two_worlds > earth_coin | 10 MPH
+Here, it hits | the same coin is a streak, then a white flash | continuous_camera_rig | tilt_down | earth_coin > star_coin | 3,000,000+ MPH
+## guess | tense | - | the city of the first picture, darker, the ball sinking | what everybody expects now | guess | scene_3d
+So surely, this | the ball comes down on the towers, the streets turn white under it | blender_3d | zoom_in | star_coin > towers_below
+## tear | tense | - | black space, one hard white-blue light above, the real face of the Earth below | the answer happens far away from the city | tear | scene_3d
+But it never | back out: the whole Earth, still in one piece, a bright point high above it | blender_3d | zoom_out | towers_below > whole_earth
+It's still farther | the Moon's path lies between them, the star is outside it | blender_3d | zoom_out | whole_earth > moon_path | FARTHER THAN THE MOON
+and already it | closer to the Earth: the near side swells towards the star | blender_3d | zoom_in | moon_path > near_side
+that the whole | the globe is drawn out like an egg, cracks glow, the crust lifts off in plates | blender_3d | zoom_in | near_side > breaking_earth
+and comes apart. | the pieces stream towards the star | blender_3d | zoom_out | breaking_earth
+## photo | low | - | the real photograph in its slate frame | the real thing, after its worst day | proof | real_picture
+This tiny dot | the real Hubble photo, closer and closer to one white dot | archival_plate | zoom_in | real_dot
+Luckily, it's hundreds | back out, the dot is lost among the stars | archival_plate | zoom_out | real_dot
+## crash | alien | - | deep black, two blue-white balls, then gold | the turn: destruction makes something | crash | scene_3d
+But here's the | one dot becomes two balls that circle each other | blender_3d | zoom_in | real_dot > star_pair
+Sometimes, two of | they spiral in and touch, a white flash | blender_3d | zoom_in | star_pair > flash_point
+And in the | a shell of glowing wreckage opens, its sparks turn to gold | blender_3d | zoom_out | flash_point > gold_cloud
+Atoms like gold. | gold grains sail past the lens | blender_3d | zoom_in | gold_cloud | GOLD
+## payoff | warm | - | the city of the first picture, only its own amber lights, a gold ring in front | back to Manhattan with the answer | payoff | scene_3d
+So no, this | the empty sky over the lit island | blender_3d | zoom_out | gold_cloud > empty_sky
+But pieces of | a gold ring stands on a ledge in front of the city, light runs round it | blender_3d | tilt_down | empty_sky > gold_ring
+In the wedding | the camera goes through the ring, and in the ring hangs the ball: the first picture | blender_3d | zoom_out | gold_ring > star_over_city

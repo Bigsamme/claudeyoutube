@@ -1,0 +1,4 @@
+[["boom","the cable",0.4],["rumble","the cable",0.22,2],["whoosh","this elevator",0.16],["bell","hold it",0.05],
+ ["boom","all break",0.4],["wind","all break",0.16,3],["rise","you drop",0.07,1.2],["wind","you drop",0.2,4],["whoosh","high above",0.16],["tick","wheel spins",0.03,4],
+ ["shutter","bites its",0.3],["boom","bites its",0.24],["whoosh","that yanks",0.16],["boom","slam into",0.4],["rumble","slam into",0.32,3.4],["wind","the harder",0.16,1.6],
+ ["hush","you stop",0.8],["boom","you stop",0.3],["whoosh","now watch",0.15],["rise","@end",0.12,1.1]]

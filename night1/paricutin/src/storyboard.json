@@ -1,0 +1,594 @@
+{
+ "schema": 2,
+ "film": "paricutin",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "total": 2326,
+ "timed_by": "voice",
+ "declared": true,
+ "sequences": [
+  {
+   "scene": "hook",
+   "act": "hook",
+   "from": 0,
+   "to": 841,
+   "beats": [
+    "hook-1",
+    "hook-2",
+    "hook-3",
+    "hook-4",
+    "hook-5",
+    "hook-6"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "photo",
+   "act": "proof",
+   "from": 841,
+   "to": 910,
+   "beats": [
+    "photo-1"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "anchor_lock",
+    "frames": 12,
+    "anchor": "grown_cone",
+    "axis": "match_cut"
+   }
+  },
+  {
+   "scene": "inside",
+   "act": "mechanism",
+   "from": 910,
+   "to": 1280,
+   "beats": [
+    "inside-1",
+    "inside-2",
+    "inside-3",
+    "inside-4"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "pan",
+    "frames": 10,
+    "anchor": "real_cone",
+    "axis": "tilt_down"
+   }
+  },
+  {
+   "scene": "lava",
+   "act": "consequence",
+   "from": 1280,
+   "to": 1773,
+   "beats": [
+    "lava-1",
+    "lava-2",
+    "lava-3",
+    "lava-4"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "whole_mountain",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "tower",
+   "act": "evidence",
+   "from": 1773,
+   "to": 1876,
+   "beats": [
+    "tower-1"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "anchor_lock",
+    "frames": 12,
+    "anchor": "church",
+    "axis": "match_cut"
+   }
+  },
+  {
+   "scene": "payoff",
+   "act": "payoff",
+   "from": 1876,
+   "to": 2326,
+   "beats": [
+    "payoff-1",
+    "payoff-2",
+    "payoff-3",
+    "payoff-4"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "old_volcano",
+    "axis": "zoom_in"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "id": "hook-1",
+   "scene": "hook",
+   "from": 0,
+   "to": 89,
+   "start_s": 0.0,
+   "end_s": 2.97,
+   "duration_s": 2.97,
+   "say": "This volcano was a cornfield yesterday.",
+   "visual": "a steaming black cone stands in the middle of a golden cornfield, a farmer in a straw hat looks up at it, glowing rocks fly",
+   "text": {
+    "layer": "label",
+    "show": [
+     "1 DAY OLD"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "young_cone",
+    "exit_anchor": "young_cone",
+    "media_mode": "blender_3d"
+   },
+   "enters": "opening"
+  },
+  {
+   "id": "hook-2",
+   "scene": "hook",
+   "from": 89,
+   "to": 229,
+   "start_s": 2.97,
+   "end_s": 7.63,
+   "duration_s": 4.67,
+   "say": "One day earlier, a farmer named Dionisio Pulido was burning brush right here.",
+   "visual": "time runs back: the cone sinks into the ground, dry corn stands again, the camera comes down to the farmer",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "young_cone",
+    "exit_anchor": "farmer",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-3",
+   "scene": "hook",
+   "from": 229,
+   "to": 390,
+   "start_s": 7.63,
+   "end_s": 13.0,
+   "duration_s": 5.37,
+   "say": "Then his field cracked open. The ground swelled up until it was taller than he was.",
+   "visual": "a glowing crack runs through the rows, the ground beside the farmer swells up over his head, he steps back",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "farmer",
+    "exit_anchor": "crack",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-4",
+   "scene": "hook",
+   "from": 390,
+   "to": 518,
+   "start_s": 13.0,
+   "end_s": 17.27,
+   "duration_s": 4.27,
+   "say": "It hissed. It stank of rotten eggs. So he got out of there.",
+   "visual": "smoke and glowing bits burst out of the crack, he turns and leaves",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "crack",
+    "exit_anchor": "smoking_field",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-5",
+   "scene": "hook",
+   "from": 518,
+   "to": 663,
+   "start_s": 17.27,
+   "end_s": 22.1,
+   "duration_s": 4.83,
+   "say": "By the next day, his field was under a hill as tall as a fifteen-story building.",
+   "visual": "the cone bursts up out of the crack and buries the field, the camera flies back",
+   "text": {
+    "layer": "label",
+    "show": [
+     "50 m IN ONE DAY"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "smoking_field",
+    "exit_anchor": "young_cone",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-6",
+   "scene": "hook",
+   "from": 663,
+   "to": 841,
+   "start_s": 22.1,
+   "end_s": 28.37,
+   "duration_s": 6.27,
+   "say": "But it kept growing. Within a week, it had doubled. Within a year, it was as tall as the Eiffel Tower.",
+   "visual": "the cone doubles, then grows until the ghost of the Eiffel Tower beside it is no taller",
+   "text": {
+    "layer": "label",
+    "show": [
+     "1 WEEK: 100+ m",
+     "1 YEAR: 336 m"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "young_cone",
+    "exit_anchor": "grown_cone",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "photo-1",
+   "scene": "photo",
+   "from": 841,
+   "to": 910,
+   "start_s": 28.37,
+   "end_s": 30.67,
+   "duration_s": 2.3,
+   "say": "And yes, this is a real photo.",
+   "visual": "the real 1943 photograph: a person in a shawl looks at the smoking cone",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "proof",
+    "camera_axis": "match_cut",
+    "entry_anchor": "grown_cone",
+    "exit_anchor": "real_cone",
+    "media_mode": "archival_plate"
+   },
+   "enters": "anchor_lock"
+  },
+  {
+   "id": "inside-1",
+   "scene": "inside",
+   "from": 910,
+   "to": 981,
+   "start_s": 30.67,
+   "end_s": 32.7,
+   "duration_s": 2.03,
+   "say": "So where did all that rock come from?",
+   "visual": "down through the layers under the cone to the magma",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "real_cone",
+    "exit_anchor": "magma",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "pan"
+  },
+  {
+   "id": "inside-2",
+   "scene": "inside",
+   "from": 981,
+   "to": 1103,
+   "start_s": 32.7,
+   "end_s": 36.77,
+   "duration_s": 4.07,
+   "say": "Magma had found a brand new way up, straight through solid ground.",
+   "visual": "a glowing finger of magma pushes up through the layers and breaks the surface",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "magma",
+    "exit_anchor": "vent",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "inside-3",
+   "scene": "inside",
+   "from": 1103,
+   "to": 1218,
+   "start_s": 36.77,
+   "end_s": 40.6,
+   "duration_s": 3.83,
+   "say": "Gas blew it to pieces in the air, so it rained back down around the hole.",
+   "visual": "glowing pieces fly out, cool black and rain down on both sides, a pile grows round the hole",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "vent",
+    "exit_anchor": "pile",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "inside-4",
+   "scene": "inside",
+   "from": 1218,
+   "to": 1280,
+   "start_s": 40.6,
+   "end_s": 43.0,
+   "duration_s": 2.4,
+   "say": "The whole mountain is just the pile.",
+   "visual": "back: arrows of falling pieces, layer on layer, the pile is the mountain",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "pile",
+    "exit_anchor": "whole_mountain",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "lava-1",
+   "scene": "lava",
+   "from": 1280,
+   "to": 1412,
+   "start_s": 43.0,
+   "end_s": 47.07,
+   "duration_s": 4.07,
+   "say": "Then came the lava. But it crawled, so people had time to leave.",
+   "visual": "a wall of black and red lava creeps in from the volcano, people walk away from it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "consequence",
+    "camera_axis": "pan_right",
+    "entry_anchor": "whole_mountain",
+    "exit_anchor": "lava_front",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "lava-2",
+   "scene": "lava",
+   "from": 1412,
+   "to": 1519,
+   "start_s": 47.07,
+   "end_s": 50.63,
+   "duration_s": 3.57,
+   "say": "It swallowed two entire towns, and it killed nobody.",
+   "visual": "the lava pushes over the houses and round the church",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "consequence",
+    "camera_axis": "pan_right",
+    "entry_anchor": "lava_front",
+    "exit_anchor": "church",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "lava-3",
+   "scene": "lava",
+   "from": 1519,
+   "to": 1659,
+   "start_s": 50.63,
+   "end_s": 55.3,
+   "duration_s": 4.67,
+   "say": "The ash cloud was worse. It made its own lightning. Three people died.",
+   "visual": "up to the ash cloud: lightning jumps through it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "consequence",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "church",
+    "exit_anchor": "ash_cloud",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "lava-4",
+   "scene": "lava",
+   "from": 1659,
+   "to": 1773,
+   "start_s": 55.3,
+   "end_s": 59.17,
+   "duration_s": 3.87,
+   "say": "Then, nine years after that first crack, it just stopped.",
+   "visual": "the glow and the cloud die, only stars and a cold black mountain are left; the camera comes down to the tower",
+   "text": {
+    "layer": "label",
+    "show": [
+     "9 YEARS LATER"
+    ]
+   },
+   "continuity": {
+    "act": "consequence",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "ash_cloud",
+    "exit_anchor": "church",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "tower-1",
+   "scene": "tower",
+   "from": 1773,
+   "to": 1876,
+   "start_s": 59.17,
+   "end_s": 62.93,
+   "duration_s": 3.77,
+   "say": "Today, one church tower still sticks out of the lava.",
+   "visual": "the real photo of 2026: the church tower stands in the lava, the volcano behind it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "evidence",
+    "camera_axis": "match_cut",
+    "entry_anchor": "church",
+    "exit_anchor": "old_volcano",
+    "media_mode": "archival_plate"
+   },
+   "enters": "anchor_lock"
+  },
+  {
+   "id": "payoff-1",
+   "scene": "payoff",
+   "from": 1876,
+   "to": 1932,
+   "start_s": 62.93,
+   "end_s": 64.4,
+   "duration_s": 1.47,
+   "say": "And here's the strange part.",
+   "visual": "the dead grey volcano from the air, no smoke",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "old_volcano",
+    "exit_anchor": "old_volcano",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "payoff-2",
+   "scene": "payoff",
+   "from": 1932,
+   "to": 2147,
+   "start_s": 64.4,
+   "end_s": 71.57,
+   "duration_s": 7.17,
+   "say": "It will never erupt again. Volcanoes of this kind only get one shot. So the next eruption here has to open somewhere new.",
+   "visual": "the camera rises: behind it stands one old cone after another, up to the horizon",
+   "text": {
+    "layer": "label",
+    "show": [
+     "ONE SHOT ONLY"
+    ]
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "old_volcano",
+    "exit_anchor": "cone_field",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "payoff-3",
+   "scene": "payoff",
+   "from": 2147,
+   "to": 2243,
+   "start_s": 71.57,
+   "end_s": 74.77,
+   "duration_s": 3.2,
+   "say": "There are already about fourteen hundred vents around it.",
+   "visual": "farther up: hundreds of cones light up in amber",
+   "text": {
+    "layer": "label",
+    "show": [
+     "ABOUT 1,400 VENTS"
+    ]
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "cone_field",
+    "exit_anchor": "all_cones",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "payoff-4",
+   "scene": "payoff",
+   "from": 2243,
+   "to": 2326,
+   "start_s": 74.77,
+   "end_s": 77.53,
+   "duration_s": 2.77,
+   "say": "Maybe the next one is under somebody's corn.",
+   "visual": "down to a cornfield between them, a farmer at work, a thin crack begins to smoke behind them",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "all_cones",
+    "exit_anchor": "next_field",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  }
+ ]
+}

@@ -1,0 +1,969 @@
+{
+ "schema": 2,
+ "film": "jascon",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "total": 2795,
+ "timed_by": "voice",
+ "declared": true,
+ "sequences": [
+  {
+   "scene": "hook",
+   "act": "hook",
+   "from": 0,
+   "to": 95,
+   "beats": [
+    "hook-1"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "found",
+   "act": "found",
+   "from": 95,
+   "to": 433,
+   "beats": [
+    "found-1",
+    "found-2",
+    "found-3",
+    "found-4"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "hand_grip",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "sinking",
+   "act": "sinking",
+   "from": 433,
+   "to": 888,
+   "beats": [
+    "sinking-1",
+    "sinking-2",
+    "sinking-3",
+    "sinking-4",
+    "sinking-5",
+    "sinking-6"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "whole_wreck",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "pocket",
+   "act": "pocket",
+   "from": 888,
+   "to": 1291,
+   "beats": [
+    "pocket-1",
+    "pocket-2",
+    "pocket-3",
+    "pocket-4",
+    "pocket-5"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "whole_wreck",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "breath",
+   "act": "breath",
+   "from": 1291,
+   "to": 2184,
+   "beats": [
+    "breath-1",
+    "breath-2",
+    "breath-3",
+    "breath-4",
+    "breath-5",
+    "breath-6",
+    "breath-7",
+    "breath-8"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "whole_wreck",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "light",
+   "act": "light",
+   "from": 2184,
+   "to": 2260,
+   "beats": [
+    "light-1"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "whole_cabin",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "rescue",
+   "act": "rescue",
+   "from": 2260,
+   "to": 2501,
+   "beats": [
+    "rescue-1",
+    "rescue-2",
+    "rescue-3"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "cabin_door",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "proof",
+   "act": "proof",
+   "from": 2501,
+   "to": 2550,
+   "beats": [
+    "proof-1"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "chamber",
+   "act": "chamber",
+   "from": 2550,
+   "to": 2658,
+   "beats": [
+    "chamber-1"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "rising_bell",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "payoff",
+   "act": "payoff",
+   "from": 2658,
+   "to": 2795,
+   "beats": [
+    "payoff-1",
+    "payoff-2",
+    "payoff-3"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "ship_chamber",
+    "axis": "zoom_in"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "id": "hook-1",
+   "scene": "hook",
+   "from": 0,
+   "to": 95,
+   "start_s": 0.0,
+   "end_s": 3.43,
+   "duration_s": 3.43,
+   "say": "This hand should be dead. It just grabbed a diver.",
+   "visual": "a bare hand out of the dark doorway clamps round the wrist of a diver, in the beam of a torch, silt whirls",
+   "text": {
+    "layer": "label",
+    "show": [
+     "IT GRABBED BACK"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "hand_grip",
+    "exit_anchor": "hand_grip",
+    "media_mode": "blender_3d"
+   },
+   "enters": "opening"
+  },
+  {
+   "id": "found-1",
+   "scene": "found",
+   "from": 95,
+   "to": 198,
+   "start_s": 3.43,
+   "end_s": 6.6,
+   "duration_s": 3.17,
+   "say": "The divers came to this sunken tugboat to bring up bodies.",
+   "visual": "out of the grip: the diver in the flooded corridor with his yellow helmet and lamp, half in the door",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "found",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "hand_grip",
+    "exit_anchor": "cabin_door",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "found-2",
+   "scene": "found",
+   "from": 198,
+   "to": 270,
+   "start_s": 6.6,
+   "end_s": 9.0,
+   "duration_s": 2.4,
+   "say": "But one man is still breathing in here.",
+   "visual": "on into the cabin: chest-deep in water stands a man, his breath clouds under the ceiling",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "found",
+    "camera_axis": "pan_right",
+    "entry_anchor": "cabin_door",
+    "exit_anchor": "cook_in_cabin",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "found-3",
+   "scene": "found",
+   "from": 270,
+   "to": 387,
+   "start_s": 9.0,
+   "end_s": 12.9,
+   "duration_s": 3.9,
+   "say": "He's the ship's cook, and he's been down here for sixty hours.",
+   "visual": "he looks round in his pocket of air, everything hangs upside down: bunk, panels, door; the hours count up",
+   "text": {
+    "layer": "label",
+    "show": [
+     "60 HOURS"
+    ]
+   },
+   "continuity": {
+    "act": "found",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "cook_in_cabin",
+    "exit_anchor": "whole_cabin",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "found-4",
+   "scene": "found",
+   "from": 387,
+   "to": 433,
+   "start_s": 12.9,
+   "end_s": 14.7,
+   "duration_s": 1.8,
+   "say": "So how is he alive?",
+   "visual": "back until the whole tug lies there keel up in the dark, one small window of light in it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "found",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "whole_cabin",
+    "exit_anchor": "whole_wreck",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "sinking-1",
+   "scene": "sinking",
+   "from": 433,
+   "to": 511,
+   "start_s": 14.7,
+   "end_s": 17.03,
+   "duration_s": 2.33,
+   "say": "It starts at night, off Nigeria.",
+   "visual": "time runs back: up from the dark sea floor to the moonlit surface, the tug rides the swell, lamps on",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "sinking",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "whole_wreck",
+    "exit_anchor": "tug_on_swell",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "sinking-2",
+   "scene": "sinking",
+   "from": 511,
+   "to": 584,
+   "start_s": 17.03,
+   "end_s": 19.47,
+   "duration_s": 2.43,
+   "say": "A heavy swell rolls the tug over.",
+   "visual": "a big swell lifts one side, the tug rolls right over",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "sinking",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "tug_on_swell",
+    "exit_anchor": "tug_on_swell",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "sinking-3",
+   "scene": "sinking",
+   "from": 584,
+   "to": 693,
+   "start_s": 19.47,
+   "end_s": 23.1,
+   "duration_s": 3.63,
+   "say": "Water tears through it, and throws the cook into a small cabin.",
+   "visual": "cut open while she rolls: water shoots through the corridor and throws the cook into the cabin",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "sinking",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "tug_on_swell",
+    "exit_anchor": "sinking_cabin",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "sinking-4",
+   "scene": "sinking",
+   "from": 693,
+   "to": 748,
+   "start_s": 23.1,
+   "end_s": 24.93,
+   "duration_s": 1.83,
+   "say": "Then the ship hits the sea floor,",
+   "visual": "she falls keel up along a depth ruler and hits the sand in a cloud of silt",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "sinking",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "sinking_cabin",
+    "exit_anchor": "whole_wreck",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "sinking-5",
+   "scene": "sinking",
+   "from": 748,
+   "to": 825,
+   "start_s": 24.93,
+   "end_s": 27.5,
+   "duration_s": 2.57,
+   "say": "upside down, a hundred feet deep.",
+   "visual": "the silt rises round the keel, the ruler shows how deep",
+   "text": {
+    "layer": "label",
+    "show": [
+     "100 FT DOWN"
+    ]
+   },
+   "continuity": {
+    "act": "sinking",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_wreck",
+    "exit_anchor": "whole_wreck",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "sinking-6",
+   "scene": "sinking",
+   "from": 825,
+   "to": 888,
+   "start_s": 27.5,
+   "end_s": 29.73,
+   "duration_s": 2.23,
+   "say": "Eleven of his crewmates don't make it.",
+   "visual": "silence: the silt settles, the lamps of the ship go out one after the other, only one small pocket stays faintly lit",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "sinking",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_wreck",
+    "exit_anchor": "whole_wreck",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "pocket-1",
+   "scene": "pocket",
+   "from": 888,
+   "to": 955,
+   "start_s": 29.73,
+   "end_s": 31.83,
+   "duration_s": 2.1,
+   "say": "But his head is still above water.",
+   "visual": "into the cabin: his head breaks out of the black water, he gasps under the ceiling",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "pocket",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_wreck",
+    "exit_anchor": "cook_in_cabin",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "pocket-2",
+   "scene": "pocket",
+   "from": 955,
+   "to": 1059,
+   "start_s": 31.83,
+   "end_s": 35.3,
+   "duration_s": 3.47,
+   "say": "The ship has trapped a pocket of air, about four feet high.",
+   "visual": "a ruler grows from the water line to the ceiling",
+   "text": {
+    "layer": "label",
+    "show": [
+     "4 FEET OF AIR"
+    ]
+   },
+   "continuity": {
+    "act": "pocket",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "cook_in_cabin",
+    "exit_anchor": "air_pocket",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "pocket-3",
+   "scene": "pocket",
+   "from": 1059,
+   "to": 1123,
+   "start_s": 35.3,
+   "end_s": 37.43,
+   "duration_s": 2.13,
+   "say": "It's pitch black and freezing.",
+   "visual": "the light sinks to almost nothing, he shivers, only his outline is left",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "pocket",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "air_pocket",
+    "exit_anchor": "air_pocket",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "pocket-4",
+   "scene": "pocket",
+   "from": 1123,
+   "to": 1211,
+   "start_s": 37.43,
+   "end_s": 40.37,
+   "duration_s": 2.93,
+   "say": "So he rips panels off the walls, and builds a raft.",
+   "visual": "two panels come off the wall, drop on the water, he pulls himself up on them",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "pocket",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "air_pocket",
+    "exit_anchor": "whole_cabin",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "pocket-5",
+   "scene": "pocket",
+   "from": 1211,
+   "to": 1291,
+   "start_s": 40.37,
+   "end_s": 43.17,
+   "duration_s": 2.8,
+   "say": "He hammers on the steel. Nobody comes.",
+   "visual": "rings of sound run through the steel and out into the empty sea",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "pocket",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "whole_cabin",
+    "exit_anchor": "whole_wreck",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "breath-1",
+   "scene": "breath",
+   "from": 1291,
+   "to": 1349,
+   "start_s": 43.17,
+   "end_s": 44.97,
+   "duration_s": 1.8,
+   "say": "You'd think he'd run out of oxygen.",
+   "visual": "back in to the man on his raft, the air round him glows pale",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "breath",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_wreck",
+    "exit_anchor": "whole_cabin",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "breath-2",
+   "scene": "breath",
+   "from": 1349,
+   "to": 1464,
+   "start_s": 44.97,
+   "end_s": 48.8,
+   "duration_s": 3.83,
+   "say": "But down here, the sea squeezes air to a quarter of its size.",
+   "visual": "four rooms of air from the surface stand as a ghost over the pocket; arrows of water press in and squeeze them down into it",
+   "text": {
+    "layer": "label",
+    "show": [
+     "SQUEEZED TO 1/4"
+    ]
+   },
+   "continuity": {
+    "act": "breath",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "whole_cabin",
+    "exit_anchor": "whole_cabin",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "breath-3",
+   "scene": "breath",
+   "from": 1464,
+   "to": 1558,
+   "start_s": 48.8,
+   "end_s": 51.93,
+   "duration_s": 3.13,
+   "say": "So one small room holds four rooms of air.",
+   "visual": "the four ghost rooms rise out of the pocket again one by one, all this air is in there",
+   "text": {
+    "layer": "label",
+    "show": [
+     "4 ROOMS OF AIR"
+    ]
+   },
+   "continuity": {
+    "act": "breath",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "whole_cabin",
+    "exit_anchor": "whole_cabin",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "breath-4",
+   "scene": "breath",
+   "from": 1558,
+   "to": 1762,
+   "start_s": 51.93,
+   "end_s": 58.73,
+   "duration_s": 6.8,
+   "say": "No, the real killer is his own breath. Because every time he breathes out, he adds a little more carbon dioxide.",
+   "visual": "close to his face: every breath leaves a cloud of amber dots",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "breath",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_cabin",
+    "exit_anchor": "air_pocket",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "breath-5",
+   "scene": "breath",
+   "from": 1762,
+   "to": 1878,
+   "start_s": 58.73,
+   "end_s": 62.6,
+   "duration_s": 3.87,
+   "say": "By one estimate, it turns toxic after fifty-six hours.",
+   "visual": "the pocket fills with amber from the ceiling down, the hours run up to the limit",
+   "text": {
+    "layer": "label",
+    "show": [
+     "TOXIC: 56 HOURS"
+    ]
+   },
+   "continuity": {
+    "act": "breath",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "air_pocket",
+    "exit_anchor": "air_pocket",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "breath-6",
+   "scene": "breath",
+   "from": 1878,
+   "to": 1955,
+   "start_s": 62.6,
+   "end_s": 65.17,
+   "duration_s": 2.57,
+   "say": "He's in there for sixty.",
+   "visual": "the count runs past the limit",
+   "text": {
+    "layer": "label",
+    "show": [
+     "60 HOURS"
+    ]
+   },
+   "continuity": {
+    "act": "breath",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "air_pocket",
+    "exit_anchor": "air_pocket",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "breath-7",
+   "scene": "breath",
+   "from": 1955,
+   "to": 2045,
+   "start_s": 65.17,
+   "end_s": 68.17,
+   "duration_s": 3.0,
+   "say": "But the thing that trapped him was probably saving him.",
+   "visual": "total silence; the camera sinks to the line where air meets water",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "breath",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "air_pocket",
+    "exit_anchor": "water_line",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "breath-8",
+   "scene": "breath",
+   "from": 2045,
+   "to": 2184,
+   "start_s": 68.17,
+   "end_s": 72.93,
+   "duration_s": 4.77,
+   "say": "Seawater soaks up carbon dioxide. The ocean was cleaning his air.",
+   "visual": "the amber dots stream down into the water and go out, the air over it turns clear",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "breath",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "water_line",
+    "exit_anchor": "whole_cabin",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "light-1",
+   "scene": "light",
+   "from": 2184,
+   "to": 2260,
+   "start_s": 72.93,
+   "end_s": 75.47,
+   "duration_s": 2.53,
+   "say": "Then, a light. He reaches out.",
+   "visual": "a beam cuts through the flooded doorway, the diver's helmet slides in; the cook stretches out his arm and grips the wrist",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "light",
+    "camera_axis": "pan_left",
+    "entry_anchor": "whole_cabin",
+    "exit_anchor": "cabin_door",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "rescue-1",
+   "scene": "rescue",
+   "from": 2260,
+   "to": 2326,
+   "start_s": 75.47,
+   "end_s": 77.53,
+   "duration_s": 2.07,
+   "say": "And now the rescue could kill him.",
+   "visual": "out of the wreck: the diver leads him over the sand to a lit steel bell on a cable",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "rescue",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "cabin_door",
+    "exit_anchor": "diving_bell",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "rescue-2",
+   "scene": "rescue",
+   "from": 2326,
+   "to": 2432,
+   "start_s": 77.53,
+   "end_s": 81.07,
+   "duration_s": 3.53,
+   "say": "His body is so full of squeezed gas that if he goes straight up,",
+   "visual": "ghosts of him rise straight to the surface, in each one more and bigger bubbles",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "rescue",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "diving_bell",
+    "exit_anchor": "ghost_ascent",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rescue-3",
+   "scene": "rescue",
+   "from": 2432,
+   "to": 2501,
+   "start_s": 81.07,
+   "end_s": 83.43,
+   "duration_s": 2.37,
+   "say": "his blood fizzes like a shaken soda.",
+   "visual": "beside the last ghost a shaken soda bottle blows its cap and foams over",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "rescue",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "ghost_ascent",
+    "exit_anchor": "ghost_ascent",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "proof-1",
+   "scene": "proof",
+   "from": 2501,
+   "to": 2550,
+   "start_s": 83.43,
+   "end_s": 85.07,
+   "duration_s": 1.63,
+   "say": "So they bring him up under pressure,",
+   "visual": "the real photo of a Navy transfer bell coming out of the Atlantic",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "proof",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "rising_bell",
+    "exit_anchor": "rising_bell",
+    "media_mode": "archival_plate"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "chamber-1",
+   "scene": "chamber",
+   "from": 2550,
+   "to": 2658,
+   "start_s": 85.07,
+   "end_s": 88.73,
+   "duration_s": 3.67,
+   "say": "and let it out slowly. That takes more than two days.",
+   "visual": "the drawn bell on deck beside a steel chamber, cut open: he lies inside, sun and moon pass, the pressure needle sinks to normal",
+   "text": {
+    "layer": "label",
+    "show": [
+     "2+ DAYS"
+    ]
+   },
+   "continuity": {
+    "act": "chamber",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "rising_bell",
+    "exit_anchor": "ship_chamber",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "payoff-1",
+   "scene": "payoff",
+   "from": 2658,
+   "to": 2691,
+   "start_s": 88.73,
+   "end_s": 89.7,
+   "duration_s": 0.97,
+   "say": "And the cook?",
+   "visual": "he stands at the ship's edge in a diver's suit and yellow helmet and steps off",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "ship_chamber",
+    "exit_anchor": "deck_edge",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "payoff-2",
+   "scene": "payoff",
+   "from": 2691,
+   "to": 2748,
+   "start_s": 89.7,
+   "end_s": 91.6,
+   "duration_s": 1.9,
+   "say": "Years later, he went back down.",
+   "visual": "he sinks through bright water into the dark, bubbles stream up",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "deck_edge",
+    "exit_anchor": "cook_diver",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "payoff-3",
+   "scene": "payoff",
+   "from": 2748,
+   "to": 2795,
+   "start_s": 91.6,
+   "end_s": 93.17,
+   "duration_s": 1.57,
+   "say": "As a diver.",
+   "visual": "into the beam of his lamp: his gloved hand reaches forward into the dark, straight into the first picture",
+   "text": {
+    "layer": "label",
+    "show": [
+     "HE'S THE DIVER"
+    ]
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "cook_diver",
+    "exit_anchor": "reaching_glove",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  }
+ ]
+}

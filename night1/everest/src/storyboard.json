@@ -1,0 +1,549 @@
+{
+ "schema": 2,
+ "film": "everest",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "total": 2174,
+ "timed_by": "voice",
+ "declared": true,
+ "sequences": [
+  {
+   "scene": "hook",
+   "act": "hook",
+   "from": 0,
+   "to": 829,
+   "beats": [
+    "hook-1",
+    "hook-2",
+    "hook-3",
+    "hook-4",
+    "hook-5",
+    "hook-6"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "stack",
+   "act": "scale",
+   "from": 829,
+   "to": 1247,
+   "beats": [
+    "stack-1",
+    "stack-2",
+    "stack-3",
+    "stack-4"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "pan",
+    "frames": 10,
+    "anchor": "summit_top",
+    "axis": "tilt_up"
+   }
+  },
+  {
+   "scene": "rise",
+   "act": "reveal",
+   "from": 1247,
+   "to": 1573,
+   "beats": [
+    "rise-1",
+    "rise-2",
+    "rise-3"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "water_line",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "photo",
+   "act": "proof",
+   "from": 1573,
+   "to": 1715,
+   "beats": [
+    "photo-1"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "seabed",
+   "act": "origin",
+   "from": 1715,
+   "to": 2054,
+   "beats": [
+    "seabed-1",
+    "seabed-2",
+    "seabed-3"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "summit_rock",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "payoff",
+   "act": "payoff",
+   "from": 2054,
+   "to": 2174,
+   "beats": [
+    "payoff-1"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "new_peak",
+    "axis": "zoom_out"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "id": "hook-1",
+   "scene": "hook",
+   "from": 0,
+   "to": 101,
+   "start_s": 0.0,
+   "end_s": 3.37,
+   "duration_s": 3.37,
+   "say": "Drop Mount Everest into this hole. It vanishes.",
+   "visual": "Mount Everest hangs in the sky over a black trench cut open in the sea floor, a ship as a dot between them; loose rocks already fall",
+   "text": {
+    "layer": "label",
+    "show": [
+     "WILL IT FIT?"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "hanging_everest",
+    "exit_anchor": "hanging_everest",
+    "media_mode": "blender_3d"
+   },
+   "enters": "opening"
+  },
+  {
+   "id": "hook-2",
+   "scene": "hook",
+   "from": 101,
+   "to": 188,
+   "start_s": 3.37,
+   "end_s": 6.27,
+   "duration_s": 2.9,
+   "say": "This is a simulation, but the hole is real.",
+   "visual": "down through the surface into the open trench",
+   "text": {
+    "layer": "label",
+    "show": [
+     "SIMULATION"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "hanging_everest",
+    "exit_anchor": "trench_floor",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-3",
+   "scene": "hook",
+   "from": 188,
+   "to": 387,
+   "start_s": 6.27,
+   "end_s": 12.9,
+   "duration_s": 6.63,
+   "say": "So let go. Everest crashes into the sea and sinks into the Challenger Deep, the deepest place in the ocean.",
+   "visual": "back out: the mountain falls and goes into the sea, a ring of white water runs outwards",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "trench_floor",
+    "exit_anchor": "whole_view",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-4",
+   "scene": "hook",
+   "from": 387,
+   "to": 535,
+   "start_s": 12.9,
+   "end_s": 17.83,
+   "duration_s": 4.93,
+   "say": "One kilometer down, the last sunlight dies, and the mountain keeps falling.",
+   "visual": "closer: snow and rock turn from white to blue to black as they sink",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_view",
+    "exit_anchor": "sinking_summit",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-5",
+   "scene": "hook",
+   "from": 535,
+   "to": 662,
+   "start_s": 17.83,
+   "end_s": 22.07,
+   "duration_s": 4.23,
+   "say": "Then it hits the bottom, almost eleven kilometers under the waves.",
+   "visual": "the foot strikes the floor, mud billows up on both sides, a ruler runs down from the surface",
+   "text": {
+    "layer": "label",
+    "show": [
+     "10,935 m DOWN"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "sinking_summit",
+    "exit_anchor": "trench_floor",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-6",
+   "scene": "hook",
+   "from": 662,
+   "to": 829,
+   "start_s": 22.07,
+   "end_s": 27.7,
+   "duration_s": 5.63,
+   "say": "So where did the summit go? There's no island. It's buried under two whole kilometers of water.",
+   "visual": "up along the drowned mountain to its tip, a ruler of water over it",
+   "text": {
+    "layer": "label",
+    "show": [
+     "WHERE'S THE SUMMIT?",
+     "2 km OF WATER"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "trench_floor",
+    "exit_anchor": "summit_top",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "stack-1",
+   "scene": "stack",
+   "from": 829,
+   "to": 965,
+   "start_s": 27.7,
+   "end_s": 32.17,
+   "duration_s": 4.47,
+   "say": "Put the Burj Khalifa on top, the tallest building on Earth. Still underwater.",
+   "visual": "the tower lands on the summit, lights on, the camera climbs along it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "summit_top",
+    "exit_anchor": "first_tower",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "pan"
+  },
+  {
+   "id": "stack-2",
+   "scene": "stack",
+   "from": 965,
+   "to": 1047,
+   "start_s": 32.17,
+   "end_s": 34.9,
+   "duration_s": 2.73,
+   "say": "Add a second one. Still underwater.",
+   "visual": "a second tower drops onto the first one's tip",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "first_tower",
+    "exit_anchor": "second_tower",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "stack-3",
+   "scene": "stack",
+   "from": 1047,
+   "to": 1154,
+   "start_s": 34.9,
+   "end_s": 38.47,
+   "duration_s": 3.57,
+   "say": "Now add the Eiffel Tower, and you're still about a hundred meters short.",
+   "visual": "the Eiffel Tower lands on top, a gap to the surface stays",
+   "text": {
+    "layer": "label",
+    "show": [
+     "STILL 100 m SHORT"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "second_tower",
+    "exit_anchor": "eiffel_tip",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "stack-4",
+   "scene": "stack",
+   "from": 1154,
+   "to": 1247,
+   "start_s": 38.47,
+   "end_s": 41.63,
+   "duration_s": 3.17,
+   "say": "A ship could sail over the whole stack and never touch it.",
+   "visual": "the whole stack from the mountain to the waves, a ship passes over it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "eiffel_tip",
+    "exit_anchor": "water_line",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rise-1",
+   "scene": "rise",
+   "from": 1247,
+   "to": 1410,
+   "start_s": 41.63,
+   "end_s": 47.0,
+   "duration_s": 5.37,
+   "say": "But the highest mountain on Earth just fell into the sea. So the whole ocean has to rise, right?",
+   "visual": "the wall with its marks, the water laps at it, a dashed line at the old level",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "reveal",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "water_line",
+    "exit_anchor": "water_line",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "rise-2",
+   "scene": "rise",
+   "from": 1410,
+   "to": 1523,
+   "start_s": 47.0,
+   "end_s": 50.77,
+   "duration_s": 3.77,
+   "say": "It does. By less than the width of your finger.",
+   "visual": "the water creeps up by a hair, a finger beside it is far thicker",
+   "text": {
+    "layer": "label",
+    "show": [
+     "LESS THAN A FINGER"
+    ]
+   },
+   "continuity": {
+    "act": "reveal",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "water_line",
+    "exit_anchor": "finger",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rise-3",
+   "scene": "rise",
+   "from": 1523,
+   "to": 1573,
+   "start_s": 50.77,
+   "end_s": 52.5,
+   "duration_s": 1.73,
+   "say": "And here's the strangest part.",
+   "visual": "the camera sinks under the surface along the wall, everything goes quiet",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "reveal",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "finger",
+    "exit_anchor": "under_water",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "photo-1",
+   "scene": "photo",
+   "from": 1573,
+   "to": 1715,
+   "start_s": 52.5,
+   "end_s": 57.23,
+   "duration_s": 4.73,
+   "say": "Everest has been underwater before. Look at the real summit, the highest rock on Earth.",
+   "visual": "the real summit in morning light",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "proof",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "summit_rock",
+    "exit_anchor": "summit_rock",
+    "media_mode": "archival_plate"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "seabed-1",
+   "scene": "seabed",
+   "from": 1715,
+   "to": 1862,
+   "start_s": 57.23,
+   "end_s": 62.07,
+   "duration_s": 4.83,
+   "say": "It was once the floor of an ancient sea, and it still holds pieces of the animals that lived there,",
+   "visual": "the grey rock is a sea floor, sea lilies sway on it, trilobites crawl, shells lie about",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "origin",
+    "camera_axis": "pan_right",
+    "entry_anchor": "summit_rock",
+    "exit_anchor": "sea_animals",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "seabed-2",
+   "scene": "seabed",
+   "from": 1862,
+   "to": 1934,
+   "start_s": 62.07,
+   "end_s": 64.47,
+   "duration_s": 2.4,
+   "say": "more than four hundred million years ago.",
+   "visual": "pieces of them sink into the mud and turn into stone",
+   "text": {
+    "layer": "label",
+    "show": [
+     "OVER 400 MILLION",
+     "YEARS AGO"
+    ]
+   },
+   "continuity": {
+    "act": "origin",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "sea_animals",
+    "exit_anchor": "sea_animals",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "seabed-3",
+   "scene": "seabed",
+   "from": 1934,
+   "to": 2054,
+   "start_s": 64.47,
+   "end_s": 68.53,
+   "duration_s": 4.07,
+   "say": "Then India crashed into Asia, and the seabed went up into the sky.",
+   "visual": "the floor buckles between two continents and climbs out of the water into the sky until it is Everest",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "origin",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "sea_animals",
+    "exit_anchor": "new_peak",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "payoff-1",
+   "scene": "payoff",
+   "from": 2054,
+   "to": 2174,
+   "start_s": 68.53,
+   "end_s": 72.47,
+   "duration_s": 3.93,
+   "say": "So we didn't drown Mount Everest. We just put it back.",
+   "visual": "the mountain stands on the floor of the trench, small and dark under the bright sea; on the last words time runs back and it shoots up into the sky",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "new_peak",
+    "exit_anchor": "hanging_everest",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  }
+ ]
+}

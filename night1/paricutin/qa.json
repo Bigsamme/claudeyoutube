@@ -1,0 +1,44 @@
+{
+ "entry": "night1/paricutin/src/index.ts",
+ "composition": "Paricutin",
+ "publicDir": "night1/paricutin/public",
+ "timing": "night1/paricutin/src/timing.json",
+ "storyboard": "night1/paricutin/script_storyboard.md",
+ "every": 2,
+ "checks": [
+  {
+   "say": "fifteen-story building",
+   "show": "50 m IN ONE DAY"
+  },
+  {
+   "say": "had doubled",
+   "show": "1 WEEK: 100+ m"
+  },
+  {
+   "say": "eiffel tower",
+   "show": "1 YEAR: 336 m"
+  },
+  {
+   "say": "this is a real photo",
+   "show": "REAL PHOTO, 1943"
+  },
+  {
+   "say": "nine years after",
+   "show": "9 YEARS LATER"
+  },
+  {
+   "say": "church tower still",
+   "show": "REAL PHOTO, 2026"
+  },
+  {
+   "say": "only get one shot",
+   "show": "ONE SHOT ONLY"
+  },
+  {
+   "say": "about fourteen hundred",
+   "show": "ABOUT 1,400 VENTS"
+  }
+ ],
+ "hook": "1 DAY OLD",
+ "thumb": "night1/paricutin/thumb.json"
+}

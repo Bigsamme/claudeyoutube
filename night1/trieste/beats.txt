@@ -1,0 +1,159 @@
+// The dive of the Trieste, 23 January 1960. One fall through one ocean: the ship is the thing the eye follows from act to act.
+## hook | tense | - | black water nine kilometres down, only the ship's own lamps | the climax first: how alone they are | hook
+Nine kilometers under | close on the round window behind the steel ball: cracks race across the glass, the lamps flicker, the camera falls back | blender_3d | zoom_out | cracked_window > steel_ball | 9 KILOMETERS DOWN
+The two men | the steel ball under the huge striped hull, warm light in its little window | blender_3d | orbit | steel_ball
+Outside, the water | a pale ghost of a small car settles on one tiny square on the ball | remotion_overlay | zoom_in | steel_ball | 1 SMALL CAR / ON EVERY cm²
+Nobody can come | the camera backs away until the ship is a tiny lit toy in endless black | blender_3d | zoom_out | steel_ball > whole_ship
+So they have | arrow up, arrow down beside the tiny ship | remotion_overlay | orbit | whole_ship | GO HOME? / KEEP GOING?
+## men | tense | - | the real black and white photograph in its slate frame | faces make it real | faces
+This is them. | the real photo of Piccard and Walsh folded into the ball | archival_plate | zoom_in | whole_ship > two_men
+## day | tense | - | the real photograph of that morning, grey sea | the ship is real too, and the sea is rough | proof
+And this is | the real photo: Trieste low in the water, the destroyer escort behind | archival_plate | match_cut | two_men > whole_ship
+## balloon | bright | - | light blue drawing-board sea, the white hull with its black stripes cut open, amber gasoline | a machine is best understood opened up, in clear light | mechanism
+She's called the | the whole ship from the side, true colours, name on the tower | continuous_camera_rig | match_cut | whole_ship
+Almost all of | the hull turns to glass from bow to stern and fills with amber gasoline, the camera goes in | continuous_camera_rig | zoom_in | whole_ship > gasoline_tank | GASOLINE / 130,000 LITERS
+Gasoline is lighter | amber blobs rise like balloons inside the tank, arrows of lift grow; two syringes: air collapses, gasoline holds | continuous_camera_rig | zoom_in | gasoline_tank
+Under the balloon | down through the hull to the ball that hangs under it | continuous_camera_rig | tilt_down | gasoline_tank > steel_ball
+Its walls are | into the wall of the ball, a CD held against the steel as a ghost | continuous_camera_rig | zoom_in | steel_ball > ball_wall | 12.7 cm OF STEEL / CD: 12 cm
+Everything that has | back out: two small men inside, warm light, air bottles, instruments | continuous_camera_rig | zoom_out | ball_wall > steel_ball
+To sink, she | over to the funnel full of iron pellets | continuous_camera_rig | pan_left | steel_ball > pellet_hopper
+The pellets are | the coil round the throat glows, field lines hold the pellets like a cork | continuous_camera_rig | zoom_in | pellet_hopper | MAGNET ON
+If the power | the glow dies, iron pours out of both funnels, the ship lifts | continuous_camera_rig | zoom_out | pellet_hopper > whole_ship
+So going up | arrow up is easy; below the ship the water darkens without end | continuous_camera_rig | zoom_out | whole_ship
+## light | bright | - | grey morning swell, then every blue there is, to black: the true colours of sinking light | the light itself is the clock of the first kilometre | descent
+In the morning, | waves roll through, a two-storey house as a ghost beside them, the ship pitches | continuous_camera_rig | zoom_out | whole_ship > sea_surface
+Then the Trieste | foam closes over the tower, the camera sinks with her into calm blue | continuous_camera_rig | tilt_down | sea_surface > falling_ship
+She falls at | beside the falling ship a ghost of a person walks down a ruler and is faster | continuous_camera_rig | zoom_in | falling_ship | 1 METER A SECOND
+At forty meters, | a diver looks at her gauge and turns back up | continuous_camera_rig | tilt_down | falling_ship > forty_meters | 40 m
+Every ten meters, | a ruler of rungs, one atmosphere block after another stacks on the ship | continuous_camera_rig | zoom_out | forty_meters | EVERY 10 m / +1 ATMOSPHERE
+At two hundred, | the last green drifts by, the light thins out | continuous_camera_rig | tilt_down | forty_meters > sunlight_end | 200 m
+Three hundred and | a single diver with many tanks on a line | continuous_camera_rig | tilt_down | sunlight_end > diver_record | 332 m / DEEPEST SCUBA DIVE
+Going down took | his way down is one straight stroke, his way up a long staircase of stops | continuous_camera_rig | zoom_out | diver_record | DOWN: 12 MIN / UP: 15 HOURS
+At nine hundred | a small steel ball on a thread from far above, two faces in its windows | continuous_camera_rig | tilt_down | diver_record > old_record | 923 m, 1934
+The Trieste has | the Trieste sinks past the end of the thread, nothing above her | continuous_camera_rig | zoom_in | old_record
+And at one | the last blue goes out like a lamp | continuous_camera_rig | tilt_down | old_record > last_light | 1,000 m
+From here on | black; only the ship's lamps are left | continuous_camera_rig | zoom_in | last_light
+## glow | alien | - | black water full of living light, cold blue and green | after the light dies the dark turns out to be alive | night
+But it isn't | the ship's lamps go out; flashes answer from everywhere | blender_3d | zoom_in | last_light > living_lights
+When scientists counted | four animals hang in the dark; three light up, one stays black | blender_3d | orbit | living_lights | 3 OUT OF 4
+They use it | past a hunting lure, a belly that hides in blue, two that blink to each other | blender_3d | pan_right | living_lights > glowing_hunters
+And all around | the camera backs off into thick falling snow, the ship small in it | blender_3d | zoom_out | glowing_hunters > marine_snow
+It's called marine | one big flake turns slowly down through the lamp light | blender_3d | tilt_down | marine_snow > snow_flake | MARINE SNOW
+For most of | a mouth out of the dark takes the flake | blender_3d | zoom_in | snow_flake
+## jelly | alien | - | real footage from 3,700 m, deep blue | proof that it looks like this | filmed
+This one was | real clip: the glowing-domed jellyfish near the Mariana Trench | archival_plate | tilt_down | snow_flake > jellyfish
+## titanic | low | - | dark slate water, a pale ghost of a ship on a ghost of a sea floor | a depth everybody has heard of | ghost
+And at about | the Trieste falls past the ghost of the Titanic, at true size | continuous_camera_rig | tilt_down | jellyfish > titanic_bow | 3,800 m
+This is how | along the ghost ship, 269 metres, the Trieste beside it like a lifeboat | continuous_camera_rig | pan_left | titanic_bow > titanic_side
+## bow | low | - | the real photo, blue-black | the ghost was real | proof
+In nineteen sixty, | the real photo of the bow | archival_plate | match_cut | titanic_side
+## floor | low | - | the same slate water with the drawn section of an ordinary sea floor | where the ocean usually ends, this one does not | descent
+This is also | an ordinary sea floor slides in under the ship as a ghost, at 3,700 metres | continuous_camera_rig | zoom_out | titanic_side > average_floor | AVERAGE OCEAN: 3,700 m
+Here, there's nothing | the ghost floor breaks away, the ruler runs on down, the ship is not at half of it | continuous_camera_rig | zoom_out | average_floor > whole_way | YOU ARE HERE / 10,916 m
+## trench | tense | - | section through the Earth: deep blue sea over slate rock, amber heat from below | cause and effect need a cutaway | mechanism
+So why is | the ocean floor in section, black water over it, the hole gaping | continuous_camera_rig | zoom_in | whole_way > the_hole
+Because the floor | the whole plate slides along, arrows in the rock | continuous_camera_rig | pan_right | the_hole > pacific_plate
+Up to a | the plate cools from amber to slate and grows heavy | continuous_camera_rig | zoom_in | pacific_plate | 170 MILLION YEARS OLD
+So where it | the plate bends and dives under its neighbour | continuous_camera_rig | pan_left | pacific_plate > the_bend
+And right where | the crease opens at the bend, camera goes to its edge | continuous_camera_rig | zoom_in | the_bend > the_crease
+## map | low | - | the Pacific from above, slate blue, the trench an amber arc | length only shows from above | scale
+That's the Mariana | the arc of the trench draws itself beside Guam and the islands | continuous_camera_rig | match_cut | the_crease | MARIANA TRENCH / 2,550 km
+Lay it across | the arc lifts off, straightens and lies down on the United States | continuous_camera_rig | pan_right | the_crease > new_york_denver | NEW YORK / DENVER
+## sounding | warm | - | an old sea chart come alive: warm paper light above, dark water below | an old discovery, old colours | discovery
+How did anyone | a sailing steamer of 1875 on the swell, men at a winch | continuous_camera_rig | zoom_in | challenger_ship
+It ran out | the line runs down and down, past the ghost of Everest almost to its peak | continuous_camera_rig | zoom_out | challenger_ship > line_end | 8,184 m
+One small notch, | along the trench floor to the notch that is deeper still | continuous_camera_rig | pan_right | line_end > challenger_deep
+It's called the | the notch lights up, the tiny Trieste far above it | continuous_camera_rig | zoom_in | challenger_deep | CHALLENGER DEEP
+## cabin | low | - | inside the steel ball cut open: warm lamp, cold steel, breath in the air | human scale at last | inside
+Inside the ball, | from the tiny ship into the cut-open ball: two men, frost on the wall, breath, a fridge as a ghost beside it | continuous_camera_rig | zoom_in | challenger_deep > two_men | 7 °C
+Two grown men | a ruler spans the ball, instruments crowd in from every side | continuous_camera_rig | zoom_in | two_men
+They can't stand | one tries to straighten up and bumps the ceiling, knees and elbows shift | continuous_camera_rig | orbit | two_men
+Lunch is chocolate | a hand breaks a chocolate bar | continuous_camera_rig | zoom_in | two_men > chocolate_bar
+And there's one | along to the small round window and the lamp light outside | continuous_camera_rig | pan_left | chocolate_bar > cone_window
+The harder the | the cone in section, arrows of water press, it seats itself tighter | continuous_camera_rig | zoom_in | cone_window
+As long as | a hairline of light runs along the edge of the plug | continuous_camera_rig | zoom_in | cone_window
+## cup | bright | - | clear teal water beside a yellow sub, daylight fading as it sinks | the one friendly experiment everyone understands | experiment
+Because anything hollow | a glass float, a tin can: each hollow thing buckles inwards as it sinks | continuous_camera_rig | zoom_in | cone_window > hollow_things
+Scientists like to | a white foam cup with a drawn whale, tied to the sub's frame | continuous_camera_rig | pan_right | hollow_things > foam_cup
+The cup that | the cup sinks and shrinks, the whale shrinks with it, beside a ghost of its old size | continuous_camera_rig | zoom_in | foam_cup
+But now it's | the tiny cup beside a shot glass, air bubbles gone | continuous_camera_rig | zoom_in | foam_cup > shot_glass | BEFORE / AFTER
+## hades | alien | - | violet-black trench water between steep walls | a world named after the dead needs a colour of its own | descent
+Six thousand meters. | the walls of the trench close in left and right, the ship between them | continuous_camera_rig | tilt_down | shot_glass > hades_line | 6,000 m
+At almost seven | a broken warship as a ghost on a ledge | continuous_camera_rig | tilt_down | hades_line > deepest_wreck | 6,890 m
+And at eight | a pale fish swims into the lamp light | continuous_camera_rig | tilt_down | deepest_wreck > deepest_fish | 8,336 m
+It's soft, and | close: see-through skin, small black eyes, feathery fins | continuous_camera_rig | zoom_in | deepest_fish > fish_face
+But there's a | into the fish: a folded protein is squeezed crooked | continuous_camera_rig | zoom_in | fish_face > fish_protein
+Fish carry a | small green molecules hold it in shape, until too much pressure comes | continuous_camera_rig | zoom_in | fish_protein
+Below about eighty-four | out again: a dashed line across the trench, no fish below it | continuous_camera_rig | zoom_out | fish_protein > fish_limit | 8,400 m / NO FISH BELOW
+At eighty-eight hundred | Everest as a ghost hangs upside down from the waves, its peak ends here | continuous_camera_rig | zoom_out | fish_limit > everest_tip | 8,849 m / EVEREST
+And they'd fall | the ship drops past the white tip, on into the black | continuous_camera_rig | tilt_down | everest_tip > below_everest
+## bang | tense | - | black water again, the light of the hook | we are back where the film began | shock
+And then, bang. | the hull jolts, lamps flicker, silt and bubbles shake loose | blender_3d | zoom_in | whole_ship > steel_ball
+## needles | tense | - | the inside of the ball again, warm lamp, needles | the men can only look at dials | search
+They stare at | a wall of dials, every needle in its green field | continuous_camera_rig | pan_right | steel_ball > the_dials
+They're still falling. | the depth needle creeps on, dry steel wall, two faces | continuous_camera_rig | pan_left | the_dials > two_men | STILL FALLING / STILL DRY
+Something out there | to the little window: only black behind it | continuous_camera_rig | pan_left | two_men > cone_window
+## quote | tense | - | the real photograph, closer on Walsh | his own words need his own face | witness
+Years later, Don | the real photo, moving in on Don Walsh, then his words | archival_plate | zoom_in | cone_window > don_walsh
+## tunnel | tense | - | the opened ship again, but in the dark: steel blue with amber glass | the same machine, now the trap | mechanism
+This is what | the cracked window behind the ball, glass star glowing | continuous_camera_rig | zoom_in | cracked_window | THE CRACK
+To climb down | out: from the tower a shaft goes down through the gasoline to the ball, a small man climbs down it | continuous_camera_rig | zoom_out | cracked_window > entrance_tunnel
+During a dive, | the shaft fills with sea water from below | continuous_camera_rig | zoom_in | entrance_tunnel
+And it has | in to the window at the foot of the shaft, the crack runs | continuous_camera_rig | zoom_in | entrance_tunnel > cracked_window
+Between the crack | along to the thick round hatch and the two men behind it | continuous_camera_rig | pan_left | cracked_window > steel_hatch | STEEL HATCH
+But that tunnel | out: the only way up lights up as an arrow | continuous_camera_rig | zoom_out | steel_hatch > entrance_tunnel | THE ONLY WAY OUT
+Back at the | compressed air pushes the water down and out | continuous_camera_rig | tilt_down | entrance_tunnel
+And if the | the window bursts, the water rushes back up the shaft | continuous_camera_rig | zoom_in | entrance_tunnel > cracked_window
+They'd be floating | the ship at the sunny surface, a rubber boat beside it, two men shut in the ball | continuous_camera_rig | zoom_out | cracked_window > floating_ship | LOCKED IN
+Walsh said it | the sun sets and rises over the ship, once, twice, three times | continuous_camera_rig | zoom_out | floating_ship
+## bottom | low | - | pale beige mud in a small pool of lamp light, black all around | the strangest floor on Earth, first seen by its own lamps | arrival
+But first, the | the ship sinks out of the black, below it a pale plain appears | blender_3d | tilt_down | falling_ship > pale_floor
+They touch down | the ball settles into the mud without a sound | blender_3d | zoom_in | pale_floor > landed_ship
+Ten thousand, nine | the ship stands in its island of light | blender_3d | orbit | landed_ship | 10,916 m
+And then, the | clouds of mud swell up round the ball | blender_3d | zoom_in | landed_ship > ball_window
+It wraps around | the light in the window turns to milk | blender_3d | zoom_in | ball_window
+## creature | alien | - | through the round window: pale mud, lamp light, haze | what they saw, and what it probably was | mystery
+But before the | through the round window: something flat lies on the mud | continuous_camera_rig | zoom_in | ball_window > flat_shape | 30 cm
+Except, remember the | up the wall of the trench to the line where fish end, far above | continuous_camera_rig | tilt_up | flat_shape > fish_limit | NO FISH BELOW 8,400 m
+Most scientists think | back down: the flat shape turns into a sea cucumber, then into a question mark of dust | continuous_camera_rig | tilt_down | fish_limit > flat_shape
+## scale | bright | - | the whole ocean as one tall clear section, day above, night below | the one picture that holds it all | scale
+Even a call | a ring of sound leaves the ship and climbs the whole ocean | continuous_camera_rig | zoom_out | sea_floor > whole_ocean | 7 SECONDS
+They stay for | back down to the tiny ship on the floor | continuous_camera_rig | zoom_in | whole_ocean > sea_floor | 20 MINUTES
+So how deep | the tallest building in the world grows up from the mud beside the ship | continuous_camera_rig | zoom_out | sea_floor > first_tower | BURJ KHALIFA
+Now stack another | tower upon tower, the camera climbs with the stack, thirteen, and still water above | continuous_camera_rig | zoom_out | first_tower > tower_stack | 13 TOWERS / STILL UNDERWATER
+Put Mount Everest | Everest rises beside the stack, two kilometres of sea over its peak | continuous_camera_rig | pan_right | tower_stack > everest_peak | 2 km OF WATER
+Or go to | out through the surface into the sky to a tiny airliner | continuous_camera_rig | tilt_up | everest_peak > airliner | 11 km UP
+They're as far | wide: the airliner above, the ship below, the waves exactly between them | continuous_camera_rig | zoom_out | airliner > mirror_view | 11 km UP / 11 km DOWN
+And all of | all the way down through the whole ocean to the ball | continuous_camera_rig | zoom_in | mirror_view > steel_ball
+On every patch | a fingernail-sized square on the steel takes a one-ton weight | continuous_camera_rig | zoom_in | steel_ball | 1 TON / PER FINGERNAIL
+## rise | warm | - | the opened ship, from black to blue to morning gold | the light comes back | release
+Then they cut | the coil goes dark, iron pours into the mud | continuous_camera_rig | pan_left | steel_ball > pellet_hopper
+Slowly at first, | the ship lifts, faster and faster, streaks of water run down past it | continuous_camera_rig | zoom_out | pellet_hopper > whole_ship
+As the pressure | in the tank the gasoline swells and pushes sea water out below | continuous_camera_rig | zoom_in | whole_ship > gasoline_tank
+Three hours and | light grows, the tower breaks through the waves | continuous_camera_rig | zoom_out | gasoline_tank > sea_surface | 3 h 15 min
+Now for the | in to the shaft: the water level sinks, bubble by bubble | continuous_camera_rig | zoom_in | sea_surface > entrance_tunnel
+For about fifteen | on to the cracked glass, the crack trembles | continuous_camera_rig | zoom_in | entrance_tunnel > cracked_window | 15 MINUTES
+The window holds. | the hatch swings, warm light spills into the shaft | continuous_camera_rig | pan_left | cracked_window > steel_hatch
+And two men | up the shaft onto the deck, two men in the sun | continuous_camera_rig | tilt_up | steel_hatch > open_deck
+## later | low | - | a night sea with a big moon above and the deep below | two places nobody could go, in one picture | consequence
+You'd think everybody | the empty night sea, the moon comes up | continuous_camera_rig | tilt_up | open_deck > the_moon
+Twelve people walked | twelve small astronauts step onto the moon one by one | continuous_camera_rig | zoom_in | the_moon | 12 ON THE MOON
+before a third | down through the sea to the bottom, where only two stand | continuous_camera_rig | tilt_down | the_moon > deep_floor | 2 AT THE BOTTOM
+It took fifty-two | a green sub comes down alone, a third man | continuous_camera_rig | zoom_in | deep_floor | 52 YEARS
+Then, in twenty | a white sub goes down and up and down again | continuous_camera_rig | zoom_out | deep_floor
+Even so, by | the people who have been there stand in one row, joining one by one | continuous_camera_rig | zoom_out | deep_floor | 27 PEOPLE
+## plastic | tense | - | dark mud under cold lamp light, one thread of bright colour | the smallest thing is the hardest to look at | twist
+But something else | pale shrimp-like animals swarm over the mud | continuous_camera_rig | pan_right | deep_floor > amphipod
+Scientists caught little | one of them, close, its body like glass | continuous_camera_rig | zoom_in | amphipod
+They found plastic. | inside the glassy body one bright red thread | continuous_camera_rig | zoom_in | amphipod > plastic_thread | PLASTIC
+Our trash had | the thread's way back up: bottles, bags, the bright surface far away | continuous_camera_rig | zoom_out | plastic_thread > long_way_down
+## field | low | - | a football field at night made of dark sea floor, one spot lit | a share of a percent means nothing until it lies on grass | scale
+And here's what | the dark sea floor from above, one tiny lamp spot wanders over it | continuous_camera_rig | zoom_out | long_way_down > lamp_spots
+All the dives | more spots blink on, each a dive, each soon dark again | continuous_camera_rig | orbit | lamp_spots
+It came to | the spots slide together into one small patch | continuous_camera_rig | zoom_in | lamp_spots | 0.001 %
+If the deep | the dark plain gets the lines of a football field | continuous_camera_rig | zoom_out | lamp_spots > football_field
+we've seen a | down to the grass: one dinner plate, lit | continuous_camera_rig | zoom_in | football_field > dinner_plate | ALL WE HAVE SEEN
+## last | tense | - | the black water of the first picture | the film ends where it began, and we know now what it means | payoff
+The rest is | black water, the lamps of the ship come down into it | blender_3d | zoom_out | dinner_plate > whole_ship
+And the first | in to the window as the crack runs across it once more | blender_3d | zoom_in | whole_ship > cracked_window
+And they kept | the ship falls on past the camera, its light shrinking into the dark | blender_3d | tilt_down | cracked_window > falling_away

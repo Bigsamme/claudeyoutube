@@ -1,0 +1,20 @@
+{
+ "ring": {
+  "file": "real/ring.jpg",
+  "kind": "photo",
+  "size": [
+   1340,
+   1609
+  ],
+  "badge": "NASA Earth Observatory image created by..., 2018",
+  "filename": "vredefort-crater-south-africa-oli-satellite-imag-abf62f.png",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Vredefort_Crater,_South_Africa,_OLI_satellite_image,_27_June_2018_cropped.png",
+  "creator/agency": "NASA Earth Observatory image created by Lauren Dauphin, using Operational Land I",
+  "license": "Public domain",
+  "attribution_text": "Photo: \"Vredefort Crater, South Africa, OLI satellite image, 27 June 2018 cropped\" by NASA Earth Observatory image created by Lauren Dauphin, using..., 2018, public domain, cropped, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Vredefort_Crater,_South_Africa,_OLI_satellite_image,_27_June_2018_cropped.png",
+  "title": "Vredefort Crater, South Africa, OLI satellite image, 27 June 2018 cropped",
+  "about": "Satellite image of South Africa's Vredefort Crater, OLI satellite image, 27 June 2018",
+  "date": "2018-06-27",
+  "sha256": "d57c5abb5fccb10277e7d0080a073acb7feed1a75b0349005a6527495a355e2c"
+ }
+}

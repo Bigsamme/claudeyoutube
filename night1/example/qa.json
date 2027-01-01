@@ -1,0 +1,32 @@
+{
+  "entry": "night1/example/src/index.ts",
+  "composition": "Example",
+  "publicDir": "night1/example/public",
+  "timing": "night1/example/src/timing.json",
+  "storyboard": "night1/example/script_storyboard.md",
+  "every": 2,
+  "hook": "NO CRATER",
+  "checks": [
+    {
+      "say": "nineteen oh eight",
+      "show": "1908"
+    },
+    {
+      "say": "bigger than London",
+      "show": "LONDON"
+    },
+    {
+      "say": "a giant hole",
+      "show": "EXPECTED CRATER"
+    },
+    {
+      "say": "five miles up",
+      "show": "5 MILES UP"
+    },
+    {
+      "say": "never even landed",
+      "show": "CRATER: NONE"
+    }
+  ],
+  "thumb": 0.6
+}

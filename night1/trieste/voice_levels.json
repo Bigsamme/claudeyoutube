@@ -1,0 +1,36 @@
+{
+ "target_lufs": -14.0,
+ "most_dbtp": -1.0,
+ "clips": [
+  {
+   "clip": "01-narrator",
+   "voice": "narrator",
+   "from_s": 0.0,
+   "seconds": 355.62,
+   "lufs": -14.0,
+   "dbtp": -1.36,
+   "raw_lufs": -14.97,
+   "raw_dbtp": 0.13
+  },
+  {
+   "clip": "02-walsh",
+   "voice": "walsh",
+   "from_s": 355.62,
+   "seconds": 3.21,
+   "lufs": -14.0,
+   "dbtp": -1.4,
+   "raw_lufs": -17.1,
+   "raw_dbtp": -2.0
+  },
+  {
+   "clip": "03-narrator",
+   "voice": "narrator",
+   "from_s": 358.83,
+   "seconds": 211.57,
+   "lufs": -14.0,
+   "dbtp": -1.36,
+   "raw_lufs": -15.06,
+   "raw_dbtp": 0.08
+  }
+ ]
+}

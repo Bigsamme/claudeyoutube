@@ -1,0 +1,533 @@
+{
+ "schema": 2,
+ "film": "vredefort",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "total": 2264,
+ "timed_by": "voice",
+ "declared": true,
+ "sequences": [
+  {
+   "scene": "hook",
+   "act": "hook",
+   "from": 0,
+   "to": 415,
+   "beats": [
+    "hook-1",
+    "hook-2",
+    "hook-3"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "space",
+   "act": "proof",
+   "from": 415,
+   "to": 563,
+   "beats": [
+    "space-1"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "anchor_lock",
+    "frames": 12,
+    "anchor": "rock_column",
+    "axis": "match_cut"
+   }
+  },
+  {
+   "scene": "impact",
+   "act": "mechanism",
+   "from": 563,
+   "to": 1095,
+   "beats": [
+    "impact-1",
+    "impact-2",
+    "impact-3",
+    "impact-4",
+    "impact-5"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "drop",
+   "act": "drop",
+   "from": 1095,
+   "to": 1321,
+   "beats": [
+    "drop-1",
+    "drop-2"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "middle_peak",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "rebound",
+   "act": "rebound",
+   "from": 1321,
+   "to": 1523,
+   "beats": [
+    "rebound-1",
+    "rebound-2"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "water_column",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "scar",
+   "act": "scar",
+   "from": 1523,
+   "to": 1915,
+   "beats": [
+    "scar-1",
+    "scar-2"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "crater_middle",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "home",
+   "act": "payoff",
+   "from": 1915,
+   "to": 2264,
+   "beats": [
+    "home-1",
+    "home-2"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "ring_roots",
+    "axis": "zoom_in"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "id": "hook-1",
+   "scene": "hook",
+   "from": 0,
+   "to": 124,
+   "start_s": 0.0,
+   "end_s": 4.13,
+   "duration_s": 4.13,
+   "say": "Fifteen miles is twice as deep as humans have ever drilled.",
+   "visual": "the crust cut open: a drill hole stops halfway, an amber line lies at fifteen miles, Everest stands on it as a ghost and is far too short",
+   "text": {
+    "layer": "label",
+    "show": [
+     "15 MILES"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "deep_line",
+    "exit_anchor": "deep_line",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "opening"
+  },
+  {
+   "id": "hook-2",
+   "scene": "hook",
+   "from": 124,
+   "to": 244,
+   "start_s": 4.13,
+   "end_s": 8.13,
+   "duration_s": 4.0,
+   "say": "At Vredefort, South Africa, farms stand on rock from down there.",
+   "visual": "up to the surface: a farm with a tractor, tiny on top of the cut",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "deep_line",
+    "exit_anchor": "farm_ground",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-3",
+   "scene": "hook",
+   "from": 244,
+   "to": 415,
+   "start_s": 8.13,
+   "end_s": 13.93,
+   "duration_s": 5.8,
+   "say": "Nobody dug it up. It came up in minutes. So what drags rock like that into daylight?",
+   "visual": "back down: a glowing column of rock rushes up from the amber line and stops right under the farm",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "farm_ground",
+    "exit_anchor": "rock_column",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "space-1",
+   "scene": "space",
+   "from": 415,
+   "to": 563,
+   "start_s": 13.93,
+   "end_s": 18.83,
+   "duration_s": 4.9,
+   "say": "From space, you can see a clue. This ring of hills is over forty miles wide.",
+   "visual": "the real NASA picture: half a ring of dark hills around pale fields",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "proof",
+    "camera_axis": "match_cut",
+    "entry_anchor": "rock_column",
+    "exit_anchor": "ring_of_hills",
+    "media_mode": "archival_plate"
+   },
+   "enters": "anchor_lock"
+  },
+  {
+   "id": "impact-1",
+   "scene": "impact",
+   "from": 563,
+   "to": 732,
+   "start_s": 18.83,
+   "end_s": 24.4,
+   "duration_s": 5.57,
+   "say": "Two billion years ago, a space rock about as wide as Manhattan is long came down right here.",
+   "visual": "the space rock hangs above the air, the outline of Manhattan beside it is just as long",
+   "text": {
+    "layer": "label",
+    "show": [
+     "MANHATTAN"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "space_rock",
+    "exit_anchor": "space_rock",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "impact-2",
+   "scene": "impact",
+   "from": 732,
+   "to": 838,
+   "start_s": 24.4,
+   "end_s": 27.93,
+   "duration_s": 3.53,
+   "say": "From the edge of space to the ground, it needed about six seconds.",
+   "visual": "it falls the whole way, a ruler counts down, the camera falls with it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "space_rock",
+    "exit_anchor": "ground_zero",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "impact-3",
+   "scene": "impact",
+   "from": 838,
+   "to": 956,
+   "start_s": 27.93,
+   "end_s": 31.87,
+   "duration_s": 3.93,
+   "say": "It punched a hole so deep that Mount Everest would vanish inside.",
+   "visual": "flash; the ground is thrown aside and a bowl opens, Everest stands on its floor and does not reach the rim",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "ground_zero",
+    "exit_anchor": "hole_floor",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "impact-4",
+   "scene": "impact",
+   "from": 956,
+   "to": 1050,
+   "start_s": 31.87,
+   "end_s": 35.0,
+   "duration_s": 3.13,
+   "say": "But a hole like that can't stay open.",
+   "visual": "the walls crack and start to slide, the floor trembles",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "hole_floor",
+    "exit_anchor": "hole_floor",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "impact-5",
+   "scene": "impact",
+   "from": 1050,
+   "to": 1095,
+   "start_s": 35.0,
+   "end_s": 36.57,
+   "duration_s": 1.57,
+   "say": "The floor came back up.",
+   "visual": "the floor shoots up through the hole, layers and all",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "hole_floor",
+    "exit_anchor": "middle_peak",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "drop-1",
+   "scene": "drop",
+   "from": 1095,
+   "to": 1183,
+   "start_s": 36.57,
+   "end_s": 39.43,
+   "duration_s": 2.87,
+   "say": "Hit hard enough, solid rock moves like a liquid.",
+   "visual": "the peak of rock becomes a peak of water that sinks back into a still surface",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "drop",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "middle_peak",
+    "exit_anchor": "middle_peak",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "drop-2",
+   "scene": "drop",
+   "from": 1183,
+   "to": 1321,
+   "start_s": 39.43,
+   "end_s": 44.1,
+   "duration_s": 4.67,
+   "say": "Think of a drop falling into water. The surface sinks, then the middle jumps back up.",
+   "visual": "a drop falls, the surface sinks into a bowl, then the middle jumps up as a column",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "drop",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "middle_peak",
+    "exit_anchor": "water_column",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rebound-1",
+   "scene": "rebound",
+   "from": 1321,
+   "to": 1402,
+   "start_s": 44.1,
+   "end_s": 46.73,
+   "duration_s": 2.63,
+   "say": "Here, the middle was the crust of the Earth.",
+   "visual": "the same column, made of rock layers bent upwards",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "rebound",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "water_column",
+    "exit_anchor": "rock_mountain",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "rebound-2",
+   "scene": "rebound",
+   "from": 1402,
+   "to": 1523,
+   "start_s": 46.73,
+   "end_s": 50.83,
+   "duration_s": 4.1,
+   "say": "Within minutes, it rose into a mountain, collapsed, and locked solid.",
+   "visual": "it stands far above the land, falls back, and the bent layers stop on end",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "rebound",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "rock_mountain",
+    "exit_anchor": "crater_middle",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "scar-1",
+   "scene": "scar",
+   "from": 1523,
+   "to": 1704,
+   "start_s": 50.83,
+   "end_s": 56.8,
+   "duration_s": 5.97,
+   "say": "The scar was more than a hundred and fifty miles wide. It's the biggest impact ever confirmed on Earth.",
+   "visual": "ring after ring appears, a ruler crosses all of it, the outline of Manhattan lies in the middle",
+   "text": {
+    "layer": "label",
+    "show": [
+     "150+ MILES",
+     "MANHATTAN"
+    ]
+   },
+   "continuity": {
+    "act": "scar",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "crater_middle",
+    "exit_anchor": "whole_crater",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "scar-2",
+   "scene": "scar",
+   "from": 1704,
+   "to": 1915,
+   "start_s": 56.8,
+   "end_s": 63.9,
+   "duration_s": 7.1,
+   "say": "So where's the crater? Gone. Rain and rivers shaved off about six miles of rock. What's left are the roots.",
+   "visual": "rain clouds cross, rivers cut, the rings fade away and pale land with the half ring of hills is left",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "scar",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_crater",
+    "exit_anchor": "ring_roots",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "home-1",
+   "scene": "home",
+   "from": 1915,
+   "to": 2106,
+   "start_s": 63.9,
+   "end_s": 70.2,
+   "duration_s": 6.3,
+   "say": "Today, you can drive across them. Every mile takes you onto deeper, older rock, and you never leave the surface.",
+   "visual": "a car crosses the upright layers from left to right, the depth its rock came from counts up",
+   "text": {
+    "layer": "label",
+    "show": [
+     "15 MILES DOWN"
+    ]
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "pan_right",
+    "entry_anchor": "ring_roots",
+    "exit_anchor": "deep_core",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "home-2",
+   "scene": "home",
+   "from": 2106,
+   "to": 2264,
+   "start_s": 70.2,
+   "end_s": 75.47,
+   "duration_s": 5.27,
+   "say": "And in the middle, on rock from fifteen miles down, somebody is plowing a field.",
+   "visual": "down to the field in the middle: the tractor pulls its plow, amber rock right under the soil",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "deep_core",
+    "exit_anchor": "farm_ground",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  }
+ ]
+}

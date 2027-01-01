@@ -1,0 +1,49 @@
+{
+  "entry": "night1/trieste/src/index_C.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    6020,
+    7620
+  ],
+  "checks": [
+    {
+      "say": "a hundred and seventy million years old",
+      "show": "170 MILLION YEARS OLD",
+      "from": 6020
+    },
+    {
+      "say": "the Mariana Trench",
+      "show": "MARIANA TRENCH",
+      "from": 6020
+    },
+    {
+      "say": "two and a half thousand kilometers",
+      "show": "2,550 km",
+      "from": 6020
+    },
+    {
+      "say": "New York",
+      "show": "NEW YORK",
+      "from": 6020
+    },
+    {
+      "say": "Denver",
+      "show": "DENVER",
+      "from": 6020
+    },
+    {
+      "say": "more than eight kilometers",
+      "show": "8,184 m",
+      "from": 6020
+    },
+    {
+      "say": "called the Challenger Deep",
+      "show": "CHALLENGER DEEP",
+      "from": 6020
+    }
+  ]
+}

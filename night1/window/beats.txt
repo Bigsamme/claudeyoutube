@@ -1,0 +1,46 @@
+// Chelyabinsk, 15 February 2013. Blender: one room with one window (hook, land, payoff). Drawn: the city in metres, the classroom cut open in metres, space, the sky in kilometres.
+## hook | tense | - | a dark room, a blinding cold-gold dawn behind the window, snow on the roofs | the trap itself: a person close to the glass, the danger already in the sky | hook | scene_3d
+You have two | from behind: a person right at a big window, over the snowy city a blazing fireball draws its trail | blender_3d | zoom_in | window_person | GET AWAY
+## city | tense | - | the same dawn from outside: blue snow, pink sky, lit kitchens | from one window to a whole city of windows | city | versus
+Nobody in this | back out of the window: one lit window becomes a wall of windows, the block stands in snow | continuous_camera_rig | zoom_out | window_person > whole_block
+They just saw | up over the roofs: the fireball tears across the sky, shadows of the blocks swing round | continuous_camera_rig | tilt_up | whole_block > fireball_trail
+But there was | the double trail hangs there, the city lies still | continuous_camera_rig | zoom_in | fireball_trail | NO SOUND
+So they run | down again: silhouette after silhouette appears behind the panes | continuous_camera_rig | tilt_down | fireball_trail > facade_windows
+## class | tense | - | a classroom cut open, warm lamps, cold window on the left | one room where somebody decides differently | class | cutaway
+In one classroom, | out of a school window into the room: the kids rush to the glass | continuous_camera_rig | zoom_out | facade_windows > whole_class | 44 KIDS
+But the teacher | the teacher points down, the kids turn round and dive under the desks | continuous_camera_rig | pan_right | whole_class > class_teacher
+And then, nothing | the clock over the door ticks, nobody moves | continuous_camera_rig | tilt_up | class_teacher > wall_clock
+So was she | across the still room to the window: only a trail of smoke behind it | continuous_camera_rig | pan_left | wall_clock > sky_in_window
+## space | alien | - | black space, one hard sun, a dark rock | the answer begins with what nobody had seen | space | line_up
+That second sun | through the window into space: the rock tumbles towards us | continuous_camera_rig | zoom_in | sky_in_window > space_rock
+as wide as | a six-story house builds up beside it as a ghost, exactly as tall as the rock is wide | continuous_camera_rig | orbit | space_rock | SIX STORIES WIDE
+No telescope saw | back: the rock shrinks to a speck in front of the blazing sun, the view of a telescope on Earth drowns in light | continuous_camera_rig | zoom_out | space_rock > sun_glare
+because it came | its dashed path runs out of the sun straight to the Earth | continuous_camera_rig | pan_right | sun_glare > earth_edge
+## fall | tense | - | one tall winter sky, black on top, pink over the snow | the whole answer is a distance, so it is one tall picture with a ruler | fall | cutaway
+It hits the | the rock ploughs into the first air and becomes a fireball | continuous_camera_rig | zoom_in | earth_edge > burning_rock | 40,000+ MPH
+and blows apart | it bursts; a ruler runs up from the city, an airliner flies far below | continuous_camera_rig | zoom_out | burning_rock > burst_point | 18 MILES UP
+The light gets | a sheet of light is on the ground in the same moment | continuous_camera_rig | tilt_down | burst_point > city_below
+But the blast | the shock wave crawls down from the trail, ring by ring | continuous_camera_rig | tilt_up | city_below > blast_front
+Only this thunder | thirty small fireballs light up one after the other inside the front | continuous_camera_rig | zoom_in | blast_front | 30 / HIROSHIMA BOMBS
+And it's still | the front sinks on, the ruler shows how far it has come | continuous_camera_rig | zoom_out | blast_front
+Up here, there's | the cold trail drifts, the camera sinks with the front towards the city | continuous_camera_rig | tilt_down | blast_front > city_below
+## street | tense | - | the same dawn over the blocks | the last calm second at the glass | city | cutaway
+Down there, faces | close to the windows: a face behind every pane, the trail mirrored in the glass | continuous_camera_rig | zoom_in | city_below > facade_windows
+## land | tense | - | the room of the first picture, empty now, cold light | the moment the whole film waits for | land | scene_3d
+Then it lands. | the window from inside, an empty chair in front of it; it bulges and bursts into the room | blender_3d | zoom_in | facade_windows > room_window
+Windows explode inward, | the shards fly slowly past the camera, the curtain is thrown up | blender_3d | zoom_out | room_window
+## burst | tense | - | the city again, now the glass goes | from one window to all of them | burst | cutaway
+all over the | the wave runs over the fronts, row after row of windows goes, snow falls off the roofs | continuous_camera_rig | zoom_out | room_window > whole_block
+More than three | higher: block behind block goes dark | continuous_camera_rig | zoom_out | whole_block > city_wide | 3,000+ BUILDINGS
+About fifteen hundred | blue lights of ambulances run through the streets | continuous_camera_rig | pan_right | city_wide > ambulance_street | 1,500 HURT
+## after | low | - | the classroom again, cold light, no lamps | the answer to the question | after | cutaway
+And the classroom? | the still room, all under the desks, then the window goes and the glass sails over the desks | continuous_camera_rig | zoom_out | ambulance_street > whole_class
+The teacher is | she stands at the door with her arm before her face, glass on the floor | continuous_camera_rig | pan_right | whole_class > class_teacher
+But all forty-four | the kids come out from under the desks one by one | continuous_camera_rig | pan_left | class_teacher > class_desks
+Not a scratch. | all of them stand there, in one piece | continuous_camera_rig | zoom_in | class_desks | NOT A SCRATCH
+## proof | low | - | a real fragment in its slate frame | the thing itself, after its story | proof | real_picture
+This is a | the real photo of a fragment of the meteorite | archival_plate | zoom_in | black_fragment
+And somehow, it | back until the whole stone is there | archival_plate | zoom_out | black_fragment
+## payoff | tense | - | the room of the first picture, before the flash | back to the first picture, now we know what the silence means | payoff | scene_3d
+So if the | the quiet room; without a sound the light flares up in the window, shadows sweep over the floor | blender_3d | zoom_in | black_fragment > quiet_room
+don't go and | the camera moves up to somebody who already stands at the glass, the fireball in the sky: the first picture | blender_3d | zoom_in | quiet_room > window_person

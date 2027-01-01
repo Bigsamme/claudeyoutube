@@ -1,0 +1,56 @@
+{
+ "entry": "night1/neutron/src/index.ts",
+ "composition": "Neutron",
+ "publicDir": "night1/neutron/public",
+ "timing": "night1/neutron/src/timing.json",
+ "storyboard": "night1/neutron/script_storyboard.md",
+ "every": 2,
+ "checks": [
+  {
+   "say": "this is a simulation",
+   "show": "SIMULATION"
+  },
+  {
+   "say": "fit right over manhattan",
+   "show": "STAR: 12 MILES"
+  },
+  {
+   "say": "over manhattan",
+   "show": "MANHATTAN: 13 MILES"
+  },
+  {
+   "say": "twelve minutes",
+   "show": "12 MINUTES ACROSS"
+  },
+  {
+   "say": "half a million earths",
+   "show": "500,000 EARTHS"
+  },
+  {
+   "say": "single sugar cube",
+   "show": "ONE SUGAR CUBE"
+  },
+  {
+   "say": "ten miles an hour",
+   "show": "10 MPH"
+  },
+  {
+   "say": "than three million",
+   "show": "3,000,000+ MPH"
+  },
+  {
+   "say": "than the moon",
+   "show": "FARTHER THAN THE MOON"
+  },
+  {
+   "say": "is a real one",
+   "show": "REAL PHOTO, 1997"
+  },
+  {
+   "say": "like gold",
+   "show": "GOLD"
+  }
+ ],
+ "hook": "HEAVIER THAN THE SUN",
+ "thumb": "night1/neutron/thumb.json"
+}

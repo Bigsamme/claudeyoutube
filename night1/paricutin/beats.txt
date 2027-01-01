@@ -1,0 +1,27 @@
+// Paricutin, Mexico, 1943. Blender acts: 1 unit = 10 m, heights true. The drawn acts are not to scale unless a label says a number.
+## hook | tense | - | a dry golden cornfield (it was February) in low warm sun, blue hills, a black cone with a glowing mouth and a grey plume | an ordinary field is the strangest place for a volcano, so both stand in one picture | hook
+This volcano was | a steaming black cone stands in the middle of a golden cornfield, a farmer in a straw hat looks up at it, glowing rocks fly | blender_3d | zoom_in | young_cone | 1 DAY OLD
+One day earlier, | time runs back: the cone sinks into the ground, dry corn stands again, the camera comes down to the farmer | blender_3d | zoom_in | young_cone > farmer
+Then his field | a glowing crack runs through the rows, the ground beside the farmer swells up over his head, he steps back | blender_3d | zoom_in | farmer > crack
+It hissed. It | smoke and glowing bits burst out of the crack, he turns and leaves | blender_3d | zoom_out | crack > smoking_field
+By the next | the cone bursts up out of the crack and buries the field, the camera flies back | blender_3d | zoom_out | smoking_field > young_cone | 50 m IN ONE DAY
+But it kept | the cone doubles, then grows until the ghost of the Eiffel Tower beside it is no taller | blender_3d | zoom_out | young_cone > grown_cone | 1 WEEK: 100+ m / 1 YEAR: 336 m
+## photo | low | - | the real colour photograph in its slate frame | right after the claim the proof | proof
+And yes, this | the real 1943 photograph: a person in a shawl looks at the smoking cone | archival_plate | match_cut | grown_cone > real_cone
+## inside | tense | - | the ground cut open, dark slate rock with amber magma, evening sky | the answer lies under the field, so the ground opens | mechanism
+So where did | down through the layers under the cone to the magma | continuous_camera_rig | tilt_down | real_cone > magma
+Magma had found | a glowing finger of magma pushes up through the layers and breaks the surface | continuous_camera_rig | tilt_up | magma > vent
+Gas blew it | glowing pieces fly out, cool black and rain down on both sides, a pile grows round the hole | continuous_camera_rig | zoom_in | vent > pile
+The whole mountain | back: arrows of falling pieces, layer on layer, the pile is the mountain | continuous_camera_rig | zoom_out | pile > whole_mountain
+## lava | tense | - | dusk over a valley with a small town and a church, the volcano behind it, red light from the lava | the slow danger and the fast one belong in one place | consequence
+Then came the | a wall of black and red lava creeps in from the volcano, people walk away from it | continuous_camera_rig | pan_right | whole_mountain > lava_front
+It swallowed two | the lava pushes over the houses and round the church | continuous_camera_rig | pan_right | lava_front > church
+The ash cloud | up to the ash cloud: lightning jumps through it | continuous_camera_rig | tilt_up | church > ash_cloud
+Then, nine years | the glow and the cloud die, only stars and a cold black mountain are left; the camera comes down to the tower | continuous_camera_rig | tilt_down | ash_cloud > church | 9 YEARS LATER
+## tower | low | - | the real photograph in its slate frame | the drawn church turns out to be real | evidence
+Today, one church | the real photo of 2026: the church tower stands in the lava, the volcano behind it | archival_plate | match_cut | church > old_volcano
+## payoff | warm | - | clear morning over a green plain full of old cones, soft haze | the danger is asleep and everywhere at once, so the light is friendly | payoff
+And here's the | the dead grey volcano from the air, no smoke | blender_3d | zoom_in | old_volcano
+It will never | the camera rises: behind it stands one old cone after another, up to the horizon | blender_3d | zoom_out | old_volcano > cone_field | ONE SHOT ONLY
+There are already | farther up: hundreds of cones light up in amber | blender_3d | zoom_out | cone_field > all_cones | ABOUT 1,400 VENTS
+Maybe the next | down to a cornfield between them, a farmer at work, a thin crack begins to smoke behind them | blender_3d | zoom_in | all_cones > next_field

@@ -1,0 +1,936 @@
+{
+ "schema": 2,
+ "film": "peigneur",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "total": 2499,
+ "timed_by": "voice",
+ "declared": true,
+ "sequences": [
+  {
+   "scene": "hook",
+   "act": "hook",
+   "from": 0,
+   "to": 120,
+   "method": "scene_3d",
+   "beats": [
+    "hook-1",
+    "hook-2"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "rig",
+   "act": "rig",
+   "from": 120,
+   "to": 425,
+   "method": "scene_3d",
+   "beats": [
+    "rig-1",
+    "rig-2",
+    "rig-3",
+    "rig-4"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "whirlpool",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "mine",
+   "act": "mine",
+   "from": 425,
+   "to": 1047,
+   "method": "cutaway",
+   "beats": [
+    "mine-1",
+    "mine-2",
+    "mine-3",
+    "mine-4",
+    "mine-5",
+    "mine-6",
+    "mine-7",
+    "mine-8"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "empty_water",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "salt",
+   "act": "answer",
+   "from": 1047,
+   "to": 1491,
+   "method": "cutaway",
+   "beats": [
+    "salt-1",
+    "salt-2",
+    "salt-3",
+    "salt-4",
+    "salt-5",
+    "salt-6"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "spin",
+   "act": "spin",
+   "from": 1491,
+   "to": 1775,
+   "method": "scene_3d",
+   "beats": [
+    "spin-1",
+    "spin-2",
+    "spin-3",
+    "spin-4"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "salt_pillars",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "canal",
+   "act": "canal",
+   "from": 1775,
+   "to": 1962,
+   "method": "map_dive",
+   "beats": [
+    "canal-1",
+    "canal-2",
+    "canal-3"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "empty_lake",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "crater",
+   "act": "payoff",
+   "from": 1962,
+   "to": 2499,
+   "method": "cutaway",
+   "beats": [
+    "crater-1",
+    "crater-2",
+    "crater-3",
+    "crater-4",
+    "crater-5",
+    "crater-6"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "lake_shore",
+    "axis": "zoom_out"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "id": "hook-1",
+   "scene": "hook",
+   "from": 0,
+   "to": 65,
+   "start_s": 0.0,
+   "end_s": 2.17,
+   "duration_s": 2.17,
+   "say": "This lake is swallowing a drilling rig.",
+   "visual": "a tilted drilling rig on the lip of a brown whirlpool, foam spirals round it, it jerks lower",
+   "text": {
+    "layer": "label",
+    "show": [
+     "ONLY 10 FEET DEEP"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "sinking_rig",
+    "exit_anchor": "sinking_rig",
+    "media_mode": "blender_3d"
+   },
+   "enters": "opening"
+  },
+  {
+   "id": "hook-2",
+   "scene": "hook",
+   "from": 65,
+   "to": 120,
+   "start_s": 2.17,
+   "end_s": 4.13,
+   "duration_s": 1.97,
+   "say": "But it's only ten feet deep.",
+   "visual": "the camera rises: the whirlpool is huge, barges slide round its edge like toys",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "sinking_rig",
+    "exit_anchor": "whirlpool",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rig-1",
+   "scene": "rig",
+   "from": 120,
+   "to": 247,
+   "start_s": 4.13,
+   "end_s": 8.23,
+   "duration_s": 4.1,
+   "say": "That morning, on Lake Peigneur, in Louisiana, the crew's drill got stuck.",
+   "visual": "the upright rig alone on glass-flat water, the camera closes in on the crew and the pipe that will not move",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "rig",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whirlpool",
+    "exit_anchor": "drill_floor",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "rig-2",
+   "scene": "rig",
+   "from": 247,
+   "to": 348,
+   "start_s": 8.23,
+   "end_s": 11.6,
+   "duration_s": 3.37,
+   "say": "Then came loud pops from below, and the rig began to tilt.",
+   "visual": "rings shoot out of the water round the legs, the deck drops on one side, the tower leans",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "rig",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "drill_floor",
+    "exit_anchor": "rig_legs",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rig-3",
+   "scene": "rig",
+   "from": 348,
+   "to": 379,
+   "start_s": 11.6,
+   "end_s": 12.63,
+   "duration_s": 1.03,
+   "say": "So they ran.",
+   "visual": "a small boat with the crew races away towards the camera, the leaning tower behind it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "rig",
+    "camera_axis": "pan_right",
+    "entry_anchor": "rig_legs",
+    "exit_anchor": "crew_boat",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rig-4",
+   "scene": "rig",
+   "from": 379,
+   "to": 425,
+   "start_s": 12.63,
+   "end_s": 14.23,
+   "duration_s": 1.6,
+   "say": "Soon the whole tower was gone,",
+   "visual": "the tower goes down, the crown goes under last, only rings are left",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "rig",
+    "camera_axis": "pan_left",
+    "entry_anchor": "crew_boat",
+    "exit_anchor": "empty_water",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "mine-1",
+   "scene": "mine",
+   "from": 425,
+   "to": 516,
+   "start_s": 14.23,
+   "end_s": 17.2,
+   "duration_s": 2.97,
+   "say": "in water no deeper than a basketball hoop is high.",
+   "visual": "the lake cut open: a basketball hoop and a player stand on the lake bed, the rim is level with the surface",
+   "text": {
+    "layer": "label",
+    "show": [
+     "10 FEET"
+    ]
+   },
+   "continuity": {
+    "act": "mine",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "empty_water",
+    "exit_anchor": "basketball_hoop",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "mine-2",
+   "scene": "mine",
+   "from": 516,
+   "to": 561,
+   "start_s": 17.2,
+   "end_s": 18.7,
+   "duration_s": 1.5,
+   "say": "So where did it go?",
+   "visual": "the drill pipe beside it runs on down into the dark, the camera leans after it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mine",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "basketball_hoop",
+    "exit_anchor": "drill_pipe",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "mine-3",
+   "scene": "mine",
+   "from": 561,
+   "to": 709,
+   "start_s": 18.7,
+   "end_s": 23.63,
+   "duration_s": 4.93,
+   "say": "Straight down, more than a thousand feet under the lake, about fifty people were at work.",
+   "visual": "a long fall along the pipe, depth marks race past, until lit tunnels appear",
+   "text": {
+    "layer": "label",
+    "show": [
+     "1,000+ FEET DOWN"
+    ]
+   },
+   "continuity": {
+    "act": "mine",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "drill_pipe",
+    "exit_anchor": "tunnel_lamps",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "mine-4",
+   "scene": "mine",
+   "from": 709,
+   "to": 778,
+   "start_s": 23.63,
+   "end_s": 25.93,
+   "duration_s": 2.3,
+   "say": "This lake sits on a giant salt mine,",
+   "visual": "back: the whole salt dome with level over level of tunnels, the lake a thin line on top",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mine",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "tunnel_lamps",
+    "exit_anchor": "salt_dome",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "mine-5",
+   "scene": "mine",
+   "from": 778,
+   "to": 855,
+   "start_s": 25.93,
+   "end_s": 28.5,
+   "duration_s": 2.57,
+   "say": "with tunnels as tall as an eight-story building.",
+   "visual": "into one tunnel: an eight-story building stands in it as a ghost, people like dots",
+   "text": {
+    "layer": "label",
+    "show": [
+     "8 STORIES TALL"
+    ]
+   },
+   "continuity": {
+    "act": "mine",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "salt_dome",
+    "exit_anchor": "tall_tunnel",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "mine-6",
+   "scene": "mine",
+   "from": 855,
+   "to": 908,
+   "start_s": 28.5,
+   "end_s": 30.27,
+   "duration_s": 1.77,
+   "say": "And now the lake was pouring in.",
+   "visual": "along the tunnel to the roof: brown water bursts through and floods the floor",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mine",
+    "camera_axis": "pan_left",
+    "entry_anchor": "tall_tunnel",
+    "exit_anchor": "roof_leak",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "mine-7",
+   "scene": "mine",
+   "from": 908,
+   "to": 1001,
+   "start_s": 30.27,
+   "end_s": 33.37,
+   "duration_s": 3.1,
+   "say": "An electrician saw the muddy stream, and raised the alarm.",
+   "visual": "a man with a lamp in front of the knee-deep stream, he turns and waves his light",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mine",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "roof_leak",
+    "exit_anchor": "electrician",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "mine-8",
+   "scene": "mine",
+   "from": 1001,
+   "to": 1047,
+   "start_s": 33.37,
+   "end_s": 35.03,
+   "duration_s": 1.67,
+   "say": "Everyone rushed for the elevator.",
+   "visual": "lamps bob along the tunnel to the lit elevator cage, it starts to rise",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mine",
+    "camera_axis": "pan_right",
+    "entry_anchor": "electrician",
+    "exit_anchor": "elevator_cage",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "salt-1",
+   "scene": "salt",
+   "from": 1047,
+   "to": 1138,
+   "start_s": 35.03,
+   "end_s": 37.93,
+   "duration_s": 2.9,
+   "say": "But the drill hole was only as wide as a large pizza.",
+   "visual": "the bore cut open, a pizza of the same width slides beside it, brackets match",
+   "text": {
+    "layer": "label",
+    "show": [
+     "14 INCHES"
+    ]
+   },
+   "continuity": {
+    "act": "answer",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "drill_hole",
+    "exit_anchor": "drill_hole",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "salt-2",
+   "scene": "salt",
+   "from": 1138,
+   "to": 1209,
+   "start_s": 37.93,
+   "end_s": 40.3,
+   "duration_s": 2.37,
+   "say": "So how does a whole lake fit through that?",
+   "visual": "the lake's weight of water waits above the tiny hole",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "answer",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "drill_hole",
+    "exit_anchor": "lake_above",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "salt-3",
+   "scene": "salt",
+   "from": 1209,
+   "to": 1240,
+   "start_s": 40.3,
+   "end_s": 41.33,
+   "duration_s": 1.03,
+   "say": "It doesn't have to.",
+   "visual": "back down to the edge of the hole, grains of salt come loose",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "answer",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "lake_above",
+    "exit_anchor": "salt_edge",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "salt-4",
+   "scene": "salt",
+   "from": 1240,
+   "to": 1294,
+   "start_s": 41.33,
+   "end_s": 43.13,
+   "duration_s": 1.8,
+   "say": "Fresh water dissolves salt.",
+   "visual": "salt crystals at the edge shrink and vanish in the water",
+   "text": {
+    "layer": "label",
+    "show": [
+     "FRESH WATER EATS SALT"
+    ]
+   },
+   "continuity": {
+    "act": "answer",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "salt_edge",
+    "exit_anchor": "salt_edge",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "salt-5",
+   "scene": "salt",
+   "from": 1294,
+   "to": 1373,
+   "start_s": 43.13,
+   "end_s": 45.77,
+   "duration_s": 2.63,
+   "say": "So the more water fell in, the wider the hole got.",
+   "visual": "the hole opens wider and wider, the old width stays as a dashed ghost",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "answer",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "salt_edge",
+    "exit_anchor": "wide_hole",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "salt-6",
+   "scene": "salt",
+   "from": 1373,
+   "to": 1491,
+   "start_s": 45.77,
+   "end_s": 49.9,
+   "duration_s": 4.13,
+   "say": "It even ate the pillars holding up the mine, until the tunnels caved in.",
+   "visual": "down in the mine: salt pillars get thinner at the foot, cracks run, the roof falls",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "answer",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "wide_hole",
+    "exit_anchor": "salt_pillars",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "spin-1",
+   "scene": "spin",
+   "from": 1491,
+   "to": 1557,
+   "start_s": 49.9,
+   "end_s": 51.9,
+   "duration_s": 2.0,
+   "say": "Up top, the lake began to spin.",
+   "visual": "the surface sinks in and starts to turn, foam lines wind up",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "spin",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "salt_pillars",
+    "exit_anchor": "whirlpool",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "spin-2",
+   "scene": "spin",
+   "from": 1557,
+   "to": 1637,
+   "start_s": 51.9,
+   "end_s": 54.57,
+   "duration_s": 2.67,
+   "say": "It dragged down eleven barges, a tugboat,",
+   "visual": "barge after barge slides round and tips over the edge, a tug behind them",
+   "text": {
+    "layer": "label",
+    "show": [
+     "11 BARGES"
+    ]
+   },
+   "continuity": {
+    "act": "spin",
+    "camera_axis": "orbit",
+    "entry_anchor": "whirlpool",
+    "exit_anchor": "circling_barges",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "spin-3",
+   "scene": "spin",
+   "from": 1637,
+   "to": 1697,
+   "start_s": 54.57,
+   "end_s": 56.57,
+   "duration_s": 2.0,
+   "say": "and sixty-five acres of land.",
+   "visual": "the shore breaks off, trees slide in upright",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "spin",
+    "camera_axis": "pan_right",
+    "entry_anchor": "circling_barges",
+    "exit_anchor": "falling_shore",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "spin-4",
+   "scene": "spin",
+   "from": 1697,
+   "to": 1775,
+   "start_s": 56.57,
+   "end_s": 59.57,
+   "duration_s": 3.0,
+   "say": "In about three hours, the lake was gone.",
+   "visual": "up and back: where the lake was there is mud and a black hole",
+   "text": {
+    "layer": "label",
+    "show": [
+     "3 HOURS LATER"
+    ]
+   },
+   "continuity": {
+    "act": "spin",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "falling_shore",
+    "exit_anchor": "empty_lake",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "canal-1",
+   "scene": "canal",
+   "from": 1775,
+   "to": 1853,
+   "start_s": 59.57,
+   "end_s": 61.77,
+   "duration_s": 2.2,
+   "say": "And then, a canal ran backwards.",
+   "visual": "the thin line of the canal from the lake lights up, its arrows stop and turn round",
+   "text": {
+    "layer": "label",
+    "show": [
+     "RUNNING BACKWARDS"
+    ]
+   },
+   "continuity": {
+    "act": "canal",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "empty_lake",
+    "exit_anchor": "lake_canal",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "canal-2",
+   "scene": "canal",
+   "from": 1853,
+   "to": 1914,
+   "start_s": 61.77,
+   "end_s": 63.8,
+   "duration_s": 2.03,
+   "say": "It used to carry water out to the Gulf.",
+   "visual": "out along the canal to the coast, arrows run to the sea",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "canal",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "lake_canal",
+    "exit_anchor": "gulf_coast",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "canal-3",
+   "scene": "canal",
+   "from": 1914,
+   "to": 1962,
+   "start_s": 63.8,
+   "end_s": 65.47,
+   "duration_s": 1.67,
+   "say": "Now the sea came rushing in,",
+   "visual": "the arrows flip and race inland, back to the empty lake",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "canal",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "gulf_coast",
+    "exit_anchor": "lake_shore",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "crater-1",
+   "scene": "crater",
+   "from": 1962,
+   "to": 2048,
+   "start_s": 65.47,
+   "end_s": 68.27,
+   "duration_s": 2.8,
+   "say": "over a waterfall almost as tall as Niagara.",
+   "visual": "water pours off the canal's end into the deep crater, Niagara stands beside it as a ghost",
+   "text": {
+    "layer": "label",
+    "show": [
+     "150+ FEET",
+     "NIAGARA"
+    ]
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "lake_shore",
+    "exit_anchor": "tall_waterfall",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "crater-2",
+   "scene": "crater",
+   "from": 2048,
+   "to": 2172,
+   "start_s": 68.27,
+   "end_s": 72.4,
+   "duration_s": 4.13,
+   "say": "Days later, nine of those eleven barges popped back up, like corks.",
+   "visual": "the crater is full, barges shoot up from the deep and bob",
+   "text": {
+    "layer": "label",
+    "show": [
+     "9 OF 11 CAME BACK"
+    ]
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "tall_waterfall",
+    "exit_anchor": "popped_barges",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "crater-3",
+   "scene": "crater",
+   "from": 2172,
+   "to": 2261,
+   "start_s": 72.4,
+   "end_s": 75.37,
+   "duration_s": 2.97,
+   "say": "And the people in the mine? Every single one got out.",
+   "visual": "to the shore: the mine's lift tower, the cage opens, people with lamps stand in the evening sun",
+   "text": {
+    "layer": "label",
+    "show": [
+     "EVERYONE GOT OUT"
+    ]
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "pan_right",
+    "entry_anchor": "popped_barges",
+    "exit_anchor": "mine_crew",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "crater-4",
+   "scene": "crater",
+   "from": 2261,
+   "to": 2318,
+   "start_s": 75.37,
+   "end_s": 77.27,
+   "duration_s": 1.9,
+   "say": "But the lake never went back to normal.",
+   "visual": "back over the water, the old shallow lake is only a dashed line near the top",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "pan_left",
+    "entry_anchor": "mine_crew",
+    "exit_anchor": "old_lake_line",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "crater-5",
+   "scene": "crater",
+   "from": 2318,
+   "to": 2352,
+   "start_s": 77.27,
+   "end_s": 78.4,
+   "duration_s": 1.13,
+   "say": "It turned salty.",
+   "visual": "the camera sinks, the brown water has turned deep green-blue",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "old_lake_line",
+    "exit_anchor": "deep_lake",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "crater-6",
+   "scene": "crater",
+   "from": 2352,
+   "to": 2499,
+   "start_s": 78.4,
+   "end_s": 83.3,
+   "duration_s": 4.9,
+   "say": "And now it's about two hundred feet deep, so it really could swallow a drilling rig.",
+   "visual": "the depth ruler runs down to two hundred feet, a whole rig sinks in and fits under water",
+   "text": {
+    "layer": "label",
+    "show": [
+     "200 FEET DEEP"
+    ]
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "deep_lake",
+    "exit_anchor": "sinking_rig",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  }
+ ],
+ "loop": 14
+}

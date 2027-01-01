@@ -1,0 +1,17 @@
+{
+  "entry": "night1/derinkuyu/src/index.ts",
+  "composition": "Derinkuyu",
+  "publicDir": "night1/derinkuyu/public",
+  "timing": "night1/derinkuyu/src/timing.json",
+  "storyboard": "night1/derinkuyu/script_storyboard.md",
+  "every": 3,
+  "checks": [
+    {"say": "eighteen levels", "show": "18 LEVELS"},
+    {"say": "in here", "show": "280 FEET DEEP"},
+    {"say": "twenty thousand", "show": "20,000"},
+    {"say": "it moved", "show": "OPENS FROM INSIDE"},
+    {"say": "fifty shafts", "show": "50+ AIR SHAFTS"}
+  ],
+  "hook": "UNDER THIS HOUSE",
+  "thumb": "night1/derinkuyu/thumb.json"
+}

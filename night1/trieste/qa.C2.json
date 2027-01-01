@@ -1,0 +1,24 @@
+{
+  "entry": "night1/trieste/src/index_C.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    8382,
+    8924
+  ],
+  "checks": [
+    {
+      "say": "But now it's about",
+      "show": "BEFORE",
+      "from": 8382
+    },
+    {
+      "say": "as a shot glass",
+      "show": "AFTER",
+      "from": 8382
+    }
+  ]
+}

@@ -43,3 +43,9 @@ night1/*/public/voiceover/*.wav
 night1/**/*.log
 
 night1/*/src/frames/
+
+# Local render tracker runtime state
+tracker/data/
+
+# Painted Earth cache (templates/blender/earth_bake.py rebuilds it)
+templates/blender/earth_cache/

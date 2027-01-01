@@ -1,0 +1,1 @@
+28 Dec 2026: looked at all four sheets (81 frames) and at stills of every handoff, the photo, the opening and the thumbnail moment (0.6 s). Fixed: crater cut off at the right edge, arrow running into the captions, pit lines left behind as the camera rises, London sky too low. Last change (near arrows fade out) checked in stills 885 to 916.

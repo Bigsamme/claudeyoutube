@@ -1,0 +1,372 @@
+{
+ "entry": "night1/trieste/src/index.ts",
+ "composition": "Trieste",
+ "publicDir": "night1/trieste/public",
+ "timing": "night1/trieste/src/timing.json",
+ "storyboard": "night1/trieste/script_storyboard.md",
+ "every": 2,
+ "hook": "9 KILOMETERS DOWN",
+ "checks": [
+  {
+   "say": "under the Pacific",
+   "show": "9 KILOMETERS DOWN",
+   "from": 0
+  },
+  {
+   "say": "small car",
+   "show": "1 SMALL CAR",
+   "from": 0
+  },
+  {
+   "say": "every square centimeter",
+   "show": "ON EVERY",
+   "from": 0
+  },
+  {
+   "say": "and go home",
+   "show": "GO HOME?",
+   "from": 0
+  },
+  {
+   "say": "Or keep going",
+   "show": "KEEP GOING?",
+   "from": 0
+  },
+  {
+   "say": "full of gasoline",
+   "show": "GASOLINE",
+   "from": 1135
+  },
+  {
+   "say": "hundred and thirty thousand liters",
+   "show": "130,000 LITERS",
+   "from": 1135
+  },
+  {
+   "say": "thirteen centimeters",
+   "show": "12.7 cm OF STEEL",
+   "from": 1135
+  },
+  {
+   "say": "a CD is wide",
+   "show": "CD: 12 cm",
+   "from": 1135
+  },
+  {
+   "say": "held in by magnets",
+   "show": "MAGNET ON",
+   "from": 1135
+  },
+  {
+   "say": "one meter every second",
+   "show": "1 METER A SECOND",
+   "from": 2632
+  },
+  {
+   "say": "At forty meters",
+   "show": "40 m",
+   "from": 2632
+  },
+  {
+   "say": "Every ten meters",
+   "show": "EVERY 10 m",
+   "from": 2632
+  },
+  {
+   "say": "a whole extra atmosphere",
+   "show": "+1 ATMOSPHERE",
+   "from": 2632
+  },
+  {
+   "say": "At two hundred",
+   "show": "200 m",
+   "from": 2632
+  },
+  {
+   "say": "Three hundred and thirty-two",
+   "show": "332 m",
+   "from": 2632
+  },
+  {
+   "say": "deepest any scuba diver",
+   "show": "DEEPEST SCUBA DIVE",
+   "from": 2632
+  },
+  {
+   "say": "about twelve minutes",
+   "show": "DOWN: 12 MIN",
+   "from": 2632
+  },
+  {
+   "say": "almost fifteen hours",
+   "show": "UP: 15 HOURS",
+   "from": 2632
+  },
+  {
+   "say": "nineteen thirty-four",
+   "show": "923 m, 1934",
+   "from": 2632
+  },
+  {
+   "say": "one thousand meters",
+   "show": "1,000 m",
+   "from": 2632
+  },
+  {
+   "say": "three out of four",
+   "show": "3 OUT OF 4",
+   "from": 4305
+  },
+  {
+   "say": "called marine snow",
+   "show": "MARINE SNOW",
+   "from": 4305
+  },
+  {
+   "say": "Thirty-eight hundred meters",
+   "show": "3,800 m",
+   "from": 5315
+  },
+  {
+   "say": "deep the ocean is on average",
+   "show": "AVERAGE OCEAN: 3,700 m",
+   "from": 5692
+  },
+  {
+   "say": "nothing under them",
+   "show": "YOU ARE HERE",
+   "from": 5692
+  },
+  {
+   "say": "They aren't even halfway",
+   "show": "10,916 m",
+   "from": 5692
+  },
+  {
+   "say": "a hundred and seventy million years old",
+   "show": "170 MILLION YEARS OLD",
+   "from": 6020
+  },
+  {
+   "say": "the Mariana Trench",
+   "show": "MARIANA TRENCH",
+   "from": 6020
+  },
+  {
+   "say": "two and a half thousand kilometers",
+   "show": "2,550 km",
+   "from": 6020
+  },
+  {
+   "say": "New York",
+   "show": "NEW YORK",
+   "from": 6020
+  },
+  {
+   "say": "Denver",
+   "show": "DENVER",
+   "from": 6020
+  },
+  {
+   "say": "more than eight kilometers",
+   "show": "8,184 m",
+   "from": 6020
+  },
+  {
+   "say": "called the Challenger Deep",
+   "show": "CHALLENGER DEEP",
+   "from": 6020
+  },
+  {
+   "say": "seven degrees",
+   "show": "7 °C",
+   "from": 7620
+  },
+  {
+   "say": "But now it's about",
+   "show": "BEFORE",
+   "from": 8382
+  },
+  {
+   "say": "as a shot glass",
+   "show": "AFTER",
+   "from": 8382
+  },
+  {
+   "say": "Six thousand meters",
+   "show": "6,000 m",
+   "from": 8924
+  },
+  {
+   "say": "almost seven thousand",
+   "show": "6,890 m",
+   "from": 8924
+  },
+  {
+   "say": "three hundred and thirty-six meters",
+   "show": "8,336 m",
+   "from": 8924
+  },
+  {
+   "say": "eighty-four hundred meters",
+   "show": "8,400 m",
+   "from": 8924
+  },
+  {
+   "say": "any fish can live",
+   "show": "NO FISH BELOW",
+   "from": 8924
+  },
+  {
+   "say": "eighty-eight hundred and forty-nine",
+   "show": "8,849 m",
+   "from": 8924
+  },
+  {
+   "say": "Mount Everest",
+   "show": "EVEREST",
+   "from": 8924
+  },
+  {
+   "say": "still falling",
+   "show": "STILL FALLING",
+   "from": 10635
+  },
+  {
+   "say": "still dry",
+   "show": "STILL DRY",
+   "from": 10635
+  },
+  {
+   "say": "This is what had cracked",
+   "show": "THE CRACK",
+   "from": 11152
+  },
+  {
+   "say": "steel hatch",
+   "show": "STEEL HATCH",
+   "from": 11152
+  },
+  {
+   "say": "the only way out",
+   "show": "THE ONLY WAY OUT",
+   "from": 11152
+  },
+  {
+   "say": "locked inside",
+   "show": "LOCKED IN",
+   "from": 11152
+  },
+  {
+   "say": "nine hundred and sixteen",
+   "show": "10,916 m",
+   "from": 12265
+  },
+  {
+   "say": "as long as a ruler",
+   "show": "30 cm",
+   "from": 13028
+  },
+  {
+   "say": "remember the limit",
+   "show": "NO FISH BELOW 8,400 m",
+   "from": 13028
+  },
+  {
+   "say": "take seven seconds",
+   "show": "7 SECONDS",
+   "from": 13475
+  },
+  {
+   "say": "twenty minutes",
+   "show": "20 MINUTES",
+   "from": 13475
+  },
+  {
+   "say": "tallest building in the world",
+   "show": "BURJ KHALIFA",
+   "from": 13475
+  },
+  {
+   "say": "You'd need thirteen",
+   "show": "13 TOWERS",
+   "from": 13475
+  },
+  {
+   "say": "still be underwater",
+   "show": "STILL UNDERWATER",
+   "from": 13475
+  },
+  {
+   "say": "two kilometers of sea",
+   "show": "2 km OF WATER",
+   "from": 13475
+  },
+  {
+   "say": "See that airliner",
+   "show": "11 km UP",
+   "from": 13475
+  },
+  {
+   "say": "as it is above them",
+   "show": "11 km DOWN",
+   "from": 13475
+  },
+  {
+   "say": "size of your fingernail",
+   "show": "PER FINGERNAIL",
+   "from": 13475
+  },
+  {
+   "say": "more than a ton",
+   "show": "1 TON",
+   "from": 13475
+  },
+  {
+   "say": "Three hours and fifteen minutes",
+   "show": "3 h 15 min",
+   "from": 14701
+  },
+  {
+   "say": "about fifteen minutes",
+   "show": "15 MINUTES",
+   "from": 14701
+  },
+  {
+   "say": "walked on the moon",
+   "show": "12 ON THE MOON",
+   "from": 15575
+  },
+  {
+   "say": "the bottom of the sea",
+   "show": "2 AT THE BOTTOM",
+   "from": 15575
+  },
+  {
+   "say": "It took fifty-two years",
+   "show": "52 YEARS",
+   "from": 15575
+  },
+  {
+   "say": "only twenty-seven people",
+   "show": "27 PEOPLE",
+   "from": 15575
+  },
+  {
+   "say": "They found plastic",
+   "show": "PLASTIC",
+   "from": 15575
+  },
+  {
+   "say": "one thousandth of one percent",
+   "show": "0.001 %",
+   "from": 15575
+  },
+  {
+   "say": "we've seen a patch about",
+   "show": "ALL WE HAVE SEEN",
+   "from": 15575
+  }
+ ],
+ "thumb": "night1/trieste/thumb.json"
+}

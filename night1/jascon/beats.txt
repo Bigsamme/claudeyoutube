@@ -1,0 +1,44 @@
+// The tug Jascon-4, May 2013. One sea in metres for the whole film: surface, wreck, cabin, bell. Only the first picture is Blender.
+## hook | tense | - | black water inside a wreck, one cold torch beam, warm skin against a dark glove | the strangest moment of the story first: a hand that should not move | hook
+This hand | a bare hand out of the dark doorway clamps round the wrist of a diver, in the beam of a torch, silt whirls | blender_3d | zoom_in | hand_grip | IT GRABBED BACK
+## found | tense | - | the wreck cut open in night-blue water, the cabin lit by the diver's lamp | the question needs the whole absurd picture: a man breathing inside a ship on the sea floor | found
+The divers came | out of the grip: the diver in the flooded corridor with his yellow helmet and lamp, half in the door | continuous_camera_rig | zoom_out | hand_grip > cabin_door
+But one man | on into the cabin: chest-deep in water stands a man, his breath clouds under the ceiling | continuous_camera_rig | pan_right | cabin_door > cook_in_cabin
+He's the ship's | he looks round in his pocket of air, everything hangs upside down: bunk, panels, door; the hours count up | continuous_camera_rig | zoom_out | cook_in_cabin > whole_cabin | 60 HOURS
+So how is | back until the whole tug lies there keel up in the dark, one small window of light in it | continuous_camera_rig | zoom_out | whole_cabin > whole_wreck
+## sinking | low | - | the same sea at night, moonlit swell on top, black below | the way down makes the depth and the upside-down ship real | sinking
+It starts at | time runs back: up from the dark sea floor to the moonlit surface, the tug rides the swell, lamps on | continuous_camera_rig | tilt_up | whole_wreck > tug_on_swell
+A heavy swell | a big swell lifts one side, the tug rolls right over | continuous_camera_rig | zoom_in | tug_on_swell
+Water tears | cut open while she rolls: water shoots through the corridor and throws the cook into the cabin | continuous_camera_rig | zoom_in | tug_on_swell > sinking_cabin
+Then the ship | she falls keel up along a depth ruler and hits the sand in a cloud of silt | continuous_camera_rig | tilt_down | sinking_cabin > whole_wreck
+upside down, | the silt rises round the keel, the ruler shows how deep | continuous_camera_rig | zoom_in | whole_wreck | 100 FT DOWN
+Eleven of his | silence: the silt settles, the lamps of the ship go out one after the other, only one small pocket stays faintly lit | continuous_camera_rig | zoom_in | whole_wreck
+## pocket | low | - | the cabin in dim blue-green, the only warm thing is the man | close and quiet, so the four feet of air feel small | pocket
+But his head | into the cabin: his head breaks out of the black water, he gasps under the ceiling | continuous_camera_rig | zoom_in | whole_wreck > cook_in_cabin
+The ship has | a ruler grows from the water line to the ceiling | continuous_camera_rig | zoom_in | cook_in_cabin > air_pocket | 4 FEET OF AIR
+It's pitch black | the light sinks to almost nothing, he shivers, only his outline is left | continuous_camera_rig | zoom_in | air_pocket
+So he rips | two panels come off the wall, drop on the water, he pulls himself up on them | continuous_camera_rig | zoom_out | air_pocket > whole_cabin
+He hammers on | rings of sound run through the steel and out into the empty sea | continuous_camera_rig | zoom_out | whole_cabin > whole_wreck
+## breath | tense | - | the same cabin, now read like a diagram: air pale blue, breath amber, water deep blue | the danger is invisible, so it gets a colour | breath
+You'd think | back in to the man on his raft, the air round him glows pale | continuous_camera_rig | zoom_in | whole_wreck > whole_cabin
+But down here, | four rooms of air from the surface stand as a ghost over the pocket; arrows of water press in and squeeze them down into it | continuous_camera_rig | zoom_out | whole_cabin | SQUEEZED TO 1/4
+So one small | the four ghost rooms rise out of the pocket again one by one, all this air is in there | continuous_camera_rig | zoom_out | whole_cabin | 4 ROOMS OF AIR
+No, the real | close to his face: every breath leaves a cloud of amber dots | continuous_camera_rig | zoom_in | whole_cabin > air_pocket
+By one estimate, | the pocket fills with amber from the ceiling down, the hours run up to the limit | continuous_camera_rig | zoom_in | air_pocket | TOXIC: 56 HOURS
+He's in there | the count runs past the limit | continuous_camera_rig | zoom_in | air_pocket | 60 HOURS
+But the thing | total silence; the camera sinks to the line where air meets water | continuous_camera_rig | tilt_down | air_pocket > water_line
+Seawater soaks up | the amber dots stream down into the water and go out, the air over it turns clear | continuous_camera_rig | zoom_out | water_line > whole_cabin
+## light | tense | - | the black cabin, then a cold white beam from the left | the first picture again, now we know whose hand it is | light
+Then, a light. | a beam cuts through the flooded doorway, the diver's helmet slides in; the cook stretches out his arm and grips the wrist | continuous_camera_rig | pan_left | whole_cabin > cabin_door
+## rescue | tense | - | the open sea between wreck and ship, black below, bright morning on top | the way up is the last danger, so it is one long climb | rescue
+And now the | out of the wreck: the diver leads him over the sand to a lit steel bell on a cable | continuous_camera_rig | zoom_out | cabin_door > diving_bell
+His body is | ghosts of him rise straight to the surface, in each one more and bigger bubbles | continuous_camera_rig | tilt_up | diving_bell > ghost_ascent
+his blood | beside the last ghost a shaken soda bottle blows its cap and foams over | continuous_camera_rig | zoom_in | ghost_ascent
+## proof | low | - | a real transfer bell in its slate frame, night over the Atlantic | the strange machine is real | proof
+So they bring | the real photo of a Navy transfer bell coming out of the Atlantic | archival_plate | zoom_in | rising_bell
+## chamber | low | - | the deck of the diving ship, dusk and dawn go by, warm light in the steel chamber | the slow way out, seen as passing days | chamber
+and let it | the drawn bell on deck beside a steel chamber, cut open: he lies inside, sun and moon pass, the pressure needle sinks to normal | continuous_camera_rig | zoom_in | rising_bell > ship_chamber | 2+ DAYS
+## payoff | warm | - | the same sea on a clear bright day | relief: the same water, but now he chooses it | payoff
+And the cook? | he stands at the ship's edge in a diver's suit and yellow helmet and steps off | continuous_camera_rig | zoom_in | ship_chamber > deck_edge
+Years later, he | he sinks through bright water into the dark, bubbles stream up | continuous_camera_rig | tilt_down | deck_edge > cook_diver
+As a diver. | into the beam of his lamp: his gloved hand reaches forward into the dark, straight into the first picture | continuous_camera_rig | zoom_in | cook_diver > reaching_glove | HE'S THE DIVER

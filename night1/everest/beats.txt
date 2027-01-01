@@ -1,0 +1,25 @@
+// Everest dropped into the Challenger Deep. Kilometres in Blender, metres in the stack, millimetres at the harbour wall. Heights are true; the trench is drawn wider at the bottom than it is.
+## hook | tense | - | a block of the ocean cut open in bright midday light: blue sky, sunlit surface, water that turns black towards the bottom | the whole question fits in one tall picture: a mountain above, a hole below | hook
+Drop Mount | Mount Everest hangs in the sky over a black trench cut open in the sea floor, a ship as a dot between them; loose rocks already fall | blender_3d | zoom_in | hanging_everest | WILL IT FIT?
+This is a | down through the surface into the open trench | blender_3d | tilt_down | hanging_everest > trench_floor | SIMULATION
+So let go. | back out: the mountain falls and goes into the sea, a ring of white water runs outwards | blender_3d | zoom_out | trench_floor > whole_view
+One kilometer down, | closer: snow and rock turn from white to blue to black as they sink | blender_3d | zoom_in | whole_view > sinking_summit
+Then it hits | the foot strikes the floor, mud billows up on both sides, a ruler runs down from the surface | blender_3d | tilt_down | sinking_summit > trench_floor | 10,935 m DOWN
+So where did | up along the drowned mountain to its tip, a ruler of water over it | blender_3d | tilt_up | trench_floor > summit_top | WHERE'S THE SUMMIT? / 2 km OF WATER
+## stack | low | - | the dark summit below, water that brightens metre by metre up to the sunlit surface | things everybody knows, standing on the summit itself, say how much two kilometres is | scale
+Put the Burj | the tower lands on the summit, lights on, the camera climbs along it | continuous_camera_rig | tilt_up | summit_top > first_tower
+Add a second | a second tower drops onto the first one's tip | continuous_camera_rig | tilt_up | first_tower > second_tower
+Now add the | the Eiffel Tower lands on top, a gap to the surface stays | continuous_camera_rig | zoom_in | second_tower > eiffel_tip | STILL 100 m SHORT
+A ship could | the whole stack from the mountain to the waves, a ship passes over it | continuous_camera_rig | zoom_out | eiffel_tip > water_line
+## rise | warm | - | an old harbour wall in low sun, clear green water | the size of a finger needs a place where a finger could be | reveal
+But the highest | the wall with its marks, the water laps at it, a dashed line at the old level | continuous_camera_rig | zoom_in | water_line
+It does. | the water creeps up by a hair, a finger beside it is far thicker | continuous_camera_rig | zoom_in | water_line > finger | LESS THAN A FINGER
+And here's the | the camera sinks under the surface along the wall, everything goes quiet | continuous_camera_rig | tilt_down | finger > under_water
+## photo | low | - | the real photograph in its slate frame | the real mountain, right before its secret | proof
+Everest has been | the real summit in morning light | archival_plate | zoom_in | summit_rock
+## seabed | bright | - | a warm clear sea full of light over a pale floor | the opposite of the black trench: this is where the mountain began | origin
+It was once | the grey rock is a sea floor, sea lilies sway on it, trilobites crawl, shells lie about | continuous_camera_rig | pan_right | summit_rock > sea_animals
+more than four | pieces of them sink into the mud and turn into stone | continuous_camera_rig | zoom_in | sea_animals | OVER 400 MILLION / YEARS AGO
+Then India crashed | the floor buckles between two continents and climbs out of the water into the sky until it is Everest | continuous_camera_rig | zoom_out | sea_animals > new_peak
+## payoff | warm | - | the open block of ocean from the first picture, same light | the question is turned round, and time runs back into the first frame | payoff
+So we didn't | the mountain stands on the floor of the trench, small and dark under the bright sea; on the last words time runs back and it shoots up into the sky | blender_3d | zoom_out | new_peak > hanging_everest

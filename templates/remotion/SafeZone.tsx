@@ -25,7 +25,7 @@ export const CaptionBand: React.FC<{ children: React.ReactNode }> = ({ children 
   );
 };
 
-type Box = { text: string; caption: boolean; stamp: boolean; x: number; y: number; w: number; h: number; color: string; stroke: string | null };
+type Box = { text: string; caption: boolean; stamp: boolean; credit: boolean; x: number; y: number; w: number; h: number; color: string; stroke: string | null };
 
 const measure = (): Box[] => {
   const groups = new Map<Element, Box & { r: number; b: number }>();
@@ -63,7 +63,7 @@ const measure = (): Box[] => {
       g.x = Math.min(g.x, q.left); g.y = Math.min(g.y, q.top); g.r = Math.max(g.r, q.right); g.b = Math.max(g.b, q.bottom);
     } else {
       const stroke = parseFloat(s.webkitTextStrokeWidth) > 3 ? s.webkitTextStrokeColor : null;
-      groups.set(key, { text: n.textContent, caption: !!el.closest("[data-qa=caption]"), stamp: !!el.closest("[data-qa=stamp]"), x: q.left, y: q.top, r: q.right, b: q.bottom, w: 0, h: 0, color: svg ? s.fill : s.color, stroke });
+      groups.set(key, { text: n.textContent, caption: !!el.closest("[data-qa=caption]"), stamp: !!el.closest("[data-qa=stamp]"), credit: !!el.closest("[data-qa=credit]"), x: q.left, y: q.top, r: q.right, b: q.bottom, w: 0, h: 0, color: svg ? s.fill : s.color, stroke });
     }
   }
   return [...groups.values()].map(({ r, b, ...g }) => ({ ...g, w: r - g.x, h: b - g.y }));
@@ -73,11 +73,12 @@ const measure = (): Box[] => {
  * Wrap the whole film in <QaStage>. It does nothing in a normal render. templates/qa/qa.mjs switches it on with the input prop
  * qaFrames: render frame 2i shows film frame qaFrames[i] and reports every visible text box; frame 2i+1 shows the same picture
  * with all text hidden, so contrast is read off the real background.
- * Mark a stamp that lands over other text on purpose with data-qa="stamp" (skips its overlap and contrast checks).
+ * Mark a stamp that lands over other text on purpose with data-qa="stamp" (skips its overlap and contrast checks), and a source line or name plate with data-qa="credit" (it does not count as a beat's text layer).
  */
 export const QaStage: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const frame = useCurrentFrame();
-  const list = (getInputProps() as { qaFrames?: number[] }).qaFrames;
+  const { qaFrames: list, noCaptions } = getInputProps() as { qaFrames?: number[]; noCaptions?: boolean };
+  if (noCaptions) return <><style>{"[data-qa=caption]{visibility:hidden!important}[data-qa=caption] *{visibility:hidden!important}"}</style>{children}</>; // for thumbnails
   if (!list) return <>{children}</>;
   const measureNow = frame % 2 === 0;
   return (

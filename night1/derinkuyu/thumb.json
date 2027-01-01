@@ -1,0 +1,34 @@
+{
+ "idea": "An ordinary house with a whole lit world under it. Who built and lived in it? The film answers it.",
+ "text": "WHO|LIVED|HERE?",
+ "mark": "HERE?",
+ "text_box": [
+  0.06,
+  0.43,
+  0.82,
+  0.77
+ ],
+ "subject": [
+  0.24,
+  0.03,
+  0.84,
+  0.29
+ ],
+ "pictures": [
+  {
+   "image": "night1/derinkuyu/thumb_b.png",
+   "focus": [
+    0.57,
+    0.33
+   ],
+   "zoom": 1.4,
+   "pop": true
+  }
+ ],
+ "shade": [
+  0,
+  0.42,
+  1,
+  1
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "idea": "A house stands on a mountain of glowing rock that bulged up from below. What lifted it? The film answers it.",
+ "title": "This Farmland Came From 15 Miles Underground",
+ "text": "WHAT|LIFTED IT?",
+ "mark": "LIFTED IT?",
+ "text_box": [
+  0.06,
+  0.6,
+  0.85,
+  0.85
+ ],
+ "subject": [
+  0.15,
+  0.1,
+  0.85,
+  0.52
+ ],
+ "pictures": [
+  {
+   "at": 13.6,
+   "focus": [
+    0.5,
+    0.44
+   ],
+   "zoom": 1.25,
+   "pop": true
+  }
+ ]
+}

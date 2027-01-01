@@ -1,0 +1,24 @@
+{
+  "entry": "night1/trieste/src/index_D.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    4305,
+    5315
+  ],
+  "checks": [
+    {
+      "say": "three out of four",
+      "show": "3 OUT OF 4",
+      "from": 4305
+    },
+    {
+      "say": "called marine snow",
+      "show": "MARINE SNOW",
+      "from": 4305
+    }
+  ]
+}

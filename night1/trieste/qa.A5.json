@@ -1,0 +1,24 @@
+{
+  "entry": "night1/trieste/src/index_A.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    14701,
+    15575
+  ],
+  "checks": [
+    {
+      "say": "Three hours and fifteen minutes",
+      "show": "3 h 15 min",
+      "from": 14701
+    },
+    {
+      "say": "about fifteen minutes",
+      "show": "15 MINUTES",
+      "from": 14701
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+// Worked example of the beat format (night1/pipeline/continuity.py). The Tunguska sample planned again as one journey: same words, no hard cut, no comparison card. Not for upload.
+## hook | tense | - | a green summer forest from the air, clear light, amber ring in the middle | the strangest picture first: a star of fallen trees with nothing in its middle | hook
+This blast | the star of fallen trees from above; an amber ring closes round the middle that stayed up | blender_3d | zoom_in | blast_ring_center | NO CRATER / ?
+## scale | tense | - | the same forest as a drawn map in the greens of summer, white clouds between it and the camera | the size only lands when a city lies on the same ground | scale
+Siberia, | out of the ring: the camera rises through the clouds, the star of fallen trees shrinks in an endless forest | continuous_camera_rig | zoom_out | blast_ring_center > flattened_area | SIBERIA, 1908
+One explosion | the front runs outwards and lays the trees down up to the butterfly-shaped edge, then London's outline is drawn on the same ground at the same scale | continuous_camera_rig | zoom_out | flattened_area | 830 SQ MI / LONDON, 607 SQ MI
+## evidence | low | - | the same forest in 1927: silver dead wood, pale sky, patches of snow | cold and still, so the standing trunks come as a surprise | evidence
+Nineteen years | flight over the dead forest towards the middle, every trunk points away from it | blender_3d | zoom_in | flattened_area > blast_center
+expecting a giant | the crater they hoped for, drawn as a ghost into the real ground of the middle | blender_3d | zoom_in | blast_center | EXPECTED CRATER
+Instead, | the ghost dissolves, the camera sinks to eye level between bare trunks that stand like poles, two explorers walk in | blender_3d | tilt_up | blast_center > standing_trunks
+## mechanism | bright | - | clear morning sky from the tree line up to eight kilometres, drawn from the side | the answer is a height, so the picture is one tall sky with a ruler | mechanism
+It never | the trunks shrink to a tree line, the camera climbs a ruler into the sky, a glowing trail comes in and stops high above the ground | continuous_camera_rig | zoom_out | standing_trunks > burst_point
+Most likely, | into the head of the trail: the rock, and beside it the pale ghost of an apartment building at the same scale | continuous_camera_rig | zoom_in | burst_point > space_rock
+burst about | it bursts; the camera is thrown back until the ruler shows how high, next to the ghost of Everest | continuous_camera_rig | zoom_out | space_rock > burst_point | 5 MILES UP / EVEREST
+Straight below, | down with the wave: it comes straight from above and hits the tree line | continuous_camera_rig | zoom_in | burst_point > stripped_trunks
+the blast stripped | the branches fly off every tree, the trunks hold | continuous_camera_rig | zoom_in | stripped_trunks
+Everywhere else, | the same camera glides on along the tree line: here the wave comes from the side and the trees topple outwards one after the other | continuous_camera_rig | pan_right | stripped_trunks > fallen_trunks
+## photo | low | - | the real black and white photograph in its slate frame | right after the reconstruction the real thing | proof
+The biggest | the real photo of 1929: trunks lying side by side, all in one direction | archival_plate | match_cut | fallen_trunks
+## payoff | warm | - | the green forest from the air again, clear light | the question is answered, and the picture leads back into the first frame | payoff
+history never | out of the photo into the star from above, time runs back into the first frame of the film | blender_3d | zoom_out | fallen_trunks > blast_ring_center | CRATER: NONE

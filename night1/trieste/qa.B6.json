@@ -1,0 +1,64 @@
+{
+  "entry": "night1/trieste/src/index_B.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    13475,
+    14701
+  ],
+  "checks": [
+    {
+      "say": "take seven seconds",
+      "show": "7 SECONDS",
+      "from": 13475
+    },
+    {
+      "say": "twenty minutes",
+      "show": "20 MINUTES",
+      "from": 13475
+    },
+    {
+      "say": "tallest building in the world",
+      "show": "BURJ KHALIFA",
+      "from": 13475
+    },
+    {
+      "say": "You'd need thirteen",
+      "show": "13 TOWERS",
+      "from": 13475
+    },
+    {
+      "say": "still be underwater",
+      "show": "STILL UNDERWATER",
+      "from": 13475
+    },
+    {
+      "say": "two kilometers of sea",
+      "show": "2 km OF WATER",
+      "from": 13475
+    },
+    {
+      "say": "See that airliner",
+      "show": "11 km UP",
+      "from": 13475
+    },
+    {
+      "say": "as it is above them",
+      "show": "11 km DOWN",
+      "from": 13475
+    },
+    {
+      "say": "size of your fingernail",
+      "show": "PER FINGERNAIL",
+      "from": 13475
+    },
+    {
+      "say": "more than a ton",
+      "show": "1 TON",
+      "from": 13475
+    }
+  ]
+}

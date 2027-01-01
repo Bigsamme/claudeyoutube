@@ -1,0 +1,3650 @@
+{
+ "schema": 2,
+ "film": "trieste",
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "total": 17798,
+ "timed_by": "voice",
+ "declared": true,
+ "sequences": [
+  {
+   "scene": "hook",
+   "act": "hook",
+   "from": 0,
+   "to": 748,
+   "beats": [
+    "hook-1",
+    "hook-2",
+    "hook-3",
+    "hook-4",
+    "hook-5"
+   ],
+   "media": [
+    "blender_3d",
+    "remotion_overlay"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "men",
+   "act": "faces",
+   "from": 748,
+   "to": 948,
+   "beats": [
+    "men-1"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "whole_ship",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "day",
+   "act": "proof",
+   "from": 948,
+   "to": 1135,
+   "beats": [
+    "day-1"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "anchor_lock",
+    "frames": 12,
+    "anchor": "two_men",
+    "axis": "match_cut"
+   }
+  },
+  {
+   "scene": "balloon",
+   "act": "mechanism",
+   "from": 1135,
+   "to": 2632,
+   "beats": [
+    "balloon-1",
+    "balloon-2",
+    "balloon-3",
+    "balloon-4",
+    "balloon-5",
+    "balloon-6",
+    "balloon-7",
+    "balloon-8",
+    "balloon-9",
+    "balloon-10"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "anchor_lock",
+    "frames": 12,
+    "anchor": "whole_ship",
+    "axis": "match_cut"
+   }
+  },
+  {
+   "scene": "light",
+   "act": "descent",
+   "from": 2632,
+   "to": 4305,
+   "beats": [
+    "light-1",
+    "light-2",
+    "light-3",
+    "light-4",
+    "light-5",
+    "light-6",
+    "light-7",
+    "light-8",
+    "light-9",
+    "light-10",
+    "light-11",
+    "light-12"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "whole_ship",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "glow",
+   "act": "night",
+   "from": 4305,
+   "to": 5157,
+   "beats": [
+    "glow-1",
+    "glow-2",
+    "glow-3",
+    "glow-4",
+    "glow-5",
+    "glow-6"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "last_light",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "jelly",
+   "act": "filmed",
+   "from": 5157,
+   "to": 5315,
+   "beats": [
+    "jelly-1"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "snow_flake",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "titanic",
+   "act": "ghost",
+   "from": 5315,
+   "to": 5592,
+   "beats": [
+    "titanic-1",
+    "titanic-2"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "pan",
+    "frames": 10,
+    "anchor": "jellyfish",
+    "axis": "tilt_down"
+   }
+  },
+  {
+   "scene": "bow",
+   "act": "proof",
+   "from": 5592,
+   "to": 5692,
+   "beats": [
+    "bow-1"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "anchor_lock",
+    "frames": 12,
+    "anchor": "titanic_side",
+    "axis": "match_cut"
+   }
+  },
+  {
+   "scene": "floor",
+   "act": "descent",
+   "from": 5692,
+   "to": 6013,
+   "beats": [
+    "floor-1",
+    "floor-2"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "titanic_side",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "trench",
+   "act": "mechanism",
+   "from": 6013,
+   "to": 6732,
+   "beats": [
+    "trench-1",
+    "trench-2",
+    "trench-3",
+    "trench-4",
+    "trench-5"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "whole_way",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "map",
+   "act": "scale",
+   "from": 6732,
+   "to": 6999,
+   "beats": [
+    "map-1",
+    "map-2"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "anchor_lock",
+    "frames": 12,
+    "anchor": "the_crease",
+    "axis": "match_cut"
+   }
+  },
+  {
+   "scene": "sounding",
+   "act": "discovery",
+   "from": 6999,
+   "to": 7620,
+   "beats": [
+    "sounding-1",
+    "sounding-2",
+    "sounding-3",
+    "sounding-4"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "cabin",
+   "act": "inside",
+   "from": 7620,
+   "to": 8377,
+   "beats": [
+    "cabin-1",
+    "cabin-2",
+    "cabin-3",
+    "cabin-4",
+    "cabin-5",
+    "cabin-6",
+    "cabin-7"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "challenger_deep",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "cup",
+   "act": "experiment",
+   "from": 8377,
+   "to": 8914,
+   "beats": [
+    "cup-1",
+    "cup-2",
+    "cup-3",
+    "cup-4"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "cone_window",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "hades",
+   "act": "descent",
+   "from": 8914,
+   "to": 10450,
+   "beats": [
+    "hades-1",
+    "hades-2",
+    "hades-3",
+    "hades-4",
+    "hades-5",
+    "hades-6",
+    "hades-7",
+    "hades-8",
+    "hades-9"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "shot_glass",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "bang",
+   "act": "shock",
+   "from": 10450,
+   "to": 10635,
+   "beats": [
+    "bang-1"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "needles",
+   "act": "search",
+   "from": 10635,
+   "to": 10926,
+   "beats": [
+    "needles-1",
+    "needles-2",
+    "needles-3"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "steel_ball",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "quote",
+   "act": "witness",
+   "from": 10926,
+   "to": 11152,
+   "beats": [
+    "quote-1"
+   ],
+   "media": [
+    "archival_plate"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "cone_window",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "tunnel",
+   "act": "mechanism",
+   "from": 11152,
+   "to": 12265,
+   "beats": [
+    "tunnel-1",
+    "tunnel-2",
+    "tunnel-3",
+    "tunnel-4",
+    "tunnel-5",
+    "tunnel-6",
+    "tunnel-7",
+    "tunnel-8",
+    "tunnel-9",
+    "tunnel-10"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "bottom",
+   "act": "arrival",
+   "from": 12265,
+   "to": 13028,
+   "beats": [
+    "bottom-1",
+    "bottom-2",
+    "bottom-3",
+    "bottom-4",
+    "bottom-5"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "creature",
+   "act": "mystery",
+   "from": 13028,
+   "to": 13475,
+   "beats": [
+    "creature-1",
+    "creature-2",
+    "creature-3"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "ball_window",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "scale",
+   "act": "scale",
+   "from": 13475,
+   "to": 14695,
+   "beats": [
+    "scale-1",
+    "scale-2",
+    "scale-3",
+    "scale-4",
+    "scale-5",
+    "scale-6",
+    "scale-7",
+    "scale-8",
+    "scale-9"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "rise",
+   "act": "release",
+   "from": 14695,
+   "to": 15575,
+   "beats": [
+    "rise-1",
+    "rise-2",
+    "rise-3",
+    "rise-4",
+    "rise-5",
+    "rise-6",
+    "rise-7",
+    "rise-8"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "steel_ball",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "later",
+   "act": "consequence",
+   "from": 15575,
+   "to": 16355,
+   "beats": [
+    "later-1",
+    "later-2",
+    "later-3",
+    "later-4",
+    "later-5",
+    "later-6"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "pan",
+    "frames": 10,
+    "anchor": "open_deck",
+    "axis": "tilt_up"
+   }
+  },
+  {
+   "scene": "plastic",
+   "act": "twist",
+   "from": 16355,
+   "to": 16806,
+   "beats": [
+    "plastic-1",
+    "plastic-2",
+    "plastic-3",
+    "plastic-4"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "deep_floor",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "field",
+   "act": "scale",
+   "from": 16806,
+   "to": 17428,
+   "beats": [
+    "field-1",
+    "field-2",
+    "field-3",
+    "field-4",
+    "field-5"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "long_way_down",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "last",
+   "act": "payoff",
+   "from": 17428,
+   "to": 17798,
+   "beats": [
+    "last-1",
+    "last-2",
+    "last-3"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "dinner_plate",
+    "axis": "zoom_out"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "id": "hook-1",
+   "scene": "hook",
+   "from": 0,
+   "to": 110,
+   "start_s": 0.0,
+   "end_s": 3.67,
+   "duration_s": 3.67,
+   "say": "Nine kilometers under the Pacific, a window cracks.",
+   "visual": "close on the round window behind the steel ball: cracks race across the glass, the lamps flicker, the camera falls back",
+   "text": {
+    "layer": "label",
+    "show": [
+     "9 KILOMETERS DOWN"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "cracked_window",
+    "exit_anchor": "steel_ball",
+    "media_mode": "blender_3d"
+   },
+   "enters": "opening"
+  },
+  {
+   "id": "hook-2",
+   "scene": "hook",
+   "from": 110,
+   "to": 247,
+   "start_s": 3.67,
+   "end_s": 8.23,
+   "duration_s": 4.57,
+   "say": "The two men inside only hear the bang. They don't know what broke.",
+   "visual": "the steel ball under the huge striped hull, warm light in its little window",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "orbit",
+    "entry_anchor": "steel_ball",
+    "exit_anchor": "steel_ball",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-3",
+   "scene": "hook",
+   "from": 247,
+   "to": 418,
+   "start_s": 8.23,
+   "end_s": 13.93,
+   "duration_s": 5.7,
+   "say": "Outside, the water is pressing with the weight of a small car on every square centimeter.",
+   "visual": "a pale ghost of a small car settles on one tiny square on the ball",
+   "text": {
+    "layer": "label",
+    "show": [
+     "1 SMALL CAR",
+     "ON EVERY cm²"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "steel_ball",
+    "exit_anchor": "steel_ball",
+    "media_mode": "remotion_overlay"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-4",
+   "scene": "hook",
+   "from": 418,
+   "to": 562,
+   "start_s": 13.93,
+   "end_s": 18.73,
+   "duration_s": 4.8,
+   "say": "Nobody can come and get them. And there's still more than a kilometer left to fall.",
+   "visual": "the camera backs away until the ship is a tiny lit toy in endless black",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "steel_ball",
+    "exit_anchor": "whole_ship",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hook-5",
+   "scene": "hook",
+   "from": 562,
+   "to": 748,
+   "start_s": 18.73,
+   "end_s": 25.33,
+   "duration_s": 6.6,
+   "say": "So they have a choice. Drop the weights, and go home. Or keep going.",
+   "visual": "arrow up, arrow down beside the tiny ship",
+   "text": {
+    "layer": "label",
+    "show": [
+     "GO HOME?",
+     "KEEP GOING?"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "orbit",
+    "entry_anchor": "whole_ship",
+    "exit_anchor": "whole_ship",
+    "media_mode": "remotion_overlay"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "men-1",
+   "scene": "men",
+   "from": 748,
+   "to": 948,
+   "start_s": 25.33,
+   "end_s": 31.67,
+   "duration_s": 6.33,
+   "say": "This is them. Jacques Piccard, a Swiss engineer. And Don Walsh, a lieutenant in the U.S. Navy.",
+   "visual": "the real photo of Piccard and Walsh folded into the ball",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "faces",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_ship",
+    "exit_anchor": "two_men",
+    "media_mode": "archival_plate"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "day-1",
+   "scene": "day",
+   "from": 948,
+   "to": 1135,
+   "start_s": 31.67,
+   "end_s": 38.23,
+   "duration_s": 6.57,
+   "say": "And this is their ship, just before the dive. January twenty-third, nineteen sixty.",
+   "visual": "the real photo: Trieste low in the water, the destroyer escort behind",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "proof",
+    "camera_axis": "match_cut",
+    "entry_anchor": "two_men",
+    "exit_anchor": "whole_ship",
+    "media_mode": "archival_plate"
+   },
+   "enters": "anchor_lock"
+  },
+  {
+   "id": "balloon-1",
+   "scene": "balloon",
+   "from": 1135,
+   "to": 1294,
+   "start_s": 38.23,
+   "end_s": 43.13,
+   "duration_s": 4.9,
+   "say": "She's called the Trieste. And she isn't really a submarine. She's a balloon.",
+   "visual": "the whole ship from the side, true colours, name on the tower",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "match_cut",
+    "entry_anchor": "whole_ship",
+    "exit_anchor": "whole_ship",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "anchor_lock"
+  },
+  {
+   "id": "balloon-2",
+   "scene": "balloon",
+   "from": 1294,
+   "to": 1516,
+   "start_s": 43.13,
+   "end_s": 50.53,
+   "duration_s": 7.4,
+   "say": "Almost all of her is one long tank, and it's full of gasoline. About a hundred and thirty thousand liters of it.",
+   "visual": "the hull turns to glass from bow to stern and fills with amber gasoline, the camera goes in",
+   "text": {
+    "layer": "label",
+    "show": [
+     "GASOLINE",
+     "130,000 LITERS"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_ship",
+    "exit_anchor": "gasoline_tank",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "balloon-3",
+   "scene": "balloon",
+   "from": 1516,
+   "to": 1718,
+   "start_s": 50.53,
+   "end_s": 57.27,
+   "duration_s": 6.73,
+   "say": "Gasoline is lighter than water, so it wants to go up. And unlike air, it barely shrinks when you squeeze it.",
+   "visual": "amber blobs rise like balloons inside the tank, arrows of lift grow; two syringes: air collapses, gasoline holds",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "gasoline_tank",
+    "exit_anchor": "gasoline_tank",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "balloon-4",
+   "scene": "balloon",
+   "from": 1718,
+   "to": 1814,
+   "start_s": 57.27,
+   "end_s": 60.47,
+   "duration_s": 3.2,
+   "say": "Under the balloon hangs the basket. A steel ball.",
+   "visual": "down through the hull to the ball that hangs under it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "gasoline_tank",
+    "exit_anchor": "steel_ball",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "balloon-5",
+   "scene": "balloon",
+   "from": 1814,
+   "to": 1974,
+   "start_s": 60.47,
+   "end_s": 65.8,
+   "duration_s": 5.33,
+   "say": "Its walls are almost thirteen centimeters thick. That's thicker than a CD is wide.",
+   "visual": "into the wall of the ball, a CD held against the steel as a ghost",
+   "text": {
+    "layer": "label",
+    "show": [
+     "12.7 cm OF STEEL",
+     "CD: 12 cm"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "steel_ball",
+    "exit_anchor": "ball_wall",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "balloon-6",
+   "scene": "balloon",
+   "from": 1974,
+   "to": 2062,
+   "start_s": 65.8,
+   "end_s": 68.73,
+   "duration_s": 2.93,
+   "say": "Everything that has to stay alive is in there.",
+   "visual": "back out: two small men inside, warm light, air bottles, instruments",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "ball_wall",
+    "exit_anchor": "steel_ball",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "balloon-7",
+   "scene": "balloon",
+   "from": 2062,
+   "to": 2192,
+   "start_s": 68.73,
+   "end_s": 73.07,
+   "duration_s": 4.33,
+   "say": "To sink, she carries tons of iron pellets. And here's the clever part.",
+   "visual": "over to the funnel full of iron pellets",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "pan_left",
+    "entry_anchor": "steel_ball",
+    "exit_anchor": "pellet_hopper",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "balloon-8",
+   "scene": "balloon",
+   "from": 2192,
+   "to": 2258,
+   "start_s": 73.07,
+   "end_s": 75.27,
+   "duration_s": 2.2,
+   "say": "The pellets are held in by magnets.",
+   "visual": "the coil round the throat glows, field lines hold the pellets like a cork",
+   "text": {
+    "layer": "label",
+    "show": [
+     "MAGNET ON"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "pellet_hopper",
+    "exit_anchor": "pellet_hopper",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "balloon-9",
+   "scene": "balloon",
+   "from": 2258,
+   "to": 2429,
+   "start_s": 75.27,
+   "end_s": 80.97,
+   "duration_s": 5.7,
+   "say": "If the power ever dies, the magnets let go, the iron pours out, and she floats home on her own.",
+   "visual": "the glow dies, iron pours out of both funnels, the ship lifts",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "pellet_hopper",
+    "exit_anchor": "whole_ship",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "balloon-10",
+   "scene": "balloon",
+   "from": 2429,
+   "to": 2632,
+   "start_s": 80.97,
+   "end_s": 88.13,
+   "duration_s": 7.17,
+   "say": "So going up is easy. It's the going down. Nobody has ever tried it this far.",
+   "visual": "arrow up is easy; below the ship the water darkens without end",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "whole_ship",
+    "exit_anchor": "whole_ship",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "light-1",
+   "scene": "light",
+   "from": 2632,
+   "to": 2755,
+   "start_s": 88.13,
+   "end_s": 91.83,
+   "duration_s": 3.7,
+   "say": "In the morning, the waves are as tall as a two-story house.",
+   "visual": "waves roll through, a two-storey house as a ghost beside them, the ship pitches",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "whole_ship",
+    "exit_anchor": "sea_surface",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "light-2",
+   "scene": "light",
+   "from": 2755,
+   "to": 2875,
+   "start_s": 91.83,
+   "end_s": 95.83,
+   "duration_s": 4.0,
+   "say": "Then the Trieste slips under, and everything goes quiet.",
+   "visual": "foam closes over the tower, the camera sinks with her into calm blue",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "sea_surface",
+    "exit_anchor": "falling_ship",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "light-3",
+   "scene": "light",
+   "from": 2875,
+   "to": 3009,
+   "start_s": 95.83,
+   "end_s": 100.3,
+   "duration_s": 4.47,
+   "say": "She falls at about one meter every second. That's slower than you walk.",
+   "visual": "beside the falling ship a ghost of a person walks down a ruler and is faster",
+   "text": {
+    "layer": "label",
+    "show": [
+     "1 METER A SECOND"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "falling_ship",
+    "exit_anchor": "falling_ship",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "light-4",
+   "scene": "light",
+   "from": 3009,
+   "to": 3110,
+   "start_s": 100.3,
+   "end_s": 103.67,
+   "duration_s": 3.37,
+   "say": "At forty meters, most scuba divers have to turn around.",
+   "visual": "a diver looks at her gauge and turns back up",
+   "text": {
+    "layer": "label",
+    "show": [
+     "40 m"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "falling_ship",
+    "exit_anchor": "forty_meters",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "light-5",
+   "scene": "light",
+   "from": 3110,
+   "to": 3249,
+   "start_s": 103.67,
+   "end_s": 108.3,
+   "duration_s": 4.63,
+   "say": "Every ten meters, the water adds the weight of a whole extra atmosphere.",
+   "visual": "a ruler of rungs, one atmosphere block after another stacks on the ship",
+   "text": {
+    "layer": "label",
+    "show": [
+     "EVERY 10 m",
+     "+1 ATMOSPHERE"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "forty_meters",
+    "exit_anchor": "forty_meters",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "light-6",
+   "scene": "light",
+   "from": 3249,
+   "to": 3405,
+   "start_s": 108.3,
+   "end_s": 113.5,
+   "duration_s": 5.2,
+   "say": "At two hundred, the sunlight is almost gone. No plant can live below here.",
+   "visual": "the last green drifts by, the light thins out",
+   "text": {
+    "layer": "label",
+    "show": [
+     "200 m"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "forty_meters",
+    "exit_anchor": "sunlight_end",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "light-7",
+   "scene": "light",
+   "from": 3405,
+   "to": 3554,
+   "start_s": 113.5,
+   "end_s": 118.47,
+   "duration_s": 4.97,
+   "say": "Three hundred and thirty-two. That's the deepest any scuba diver has ever been.",
+   "visual": "a single diver with many tanks on a line",
+   "text": {
+    "layer": "label",
+    "show": [
+     "332 m",
+     "DEEPEST SCUBA DIVE"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "sunlight_end",
+    "exit_anchor": "diver_record",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "light-8",
+   "scene": "light",
+   "from": 3554,
+   "to": 3723,
+   "start_s": 118.47,
+   "end_s": 124.1,
+   "duration_s": 5.63,
+   "say": "Going down took him about twelve minutes. Coming back up took almost fifteen hours.",
+   "visual": "his way down is one straight stroke, his way up a long staircase of stops",
+   "text": {
+    "layer": "label",
+    "show": [
+     "DOWN: 12 MIN",
+     "UP: 15 HOURS"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "diver_record",
+    "exit_anchor": "diver_record",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "light-9",
+   "scene": "light",
+   "from": 3723,
+   "to": 3979,
+   "start_s": 124.1,
+   "end_s": 132.63,
+   "duration_s": 8.53,
+   "say": "At nine hundred and twenty-three meters, they pass an old record. In nineteen thirty-four, two men came this deep in a steel ball, hanging from a cable.",
+   "visual": "a small steel ball on a thread from far above, two faces in its windows",
+   "text": {
+    "layer": "label",
+    "show": [
+     "923 m, 1934"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "diver_record",
+    "exit_anchor": "old_record",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "light-10",
+   "scene": "light",
+   "from": 3979,
+   "to": 4037,
+   "start_s": 132.63,
+   "end_s": 134.57,
+   "duration_s": 1.93,
+   "say": "The Trieste has no cable.",
+   "visual": "the Trieste sinks past the end of the thread, nothing above her",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "old_record",
+    "exit_anchor": "old_record",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "light-11",
+   "scene": "light",
+   "from": 4037,
+   "to": 4163,
+   "start_s": 134.57,
+   "end_s": 138.77,
+   "duration_s": 4.2,
+   "say": "And at one thousand meters, the very last of the sunlight dies.",
+   "visual": "the last blue goes out like a lamp",
+   "text": {
+    "layer": "label",
+    "show": [
+     "1,000 m"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "old_record",
+    "exit_anchor": "last_light",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "light-12",
+   "scene": "light",
+   "from": 4163,
+   "to": 4305,
+   "start_s": 138.77,
+   "end_s": 143.9,
+   "duration_s": 5.13,
+   "say": "From here on down, it has been night for billions of years.",
+   "visual": "black; only the ship's lamps are left",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "last_light",
+    "exit_anchor": "last_light",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "glow-1",
+   "scene": "glow",
+   "from": 4305,
+   "to": 4455,
+   "start_s": 143.9,
+   "end_s": 148.5,
+   "duration_s": 4.6,
+   "say": "But it isn't empty. Switch off the lamps, and the dark starts to flash.",
+   "visual": "the ship's lamps go out; flashes answer from everywhere",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "night",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "last_light",
+    "exit_anchor": "living_lights",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "glow-2",
+   "scene": "glow",
+   "from": 4455,
+   "to": 4645,
+   "start_s": 148.5,
+   "end_s": 154.83,
+   "duration_s": 6.33,
+   "say": "When scientists counted the animals in the deep water off California, three out of four could make their own light.",
+   "visual": "four animals hang in the dark; three light up, one stays black",
+   "text": {
+    "layer": "label",
+    "show": [
+     "3 OUT OF 4"
+    ]
+   },
+   "continuity": {
+    "act": "night",
+    "camera_axis": "orbit",
+    "entry_anchor": "living_lights",
+    "exit_anchor": "living_lights",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "glow-3",
+   "scene": "glow",
+   "from": 4645,
+   "to": 4748,
+   "start_s": 154.83,
+   "end_s": 158.27,
+   "duration_s": 3.43,
+   "say": "They use it to hunt. To hide. To find each other.",
+   "visual": "past a hunting lure, a belly that hides in blue, two that blink to each other",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "night",
+    "camera_axis": "pan_right",
+    "entry_anchor": "living_lights",
+    "exit_anchor": "glowing_hunters",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "glow-4",
+   "scene": "glow",
+   "from": 4748,
+   "to": 4899,
+   "start_s": 158.27,
+   "end_s": 163.3,
+   "duration_s": 5.03,
+   "say": "And all around them, it's snowing. Dead plankton. Droppings. Dust.",
+   "visual": "the camera backs off into thick falling snow, the ship small in it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "night",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "glowing_hunters",
+    "exit_anchor": "marine_snow",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "glow-5",
+   "scene": "glow",
+   "from": 4899,
+   "to": 5058,
+   "start_s": 163.3,
+   "end_s": 168.6,
+   "duration_s": 5.3,
+   "say": "It's called marine snow, and some of these flakes drift for weeks before they land.",
+   "visual": "one big flake turns slowly down through the lamp light",
+   "text": {
+    "layer": "label",
+    "show": [
+     "MARINE SNOW"
+    ]
+   },
+   "continuity": {
+    "act": "night",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "marine_snow",
+    "exit_anchor": "snow_flake",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "glow-6",
+   "scene": "glow",
+   "from": 5058,
+   "to": 5157,
+   "start_s": 168.6,
+   "end_s": 172.3,
+   "duration_s": 3.7,
+   "say": "For most of the life down here, it's the only food there is.",
+   "visual": "a mouth out of the dark takes the flake",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "night",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "snow_flake",
+    "exit_anchor": "snow_flake",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "jelly-1",
+   "scene": "jelly",
+   "from": 5157,
+   "to": 5315,
+   "start_s": 172.3,
+   "end_s": 177.57,
+   "duration_s": 5.27,
+   "say": "This one was filmed near the Mariana Trench, almost four kilometers down.",
+   "visual": "real clip: the glowing-domed jellyfish near the Mariana Trench",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "filmed",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "snow_flake",
+    "exit_anchor": "jellyfish",
+    "media_mode": "archival_plate"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "titanic-1",
+   "scene": "titanic",
+   "from": 5315,
+   "to": 5488,
+   "start_s": 177.57,
+   "end_s": 182.93,
+   "duration_s": 5.37,
+   "say": "And at about that depth, they pass a ghost. Thirty-eight hundred meters.",
+   "visual": "the Trieste falls past the ghost of the Titanic, at true size",
+   "text": {
+    "layer": "label",
+    "show": [
+     "3,800 m"
+    ]
+   },
+   "continuity": {
+    "act": "ghost",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "jellyfish",
+    "exit_anchor": "titanic_bow",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "pan"
+  },
+  {
+   "id": "titanic-2",
+   "scene": "titanic",
+   "from": 5488,
+   "to": 5592,
+   "start_s": 182.93,
+   "end_s": 186.47,
+   "duration_s": 3.53,
+   "say": "This is how deep the Titanic lies, in another ocean.",
+   "visual": "along the ghost ship, 269 metres, the Trieste beside it like a lifeboat",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "ghost",
+    "camera_axis": "pan_left",
+    "entry_anchor": "titanic_bow",
+    "exit_anchor": "titanic_side",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "bow-1",
+   "scene": "bow",
+   "from": 5592,
+   "to": 5692,
+   "start_s": 186.47,
+   "end_s": 189.8,
+   "duration_s": 3.33,
+   "say": "In nineteen sixty, nobody had found her yet.",
+   "visual": "the real photo of the bow",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "proof",
+    "camera_axis": "match_cut",
+    "entry_anchor": "titanic_side",
+    "exit_anchor": "titanic_side",
+    "media_mode": "archival_plate"
+   },
+   "enters": "anchor_lock"
+  },
+  {
+   "id": "floor-1",
+   "scene": "floor",
+   "from": 5692,
+   "to": 5874,
+   "start_s": 189.8,
+   "end_s": 195.8,
+   "duration_s": 6.0,
+   "say": "This is also about how deep the ocean is on average. In most places, you'd be landing right about now.",
+   "visual": "an ordinary sea floor slides in under the ship as a ghost, at 3,700 metres",
+   "text": {
+    "layer": "label",
+    "show": [
+     "AVERAGE OCEAN: 3,700 m"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "titanic_side",
+    "exit_anchor": "average_floor",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "floor-2",
+   "scene": "floor",
+   "from": 5874,
+   "to": 6013,
+   "start_s": 195.8,
+   "end_s": 200.83,
+   "duration_s": 5.03,
+   "say": "Here, there's nothing under them. They aren't even halfway.",
+   "visual": "the ghost floor breaks away, the ruler runs on down, the ship is not at half of it",
+   "text": {
+    "layer": "label",
+    "show": [
+     "YOU ARE HERE",
+     "10,916 m"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "average_floor",
+    "exit_anchor": "whole_way",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "trench-1",
+   "scene": "trench",
+   "from": 6013,
+   "to": 6100,
+   "start_s": 200.83,
+   "end_s": 203.33,
+   "duration_s": 2.5,
+   "say": "So why is there a hole here at all?",
+   "visual": "the ocean floor in section, black water over it, the hole gaping",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_way",
+    "exit_anchor": "the_hole",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "trench-2",
+   "scene": "trench",
+   "from": 6100,
+   "to": 6298,
+   "start_s": 203.33,
+   "end_s": 209.93,
+   "duration_s": 6.6,
+   "say": "Because the floor of the Pacific is moving. It's one enormous plate of rock, and over here, it's old.",
+   "visual": "the whole plate slides along, arrows in the rock",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "pan_right",
+    "entry_anchor": "the_hole",
+    "exit_anchor": "pacific_plate",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "trench-3",
+   "scene": "trench",
+   "from": 6298,
+   "to": 6482,
+   "start_s": 209.93,
+   "end_s": 216.07,
+   "duration_s": 6.13,
+   "say": "Up to a hundred and seventy million years old. Old rock is cold. Cold rock is heavy.",
+   "visual": "the plate cools from amber to slate and grows heavy",
+   "text": {
+    "layer": "label",
+    "show": [
+     "170 MILLION YEARS OLD"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "pacific_plate",
+    "exit_anchor": "pacific_plate",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "trench-4",
+   "scene": "trench",
+   "from": 6482,
+   "to": 6653,
+   "start_s": 216.07,
+   "end_s": 221.77,
+   "duration_s": 5.7,
+   "say": "So where it meets the next plate, it bends, and slides underneath, down into the Earth.",
+   "visual": "the plate bends and dives under its neighbour",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "pan_left",
+    "entry_anchor": "pacific_plate",
+    "exit_anchor": "the_bend",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "trench-5",
+   "scene": "trench",
+   "from": 6653,
+   "to": 6732,
+   "start_s": 221.77,
+   "end_s": 224.47,
+   "duration_s": 2.7,
+   "say": "And right where it bends, it leaves a crease.",
+   "visual": "the crease opens at the bend, camera goes to its edge",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "the_bend",
+    "exit_anchor": "the_crease",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "map-1",
+   "scene": "map",
+   "from": 6732,
+   "to": 6877,
+   "start_s": 224.47,
+   "end_s": 229.23,
+   "duration_s": 4.77,
+   "say": "That's the Mariana Trench. It's about two and a half thousand kilometers long.",
+   "visual": "the arc of the trench draws itself beside Guam and the islands",
+   "text": {
+    "layer": "label",
+    "show": [
+     "MARIANA TRENCH",
+     "2,550 km"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "match_cut",
+    "entry_anchor": "the_crease",
+    "exit_anchor": "the_crease",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "anchor_lock"
+  },
+  {
+   "id": "map-2",
+   "scene": "map",
+   "from": 6877,
+   "to": 6999,
+   "start_s": 229.23,
+   "end_s": 233.37,
+   "duration_s": 4.13,
+   "say": "Lay it across America, and it would reach from New York almost to Denver.",
+   "visual": "the arc lifts off, straightens and lies down on the United States",
+   "text": {
+    "layer": "label",
+    "show": [
+     "NEW YORK",
+     "DENVER"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "pan_right",
+    "entry_anchor": "the_crease",
+    "exit_anchor": "new_york_denver",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "sounding-1",
+   "scene": "sounding",
+   "from": 6999,
+   "to": 7203,
+   "start_s": 233.37,
+   "end_s": 240.1,
+   "duration_s": 6.73,
+   "say": "How did anyone know it was there? In eighteen seventy-five, a British ship called the Challenger lowered a weight on a line.",
+   "visual": "a sailing steamer of 1875 on the swell, men at a winch",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "discovery",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "challenger_ship",
+    "exit_anchor": "challenger_ship",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "sounding-2",
+   "scene": "sounding",
+   "from": 7203,
+   "to": 7318,
+   "start_s": 240.1,
+   "end_s": 243.93,
+   "duration_s": 3.83,
+   "say": "It ran out for more than eight kilometers before it touched anything.",
+   "visual": "the line runs down and down, past the ghost of Everest almost to its peak",
+   "text": {
+    "layer": "label",
+    "show": [
+     "8,184 m"
+    ]
+   },
+   "continuity": {
+    "act": "discovery",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "challenger_ship",
+    "exit_anchor": "line_end",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "sounding-3",
+   "scene": "sounding",
+   "from": 7318,
+   "to": 7486,
+   "start_s": 243.93,
+   "end_s": 249.53,
+   "duration_s": 5.6,
+   "say": "One small notch, near the southern end, is even deeper. Deeper than anywhere else on the planet.",
+   "visual": "along the trench floor to the notch that is deeper still",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "discovery",
+    "camera_axis": "pan_right",
+    "entry_anchor": "line_end",
+    "exit_anchor": "challenger_deep",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "sounding-4",
+   "scene": "sounding",
+   "from": 7486,
+   "to": 7620,
+   "start_s": 249.53,
+   "end_s": 254.4,
+   "duration_s": 4.87,
+   "say": "It's called the Challenger Deep. That's where they're going.",
+   "visual": "the notch lights up, the tiny Trieste far above it",
+   "text": {
+    "layer": "label",
+    "show": [
+     "CHALLENGER DEEP"
+    ]
+   },
+   "continuity": {
+    "act": "discovery",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "challenger_deep",
+    "exit_anchor": "challenger_deep",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "cabin-1",
+   "scene": "cabin",
+   "from": 7620,
+   "to": 7752,
+   "start_s": 254.4,
+   "end_s": 258.4,
+   "duration_s": 4.0,
+   "say": "Inside the ball, it's seven degrees. About as cold as your fridge.",
+   "visual": "from the tiny ship into the cut-open ball: two men, frost on the wall, breath, a fridge as a ghost beside it",
+   "text": {
+    "layer": "label",
+    "show": [
+     "7 °C"
+    ]
+   },
+   "continuity": {
+    "act": "inside",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "challenger_deep",
+    "exit_anchor": "two_men",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "cabin-2",
+   "scene": "cabin",
+   "from": 7752,
+   "to": 7915,
+   "start_s": 258.4,
+   "end_s": 263.83,
+   "duration_s": 5.43,
+   "say": "Two grown men are folded into a space less than two meters wide, packed with instruments.",
+   "visual": "a ruler spans the ball, instruments crowd in from every side",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "inside",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "two_men",
+    "exit_anchor": "two_men",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "cabin-3",
+   "scene": "cabin",
+   "from": 7915,
+   "to": 8028,
+   "start_s": 263.83,
+   "end_s": 267.6,
+   "duration_s": 3.77,
+   "say": "They can't stand up straight, and for hours, they can't stretch out.",
+   "visual": "one tries to straighten up and bumps the ceiling, knees and elbows shift",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "inside",
+    "camera_axis": "orbit",
+    "entry_anchor": "two_men",
+    "exit_anchor": "two_men",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "cabin-4",
+   "scene": "cabin",
+   "from": 8028,
+   "to": 8082,
+   "start_s": 267.6,
+   "end_s": 269.4,
+   "duration_s": 1.8,
+   "say": "Lunch is chocolate bars.",
+   "visual": "a hand breaks a chocolate bar",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "inside",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "two_men",
+    "exit_anchor": "chocolate_bar",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "cabin-5",
+   "scene": "cabin",
+   "from": 8082,
+   "to": 8246,
+   "start_s": 269.4,
+   "end_s": 274.87,
+   "duration_s": 5.47,
+   "say": "And there's one small window to look through. It's a plug of clear plastic, shaped like a cone.",
+   "visual": "along to the small round window and the lamp light outside",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "inside",
+    "camera_axis": "pan_left",
+    "entry_anchor": "chocolate_bar",
+    "exit_anchor": "cone_window",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "cabin-6",
+   "scene": "cabin",
+   "from": 8246,
+   "to": 8332,
+   "start_s": 274.87,
+   "end_s": 277.73,
+   "duration_s": 2.87,
+   "say": "The harder the sea pushes, the tighter it sits.",
+   "visual": "the cone in section, arrows of water press, it seats itself tighter",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "inside",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "cone_window",
+    "exit_anchor": "cone_window",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "cabin-7",
+   "scene": "cabin",
+   "from": 8332,
+   "to": 8377,
+   "start_s": 277.73,
+   "end_s": 279.3,
+   "duration_s": 1.57,
+   "say": "As long as nothing cracks.",
+   "visual": "a hairline of light runs along the edge of the plug",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "inside",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "cone_window",
+    "exit_anchor": "cone_window",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "cup-1",
+   "scene": "cup",
+   "from": 8377,
+   "to": 8464,
+   "start_s": 279.3,
+   "end_s": 282.13,
+   "duration_s": 2.83,
+   "say": "Because anything hollow out there gets crushed.",
+   "visual": "a glass float, a tin can: each hollow thing buckles inwards as it sinks",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "experiment",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "cone_window",
+    "exit_anchor": "hollow_things",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "cup-2",
+   "scene": "cup",
+   "from": 8464,
+   "to": 8634,
+   "start_s": 282.13,
+   "end_s": 287.8,
+   "duration_s": 5.67,
+   "say": "Scientists like to prove it with a foam coffee cup. They draw on it, and tie it to the outside of a sub.",
+   "visual": "a white foam cup with a drawn whale, tied to the sub's frame",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "experiment",
+    "camera_axis": "pan_right",
+    "entry_anchor": "hollow_things",
+    "exit_anchor": "foam_cup",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "cup-3",
+   "scene": "cup",
+   "from": 8634,
+   "to": 8739,
+   "start_s": 287.8,
+   "end_s": 291.3,
+   "duration_s": 3.5,
+   "say": "The cup that comes back is the same cup. Same drawing.",
+   "visual": "the cup sinks and shrinks, the whale shrinks with it, beside a ghost of its old size",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "experiment",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "foam_cup",
+    "exit_anchor": "foam_cup",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "cup-4",
+   "scene": "cup",
+   "from": 8739,
+   "to": 8914,
+   "start_s": 291.3,
+   "end_s": 297.53,
+   "duration_s": 6.23,
+   "say": "But now it's about as big as a shot glass, because the sea has squeezed out all the air.",
+   "visual": "the tiny cup beside a shot glass, air bubbles gone",
+   "text": {
+    "layer": "label",
+    "show": [
+     "BEFORE",
+     "AFTER"
+    ]
+   },
+   "continuity": {
+    "act": "experiment",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "foam_cup",
+    "exit_anchor": "shot_glass",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hades-1",
+   "scene": "hades",
+   "from": 8914,
+   "to": 9170,
+   "start_s": 297.53,
+   "end_s": 305.67,
+   "duration_s": 8.13,
+   "say": "Six thousand meters. Now they're in a zone named after Hades, the land of the dead. Almost all of it is inside trenches.",
+   "visual": "the walls of the trench close in left and right, the ship between them",
+   "text": {
+    "layer": "label",
+    "show": [
+     "6,000 m"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "shot_glass",
+    "exit_anchor": "hades_line",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "hades-2",
+   "scene": "hades",
+   "from": 9170,
+   "to": 9358,
+   "start_s": 305.67,
+   "end_s": 311.93,
+   "duration_s": 6.27,
+   "say": "At almost seven thousand lies the deepest shipwreck ever found, an American warship from nineteen forty-four.",
+   "visual": "a broken warship as a ghost on a ledge",
+   "text": {
+    "layer": "label",
+    "show": [
+     "6,890 m"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "hades_line",
+    "exit_anchor": "deepest_wreck",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hades-3",
+   "scene": "hades",
+   "from": 9358,
+   "to": 9553,
+   "start_s": 311.93,
+   "end_s": 318.43,
+   "duration_s": 6.5,
+   "say": "And at eight thousand, three hundred and thirty-six meters, we meet the deepest fish ever filmed. A snailfish.",
+   "visual": "a pale fish swims into the lamp light",
+   "text": {
+    "layer": "label",
+    "show": [
+     "8,336 m"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "deepest_wreck",
+    "exit_anchor": "deepest_fish",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hades-4",
+   "scene": "hades",
+   "from": 9553,
+   "to": 9676,
+   "start_s": 318.43,
+   "end_s": 322.53,
+   "duration_s": 4.1,
+   "say": "It's soft, and pale, and it looks like it shouldn't survive a bathtub.",
+   "visual": "close: see-through skin, small black eyes, feathery fins",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "deepest_fish",
+    "exit_anchor": "fish_face",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hades-5",
+   "scene": "hades",
+   "from": 9676,
+   "to": 9798,
+   "start_s": 322.53,
+   "end_s": 326.6,
+   "duration_s": 4.07,
+   "say": "But there's a limit. Pressure this high bends proteins out of shape.",
+   "visual": "into the fish: a folded protein is squeezed crooked",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "fish_face",
+    "exit_anchor": "fish_protein",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hades-6",
+   "scene": "hades",
+   "from": 9798,
+   "to": 9944,
+   "start_s": 326.6,
+   "end_s": 331.47,
+   "duration_s": 4.87,
+   "say": "Fish carry a chemical that protects them, and around here, it stops being enough.",
+   "visual": "small green molecules hold it in shape, until too much pressure comes",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "fish_protein",
+    "exit_anchor": "fish_protein",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hades-7",
+   "scene": "hades",
+   "from": 9944,
+   "to": 10128,
+   "start_s": 331.47,
+   "end_s": 337.6,
+   "duration_s": 6.13,
+   "say": "Below about eighty-four hundred meters, scientists don't think any fish can live. Remember that.",
+   "visual": "out again: a dashed line across the trench, no fish below it",
+   "text": {
+    "layer": "label",
+    "show": [
+     "8,400 m",
+     "NO FISH BELOW"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "fish_protein",
+    "exit_anchor": "fish_limit",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hades-8",
+   "scene": "hades",
+   "from": 10128,
+   "to": 10369,
+   "start_s": 337.6,
+   "end_s": 345.63,
+   "duration_s": 8.03,
+   "say": "At eighty-eight hundred and forty-nine, they pass Mount Everest. If you turned it upside down, and stood it on the waves, its peak would stop here.",
+   "visual": "Everest as a ghost hangs upside down from the waves, its peak ends here",
+   "text": {
+    "layer": "label",
+    "show": [
+     "8,849 m",
+     "EVEREST"
+    ]
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "fish_limit",
+    "exit_anchor": "everest_tip",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "hades-9",
+   "scene": "hades",
+   "from": 10369,
+   "to": 10450,
+   "start_s": 345.63,
+   "end_s": 348.73,
+   "duration_s": 3.1,
+   "say": "And they'd fall right past it.",
+   "visual": "the ship drops past the white tip, on into the black",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "descent",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "everest_tip",
+    "exit_anchor": "below_everest",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "bang-1",
+   "scene": "bang",
+   "from": 10450,
+   "to": 10635,
+   "start_s": 348.73,
+   "end_s": 354.57,
+   "duration_s": 5.83,
+   "say": "And then, bang. This is where we came in. The whole ship shakes.",
+   "visual": "the hull jolts, lamps flicker, silt and bubbles shake loose",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "shock",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_ship",
+    "exit_anchor": "steel_ball",
+    "media_mode": "blender_3d"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "needles-1",
+   "scene": "needles",
+   "from": 10635,
+   "to": 10733,
+   "start_s": 354.57,
+   "end_s": 357.77,
+   "duration_s": 3.2,
+   "say": "They stare at the instruments. Every needle looks normal.",
+   "visual": "a wall of dials, every needle in its green field",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "search",
+    "camera_axis": "pan_right",
+    "entry_anchor": "steel_ball",
+    "exit_anchor": "the_dials",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "needles-2",
+   "scene": "needles",
+   "from": 10733,
+   "to": 10815,
+   "start_s": 357.77,
+   "end_s": 360.5,
+   "duration_s": 2.73,
+   "say": "They're still falling. They're still dry.",
+   "visual": "the depth needle creeps on, dry steel wall, two faces",
+   "text": {
+    "layer": "label",
+    "show": [
+     "STILL FALLING",
+     "STILL DRY"
+    ]
+   },
+   "continuity": {
+    "act": "search",
+    "camera_axis": "pan_left",
+    "entry_anchor": "the_dials",
+    "exit_anchor": "two_men",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "needles-3",
+   "scene": "needles",
+   "from": 10815,
+   "to": 10926,
+   "start_s": 360.5,
+   "end_s": 364.27,
+   "duration_s": 3.77,
+   "say": "Something out there has broken, and they can't see what it is.",
+   "visual": "to the little window: only black behind it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "search",
+    "camera_axis": "pan_left",
+    "entry_anchor": "two_men",
+    "exit_anchor": "cone_window",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "quote-1",
+   "scene": "quote",
+   "from": 10926,
+   "to": 11152,
+   "start_s": 364.27,
+   "end_s": 372.13,
+   "duration_s": 7.87,
+   "say": "Years later, Don Walsh remembered what they did next. “So we just decided to continue on down.”",
+   "visual": "the real photo, moving in on Don Walsh, then his words",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "witness",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "cone_window",
+    "exit_anchor": "don_walsh",
+    "media_mode": "archival_plate"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "tunnel-1",
+   "scene": "tunnel",
+   "from": 11152,
+   "to": 11215,
+   "start_s": 372.13,
+   "end_s": 373.83,
+   "duration_s": 1.7,
+   "say": "This is what had cracked.",
+   "visual": "the cracked window behind the ball, glass star glowing",
+   "text": {
+    "layer": "label",
+    "show": [
+     "THE CRACK"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "cracked_window",
+    "exit_anchor": "cracked_window",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "tunnel-2",
+   "scene": "tunnel",
+   "from": 11215,
+   "to": 11354,
+   "start_s": 373.83,
+   "end_s": 378.47,
+   "duration_s": 4.63,
+   "say": "To climb down into the ball, you go through a tunnel, right through the middle of the gasoline.",
+   "visual": "out: from the tower a shaft goes down through the gasoline to the ball, a small man climbs down it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "cracked_window",
+    "exit_anchor": "entrance_tunnel",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "tunnel-3",
+   "scene": "tunnel",
+   "from": 11354,
+   "to": 11433,
+   "start_s": 378.47,
+   "end_s": 381.1,
+   "duration_s": 2.63,
+   "say": "During a dive, that tunnel is full of water.",
+   "visual": "the shaft fills with sea water from below",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "entrance_tunnel",
+    "exit_anchor": "entrance_tunnel",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "tunnel-4",
+   "scene": "tunnel",
+   "from": 11433,
+   "to": 11529,
+   "start_s": 381.1,
+   "end_s": 384.3,
+   "duration_s": 3.2,
+   "say": "And it has a window of its own. That was the one.",
+   "visual": "in to the window at the foot of the shaft, the crack runs",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "entrance_tunnel",
+    "exit_anchor": "cracked_window",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "tunnel-5",
+   "scene": "tunnel",
+   "from": 11529,
+   "to": 11695,
+   "start_s": 384.3,
+   "end_s": 389.83,
+   "duration_s": 5.53,
+   "say": "Between the crack and the two men stood a thick steel hatch, so they were safe. For now.",
+   "visual": "along to the thick round hatch and the two men behind it",
+   "text": {
+    "layer": "label",
+    "show": [
+     "STEEL HATCH"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "pan_left",
+    "entry_anchor": "cracked_window",
+    "exit_anchor": "steel_hatch",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "tunnel-6",
+   "scene": "tunnel",
+   "from": 11695,
+   "to": 11788,
+   "start_s": 389.83,
+   "end_s": 392.93,
+   "duration_s": 3.1,
+   "say": "But that tunnel was also the only way out.",
+   "visual": "out: the only way up lights up as an arrow",
+   "text": {
+    "layer": "label",
+    "show": [
+     "THE ONLY WAY OUT"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "steel_hatch",
+    "exit_anchor": "entrance_tunnel",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "tunnel-7",
+   "scene": "tunnel",
+   "from": 11788,
+   "to": 11900,
+   "start_s": 392.93,
+   "end_s": 396.67,
+   "duration_s": 3.73,
+   "say": "Back at the surface, they'd have to blow the water out of it with compressed air.",
+   "visual": "compressed air pushes the water down and out",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "entrance_tunnel",
+    "exit_anchor": "entrance_tunnel",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "tunnel-8",
+   "scene": "tunnel",
+   "from": 11900,
+   "to": 11974,
+   "start_s": 396.67,
+   "end_s": 399.13,
+   "duration_s": 2.47,
+   "say": "And if the window gave way, they couldn't.",
+   "visual": "the window bursts, the water rushes back up the shaft",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "entrance_tunnel",
+    "exit_anchor": "cracked_window",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "tunnel-9",
+   "scene": "tunnel",
+   "from": 11974,
+   "to": 12153,
+   "start_s": 399.13,
+   "end_s": 405.1,
+   "duration_s": 5.97,
+   "say": "They'd be floating in broad daylight, with rescue right outside, locked inside a steel ball.",
+   "visual": "the ship at the sunny surface, a rubber boat beside it, two men shut in the ball",
+   "text": {
+    "layer": "label",
+    "show": [
+     "LOCKED IN"
+    ]
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "cracked_window",
+    "exit_anchor": "floating_ship",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "tunnel-10",
+   "scene": "tunnel",
+   "from": 12153,
+   "to": 12265,
+   "start_s": 405.1,
+   "end_s": 409.23,
+   "duration_s": 4.13,
+   "say": "Walsh said it could have taken days.",
+   "visual": "the sun sets and rises over the ship, once, twice, three times",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mechanism",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "floating_ship",
+    "exit_anchor": "floating_ship",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "bottom-1",
+   "scene": "bottom",
+   "from": 12265,
+   "to": 12469,
+   "start_s": 409.23,
+   "end_s": 415.63,
+   "duration_s": 6.4,
+   "say": "But first, the bottom. After almost five hours of falling, a pale floor rises out of the dark.",
+   "visual": "the ship sinks out of the black, below it a pale plain appears",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "arrival",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "falling_ship",
+    "exit_anchor": "pale_floor",
+    "media_mode": "blender_3d"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "bottom-2",
+   "scene": "bottom",
+   "from": 12469,
+   "to": 12563,
+   "start_s": 415.63,
+   "end_s": 418.77,
+   "duration_s": 3.13,
+   "say": "They touch down so softly they barely feel it.",
+   "visual": "the ball settles into the mud without a sound",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "arrival",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "pale_floor",
+    "exit_anchor": "landed_ship",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "bottom-3",
+   "scene": "bottom",
+   "from": 12563,
+   "to": 12741,
+   "start_s": 418.77,
+   "end_s": 424.7,
+   "duration_s": 5.93,
+   "say": "Ten thousand, nine hundred and sixteen meters. The first human beings ever to be here.",
+   "visual": "the ship stands in its island of light",
+   "text": {
+    "layer": "label",
+    "show": [
+     "10,916 m"
+    ]
+   },
+   "continuity": {
+    "act": "arrival",
+    "camera_axis": "orbit",
+    "entry_anchor": "landed_ship",
+    "exit_anchor": "landed_ship",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "bottom-4",
+   "scene": "bottom",
+   "from": 12741,
+   "to": 12802,
+   "start_s": 424.7,
+   "end_s": 426.73,
+   "duration_s": 2.03,
+   "say": "And then, the mud comes up.",
+   "visual": "clouds of mud swell up round the ball",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "arrival",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "landed_ship",
+    "exit_anchor": "ball_window",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "bottom-5",
+   "scene": "bottom",
+   "from": 12802,
+   "to": 13028,
+   "start_s": 426.73,
+   "end_s": 434.33,
+   "duration_s": 7.6,
+   "say": "It wraps around the window, and it doesn't settle. Walsh compared it to a bowl of milk. They don't get a single photograph of the bottom.",
+   "visual": "the light in the window turns to milk",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "arrival",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "ball_window",
+    "exit_anchor": "ball_window",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "creature-1",
+   "scene": "creature",
+   "from": 13028,
+   "to": 13254,
+   "start_s": 434.33,
+   "end_s": 441.8,
+   "duration_s": 7.47,
+   "say": "But before the cloud closed in, both men were sure they saw something. A flat fish, about as long as a ruler, lying in the mud.",
+   "visual": "through the round window: something flat lies on the mud",
+   "text": {
+    "layer": "label",
+    "show": [
+     "30 cm"
+    ]
+   },
+   "continuity": {
+    "act": "mystery",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "ball_window",
+    "exit_anchor": "flat_shape",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "creature-2",
+   "scene": "creature",
+   "from": 13254,
+   "to": 13374,
+   "start_s": 441.8,
+   "end_s": 445.8,
+   "duration_s": 4.0,
+   "say": "Except, remember the limit? No fish should be able to live here.",
+   "visual": "up the wall of the trench to the line where fish end, far above",
+   "text": {
+    "layer": "label",
+    "show": [
+     "NO FISH BELOW 8,400 m"
+    ]
+   },
+   "continuity": {
+    "act": "mystery",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "flat_shape",
+    "exit_anchor": "fish_limit",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "creature-3",
+   "scene": "creature",
+   "from": 13374,
+   "to": 13475,
+   "start_s": 445.8,
+   "end_s": 449.23,
+   "duration_s": 3.43,
+   "say": "Most scientists think it was a sea cucumber. We'll never know.",
+   "visual": "back down: the flat shape turns into a sea cucumber, then into a question mark of dust",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "mystery",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "fish_limit",
+    "exit_anchor": "flat_shape",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "scale-1",
+   "scene": "scale",
+   "from": 13475,
+   "to": 13593,
+   "start_s": 449.23,
+   "end_s": 453.1,
+   "duration_s": 3.87,
+   "say": "Even a call for help would take seven seconds just to reach the surface.",
+   "visual": "a ring of sound leaves the ship and climbs the whole ocean",
+   "text": {
+    "layer": "label",
+    "show": [
+     "7 SECONDS"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "sea_floor",
+    "exit_anchor": "whole_ocean",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "scale-2",
+   "scene": "scale",
+   "from": 13593,
+   "to": 13700,
+   "start_s": 453.1,
+   "end_s": 456.67,
+   "duration_s": 3.57,
+   "say": "They stay for twenty minutes.",
+   "visual": "back down to the tiny ship on the floor",
+   "text": {
+    "layer": "label",
+    "show": [
+     "20 MINUTES"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_ocean",
+    "exit_anchor": "sea_floor",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "scale-3",
+   "scene": "scale",
+   "from": 13700,
+   "to": 13896,
+   "start_s": 456.67,
+   "end_s": 463.2,
+   "duration_s": 6.53,
+   "say": "So how deep is that, really? Start at the bottom, and stand the tallest building in the world on the sea floor.",
+   "visual": "the tallest building in the world grows up from the mud beside the ship",
+   "text": {
+    "layer": "label",
+    "show": [
+     "BURJ KHALIFA"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "sea_floor",
+    "exit_anchor": "first_tower",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "scale-4",
+   "scene": "scale",
+   "from": 13896,
+   "to": 14084,
+   "start_s": 463.2,
+   "end_s": 469.47,
+   "duration_s": 6.27,
+   "say": "Now stack another one on top. And another. You'd need thirteen, and you'd still be underwater.",
+   "visual": "tower upon tower, the camera climbs with the stack, thirteen, and still water above",
+   "text": {
+    "layer": "label",
+    "show": [
+     "13 TOWERS",
+     "STILL UNDERWATER"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "first_tower",
+    "exit_anchor": "tower_stack",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "scale-5",
+   "scene": "scale",
+   "from": 14084,
+   "to": 14218,
+   "start_s": 469.47,
+   "end_s": 473.93,
+   "duration_s": 4.47,
+   "say": "Put Mount Everest down there, and there'd be two kilometers of sea over its peak.",
+   "visual": "Everest rises beside the stack, two kilometres of sea over its peak",
+   "text": {
+    "layer": "label",
+    "show": [
+     "2 km OF WATER"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "pan_right",
+    "entry_anchor": "tower_stack",
+    "exit_anchor": "everest_peak",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "scale-6",
+   "scene": "scale",
+   "from": 14218,
+   "to": 14355,
+   "start_s": 473.93,
+   "end_s": 478.5,
+   "duration_s": 4.57,
+   "say": "Or go to the surface, and look up. See that airliner, crossing the sky?",
+   "visual": "out through the surface into the sky to a tiny airliner",
+   "text": {
+    "layer": "label",
+    "show": [
+     "11 km UP"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "everest_peak",
+    "exit_anchor": "airliner",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "scale-7",
+   "scene": "scale",
+   "from": 14355,
+   "to": 14444,
+   "start_s": 478.5,
+   "end_s": 481.47,
+   "duration_s": 2.97,
+   "say": "They're as far below the waves as it is above them.",
+   "visual": "wide: the airliner above, the ship below, the waves exactly between them",
+   "text": {
+    "layer": "label",
+    "show": [
+     "11 km UP",
+     "11 km DOWN"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "airliner",
+    "exit_anchor": "mirror_view",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "scale-8",
+   "scene": "scale",
+   "from": 14444,
+   "to": 14565,
+   "start_s": 481.47,
+   "end_s": 485.5,
+   "duration_s": 4.03,
+   "say": "And all of that water is resting on one small steel ball.",
+   "visual": "all the way down through the whole ocean to the ball",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "mirror_view",
+    "exit_anchor": "steel_ball",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "scale-9",
+   "scene": "scale",
+   "from": 14565,
+   "to": 14695,
+   "start_s": 485.5,
+   "end_s": 490.23,
+   "duration_s": 4.73,
+   "say": "On every patch the size of your fingernail, more than a ton.",
+   "visual": "a fingernail-sized square on the steel takes a one-ton weight",
+   "text": {
+    "layer": "label",
+    "show": [
+     "1 TON",
+     "PER FINGERNAIL"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "steel_ball",
+    "exit_anchor": "steel_ball",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rise-1",
+   "scene": "rise",
+   "from": 14695,
+   "to": 14854,
+   "start_s": 490.23,
+   "end_s": 495.13,
+   "duration_s": 4.9,
+   "say": "Then they cut the magnets. The iron pours out, and the Trieste begins to rise.",
+   "visual": "the coil goes dark, iron pours into the mud",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "release",
+    "camera_axis": "pan_left",
+    "entry_anchor": "steel_ball",
+    "exit_anchor": "pellet_hopper",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "rise-2",
+   "scene": "rise",
+   "from": 14854,
+   "to": 14928,
+   "start_s": 495.13,
+   "end_s": 497.6,
+   "duration_s": 2.47,
+   "say": "Slowly at first, then faster.",
+   "visual": "the ship lifts, faster and faster, streaks of water run down past it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "release",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "pellet_hopper",
+    "exit_anchor": "whole_ship",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rise-3",
+   "scene": "rise",
+   "from": 14928,
+   "to": 15056,
+   "start_s": 497.6,
+   "end_s": 501.87,
+   "duration_s": 4.27,
+   "say": "As the pressure falls, the gasoline swells, and the balloon pulls harder.",
+   "visual": "in the tank the gasoline swells and pushes sea water out below",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "release",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_ship",
+    "exit_anchor": "gasoline_tank",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rise-4",
+   "scene": "rise",
+   "from": 15056,
+   "to": 15175,
+   "start_s": 501.87,
+   "end_s": 505.83,
+   "duration_s": 3.97,
+   "say": "Three hours and fifteen minutes later, she breaks into the light.",
+   "visual": "light grows, the tower breaks through the waves",
+   "text": {
+    "layer": "label",
+    "show": [
+     "3 h 15 min"
+    ]
+   },
+   "continuity": {
+    "act": "release",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "gasoline_tank",
+    "exit_anchor": "sea_surface",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rise-5",
+   "scene": "rise",
+   "from": 15175,
+   "to": 15297,
+   "start_s": 505.83,
+   "end_s": 509.9,
+   "duration_s": 4.07,
+   "say": "Now for the tunnel. They let the air in gently, a little at a time.",
+   "visual": "in to the shaft: the water level sinks, bubble by bubble",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "release",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "sea_surface",
+    "exit_anchor": "entrance_tunnel",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rise-6",
+   "scene": "rise",
+   "from": 15297,
+   "to": 15381,
+   "start_s": 509.9,
+   "end_s": 512.7,
+   "duration_s": 2.8,
+   "say": "For about fifteen minutes, they listen.",
+   "visual": "on to the cracked glass, the crack trembles",
+   "text": {
+    "layer": "label",
+    "show": [
+     "15 MINUTES"
+    ]
+   },
+   "continuity": {
+    "act": "release",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "entrance_tunnel",
+    "exit_anchor": "cracked_window",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rise-7",
+   "scene": "rise",
+   "from": 15381,
+   "to": 15460,
+   "start_s": 512.7,
+   "end_s": 515.33,
+   "duration_s": 2.63,
+   "say": "The window holds. The hatch opens.",
+   "visual": "the hatch swings, warm light spills into the shaft",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "release",
+    "camera_axis": "pan_left",
+    "entry_anchor": "cracked_window",
+    "exit_anchor": "steel_hatch",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "rise-8",
+   "scene": "rise",
+   "from": 15460,
+   "to": 15575,
+   "start_s": 515.33,
+   "end_s": 519.57,
+   "duration_s": 4.23,
+   "say": "And two men climb out into the daylight.",
+   "visual": "up the shaft onto the deck, two men in the sun",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "release",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "steel_hatch",
+    "exit_anchor": "open_deck",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "later-1",
+   "scene": "later",
+   "from": 15575,
+   "to": 15702,
+   "start_s": 519.57,
+   "end_s": 523.4,
+   "duration_s": 3.83,
+   "say": "You'd think everybody would have followed them. Nobody did.",
+   "visual": "the empty night sea, the moon comes up",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "consequence",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "open_deck",
+    "exit_anchor": "the_moon",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "pan"
+  },
+  {
+   "id": "later-2",
+   "scene": "later",
+   "from": 15702,
+   "to": 15755,
+   "start_s": 523.4,
+   "end_s": 525.17,
+   "duration_s": 1.77,
+   "say": "Twelve people walked on the moon",
+   "visual": "twelve small astronauts step onto the moon one by one",
+   "text": {
+    "layer": "label",
+    "show": [
+     "12 ON THE MOON"
+    ]
+   },
+   "continuity": {
+    "act": "consequence",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "the_moon",
+    "exit_anchor": "the_moon",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "later-3",
+   "scene": "later",
+   "from": 15755,
+   "to": 15853,
+   "start_s": 525.17,
+   "end_s": 528.43,
+   "duration_s": 3.27,
+   "say": "before a third person ever reached the bottom of the sea.",
+   "visual": "down through the sea to the bottom, where only two stand",
+   "text": {
+    "layer": "label",
+    "show": [
+     "2 AT THE BOTTOM"
+    ]
+   },
+   "continuity": {
+    "act": "consequence",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "the_moon",
+    "exit_anchor": "deep_floor",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "later-4",
+   "scene": "later",
+   "from": 15853,
+   "to": 16035,
+   "start_s": 528.43,
+   "end_s": 534.5,
+   "duration_s": 6.07,
+   "say": "It took fifty-two years. James Cameron, the film director, went down alone, in twenty twelve.",
+   "visual": "a green sub comes down alone, a third man",
+   "text": {
+    "layer": "label",
+    "show": [
+     "52 YEARS"
+    ]
+   },
+   "continuity": {
+    "act": "consequence",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "deep_floor",
+    "exit_anchor": "deep_floor",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "later-5",
+   "scene": "later",
+   "from": 16035,
+   "to": 16197,
+   "start_s": 534.5,
+   "end_s": 539.9,
+   "duration_s": 5.4,
+   "say": "Then, in twenty nineteen, came a new kind of sub, one that could do it again and again.",
+   "visual": "a white sub goes down and up and down again",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "consequence",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "deep_floor",
+    "exit_anchor": "deep_floor",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "later-6",
+   "scene": "later",
+   "from": 16197,
+   "to": 16355,
+   "start_s": 539.9,
+   "end_s": 545.23,
+   "duration_s": 5.33,
+   "say": "Even so, by the summer of twenty twenty-two, only twenty-seven people had ever been there.",
+   "visual": "the people who have been there stand in one row, joining one by one",
+   "text": {
+    "layer": "label",
+    "show": [
+     "27 PEOPLE"
+    ]
+   },
+   "continuity": {
+    "act": "consequence",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "deep_floor",
+    "exit_anchor": "deep_floor",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "plastic-1",
+   "scene": "plastic",
+   "from": 16355,
+   "to": 16441,
+   "start_s": 545.23,
+   "end_s": 548.03,
+   "duration_s": 2.8,
+   "say": "But something else had beaten most of them to it.",
+   "visual": "pale shrimp-like animals swarm over the mud",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "twist",
+    "camera_axis": "pan_right",
+    "entry_anchor": "deep_floor",
+    "exit_anchor": "amphipod",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "plastic-2",
+   "scene": "plastic",
+   "from": 16441,
+   "to": 16609,
+   "start_s": 548.03,
+   "end_s": 553.63,
+   "duration_s": 5.6,
+   "say": "Scientists caught little shrimp-like animals from the bottom of the trench, and looked inside their guts.",
+   "visual": "one of them, close, its body like glass",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "twist",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "amphipod",
+    "exit_anchor": "amphipod",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "plastic-3",
+   "scene": "plastic",
+   "from": 16609,
+   "to": 16655,
+   "start_s": 553.63,
+   "end_s": 555.17,
+   "duration_s": 1.53,
+   "say": "They found plastic.",
+   "visual": "inside the glassy body one bright red thread",
+   "text": {
+    "layer": "label",
+    "show": [
+     "PLASTIC"
+    ]
+   },
+   "continuity": {
+    "act": "twist",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "amphipod",
+    "exit_anchor": "plastic_thread",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "plastic-4",
+   "scene": "plastic",
+   "from": 16655,
+   "to": 16806,
+   "start_s": 555.17,
+   "end_s": 560.6,
+   "duration_s": 5.43,
+   "say": "Our trash had made the trip. Most of us never will.",
+   "visual": "the thread's way back up: bottles, bags, the bright surface far away",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "twist",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "plastic_thread",
+    "exit_anchor": "long_way_down",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "field-1",
+   "scene": "field",
+   "from": 16806,
+   "to": 17067,
+   "start_s": 560.6,
+   "end_s": 568.9,
+   "duration_s": 8.3,
+   "say": "And here's what stays with me. In twenty twenty-five, researchers added up every piece of deep sea floor that human beings have ever actually looked at.",
+   "visual": "the dark sea floor from above, one tiny lamp spot wanders over it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "long_way_down",
+    "exit_anchor": "lamp_spots",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "field-2",
+   "scene": "field",
+   "from": 17067,
+   "to": 17175,
+   "start_s": 568.9,
+   "end_s": 572.5,
+   "duration_s": 3.6,
+   "say": "All the dives and all the cameras, since nineteen fifty-eight.",
+   "visual": "more spots blink on, each a dive, each soon dark again",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "orbit",
+    "entry_anchor": "lamp_spots",
+    "exit_anchor": "lamp_spots",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "field-3",
+   "scene": "field",
+   "from": 17175,
+   "to": 17276,
+   "start_s": 572.5,
+   "end_s": 575.87,
+   "duration_s": 3.37,
+   "say": "It came to about one thousandth of one percent.",
+   "visual": "the spots slide together into one small patch",
+   "text": {
+    "layer": "label",
+    "show": [
+     "0.001 %"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "lamp_spots",
+    "exit_anchor": "lamp_spots",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "field-4",
+   "scene": "field",
+   "from": 17276,
+   "to": 17342,
+   "start_s": 575.87,
+   "end_s": 578.07,
+   "duration_s": 2.2,
+   "say": "If the deep sea floor were a football field,",
+   "visual": "the dark plain gets the lines of a football field",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "lamp_spots",
+    "exit_anchor": "football_field",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "field-5",
+   "scene": "field",
+   "from": 17342,
+   "to": 17428,
+   "start_s": 578.07,
+   "end_s": 581.0,
+   "duration_s": 2.93,
+   "say": "we've seen a patch about as big as a dinner plate.",
+   "visual": "down to the grass: one dinner plate, lit",
+   "text": {
+    "layer": "label",
+    "show": [
+     "ALL WE HAVE SEEN"
+    ]
+   },
+   "continuity": {
+    "act": "scale",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "football_field",
+    "exit_anchor": "dinner_plate",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "last-1",
+   "scene": "last",
+   "from": 17428,
+   "to": 17526,
+   "start_s": 581.0,
+   "end_s": 584.2,
+   "duration_s": 3.2,
+   "say": "The rest is down there right now, in the dark.",
+   "visual": "black water, the lamps of the ship come down into it",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "dinner_plate",
+    "exit_anchor": "whole_ship",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "last-2",
+   "scene": "last",
+   "from": 17526,
+   "to": 17662,
+   "start_s": 584.2,
+   "end_s": 588.73,
+   "duration_s": 4.53,
+   "say": "And the first two people who ever reached the bottom heard a window crack on the way.",
+   "visual": "in to the window as the crack runs across it once more",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_ship",
+    "exit_anchor": "cracked_window",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "last-3",
+   "scene": "last",
+   "from": 17662,
+   "to": 17798,
+   "start_s": 588.73,
+   "end_s": 593.27,
+   "duration_s": 4.53,
+   "say": "And they kept going.",
+   "visual": "the ship falls on past the camera, its light shrinking into the dark",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "cracked_window",
+    "exit_anchor": "falling_away",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "title": "This Star Could Park Over Manhattan",
+ "niche": "NICHE_1",
+ "gap": 0.12,
+ "pause": 0.17,
+ "lead": 0,
+ "tail": 14,
+ "loop": 14,
+ "narrator": "documentary_dry",
+ "gaps": {
+  "But here's the strange part": 0.9,
+  "This tiny dot is": 0.45
+ }
+}

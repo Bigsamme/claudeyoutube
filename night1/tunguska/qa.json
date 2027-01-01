@@ -1,0 +1,40 @@
+{
+  "entry": "night1/tunguska/src/index.ts",
+  "composition": "Tunguska",
+  "publicDir": "night1/tunguska/public",
+  "timing": "night1/tunguska/src/timing.json",
+  "storyboard": "night1/tunguska/script_storyboard.md",
+  "every": 2,
+  "checks": [
+    {
+      "say": "nineteen oh eight",
+      "show": "1908"
+    },
+    {
+      "say": "bigger than London",
+      "show": "LONDON"
+    },
+    {
+      "say": "a giant hole",
+      "show": "EXPECTED CRATER"
+    },
+    {
+      "say": "nineteen years",
+      "show": "19 YEARS LATER"
+    },
+    {
+      "say": "five miles up",
+      "show": "5 MILES UP"
+    },
+    {
+      "say": "the real forest",
+      "show": "REAL PHOTO, 1929"
+    },
+    {
+      "say": "never even landed",
+      "show": "CRATER: NONE"
+    }
+  ],
+  "hook": "NO CRATER",
+  "thumb": 0.6
+}

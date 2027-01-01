@@ -1,6 +1,6 @@
 {
   "entry": "mponeng/src/index.ts", "composition": "Mponeng", "publicDir": "mponeng/public",
-  "timing": "mponeng/src/timing.json", "storyboard": "mponeng/script_storyboard.md", "every": 3,
+  "timing": "mponeng/src/timing.json", "storyboard": "mponeng/script_storyboard.md", "every": 3, "thumb": 26.5,
   "checks": [
     { "say": "straight down", "show": "4,000 m" },
     { "say": "this is mponeng", "show": "MPONENG" },

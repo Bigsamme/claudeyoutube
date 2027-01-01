@@ -1,0 +1,19 @@
+{
+  "entry": "night1/trieste/src/index_A.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    7620,
+    8382
+  ],
+  "checks": [
+    {
+      "say": "seven degrees",
+      "show": "7 °C",
+      "from": 7620
+    }
+  ]
+}

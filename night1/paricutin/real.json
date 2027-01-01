@@ -1,0 +1,38 @@
+{
+ "smoke": {
+  "file": "real/smoke.jpg",
+  "kind": "photo",
+  "size": [
+   667,
+   1000
+  ],
+  "badge": "K. Segerstrom, USGS, 1943",
+  "filename": "paricutin-30-612-cbd86a.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Paricutin_30_612.jpg",
+  "creator/agency": "Photo credit: K. Segerstrom, U.S. Geological Survey",
+  "license": "Public domain",
+  "attribution_text": "Photo: \"Paricutin 30 612\" by Photo credit: K. Segerstrom, U.S. Geological Survey, 1943, public domain, cropped, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paricutin_30_612.jpg",
+  "title": "Paricutin 30 612",
+  "about": "Paricutin , Mexico ;19.48 N 102.25 W;3,170 m elevation This slide shows the cinder cone soon after its birth in 1943 in a Mexican cornfield. During its brief nine-year lifespan (1943-1952), it built a 410-meter-high cone with extensive lava fields around the base of the cone. Most of the 2 km 3 of eruptive products (ash, cinders, and lava) were produced in the first few years. Cinder cones such as this one are commonly formed by one eruption. Each subsequent eruption in the same area forms its own cinder cone.",
+  "date": "1943",
+  "sha256": "8c2ed0857d800bab4d33d3e3a66e950c90e38aab508b75d0fb9be449e93143f8"
+ },
+ "tower": {
+  "file": "real/tower.jpg",
+  "kind": "photo",
+  "size": [
+   1536,
+   2048
+  ],
+  "badge": "Diegoromch, 2026",
+  "filename": "san-juan-parangaricutiro-y-paricutin-596b0f.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:San_Juan_Parangaricutiro_y_Paricut%C3%ADn.jpg",
+  "creator/agency": "Diegoromch",
+  "license": "CC BY 4.0",
+  "attribution_text": "Photo: \"San Juan Parangaricutiro y Paricutín\" by Diegoromch, 2026, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), cropped, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:San_Juan_Parangaricutiro_y_Paricut%C3%ADn.jpg",
+  "title": "San Juan Parangaricutiro y Paricutín",
+  "about": "Vista de las ruinas del pueblo de San Juan Parangaricutiro, de fondo el volcán Paricutín",
+  "date": "2026-08-02 17:15:35",
+  "sha256": "a9b7803c71cacfc1ead90ad42bdbb6e7ed7707e34217afcbfc4ba06c9793d80e"
+ }
+}

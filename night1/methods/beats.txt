@@ -1,0 +1,26 @@
+// Worked example of the ways to make a picture (night1/pipeline/methods.py), one act each. No voice, times are estimates. Not for upload.
+## dive | tense | - | space, then the greens of a Mexican valley | the true place, in one fall from the whole globe | hook | map_dive
+Yesterday, | the whole Earth, then the fall begins | continuous_camera_rig | zoom_in | globe | DOWN HERE?
+In 1943, | down through the clouds to the valley, an amber ring closes round the spot | continuous_camera_rig | zoom_in | globe > valley_spot
+## land | warm | - | low evening sun over the real relief | the satellite picture stands up and becomes a mountain | relief | real_terrain
+This is | the flat picture turns into a landscape, the camera sinks and circles | blender_3d | orbit | valley_spot > cone_side
+and the | along the edge of the black lava field | blender_3d | pan_right | cone_side > lava_edge | LAVA
+## guess | bright | - | a plain drawn field under a clear sky | the wrong guess and the truth under one camera | guess | versus
+People thought | a flat green field, nothing happens | continuous_camera_rig | pan_right | lava_edge > field_middle | EXPECTED
+But this | an edge sweeps across: the same field with a smoking cone in it | continuous_camera_rig | zoom_out | field_middle > whole_cone | REAL: 1 DAY
+## row | bright | - | dusk sky, one flat ground | sizes everybody knows, one after the other | scale | line_up
+In a week | beside the cone stands the Statue of Liberty | continuous_camera_rig | zoom_out | person > with_liberty | 1 WEEK: 100+ m
+In a year, | pull back: the cone grows past the Eiffel Tower | continuous_camera_rig | zoom_out | with_liberty > with_cone | 1 YEAR: 336 m
+## needle | tense | - | the paper of an old seismograph | nobody can film a trembling, but a needle can | shaking | instrument
+Nobody nearby | the pen writes, quiet at first, then it goes wild | continuous_camera_rig | zoom_in | paper
+## night | low | - | black night, a torch, then red glow | from the numbers into one person's eyes | night | first_person
+Now stand | corn in the beam of a torch, the picture sways | continuous_camera_rig | zoom_in | corn_row
+Then the | the torch goes out, behind the corn the mountain throws fire | continuous_camera_rig | tilt_up | corn_row > red_sky
+## lake | tense | - | a lake cut open, wet rock, dark cavern | the water really flows, it is computed | drain | simulation
+And if | a quiet lake, a cavern under it | continuous_camera_rig | zoom_in | lake_top | SIMULATION
+The water | the plug breaks and the lake falls into the cavern | continuous_camera_rig | tilt_down | lake_top > cavern_floor
+## prints | low | - | dark desk, warm lamp | real pictures as one journey | proof | photo_board
+The photographs | the first print, the camera travels along the thread to the second | archival_plate | zoom_in | first_print
+So is | the church tower in the lava | archival_plate | pan_right | first_print > second_print
+## back | warm | - | the same valley from space | the film ends on what it opened with | payoff | map_dive
+And all | from the crack back out into space until the whole globe hangs there | continuous_camera_rig | zoom_out | valley_spot > globe

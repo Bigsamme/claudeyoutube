@@ -1,0 +1,20 @@
+{
+ "fallen": {
+  "file": "real/fallen.jpg",
+  "kind": "photo",
+  "size": [
+   3400,
+   2308
+  ],
+  "badge": "Leonid Kulik, 1929",
+  "filename": "tunguska-ereignis-1-afa92e.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tunguska_Ereignis-1.jpg",
+  "creator/agency": "Leonid Kulik, the expedition to the Tunguska event",
+  "license": "Public domain",
+  "attribution_text": "Photo: \"Tunguska Ereignis-1\" by Leonid Kulik, the expedition to the Tunguska event, 1929, public domain, cropped, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tunguska_Ereignis-1.jpg",
+  "title": "Tunguska Ereignis-1",
+  "about": "Tunguska event . Trees were knocked down and burned over hundreds of square km by the Tunguska meteoroid impact. This image is cropped from the original, taken in May 1929 during the Leonid Kulik expedition in 1929.",
+  "date": "May 1929 (taken) / 1931 (published)",
+  "sha256": "45647d028a2f7e3defe89aab86af6bbc3e43bb515f67ee33f2a54d96d3cb9d0e"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "map_lake": {
+  "file": "map/lake/0.jpg",
+  "src": "maps/lake.json",
+  "kind": "map",
+  "size": [
+   2048,
+   2048
+  ],
+  "badge": "EOX, NASA",
+  "filename": "0.jpg",
+  "source_url": "https://cloudless.eox.at",
+  "creator/agency": "EOX, NASA",
+  "license": "CC BY 4.0",
+  "attribution_text": "Satellite pictures: Sentinel-2 cloudless by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0, colours adjusted; far views NASA EOSDIS GIBS: https://cloudless.eox.at",
+  "title": "Satellite pictures of the place",
+  "about": "Satellite pictures of the place",
+  "date": "",
+  "sha256": "1c02a9bc348b97a66a5b2ecc4c8f9bd220c94d84d10cea1142be46b50273e887"
+ }
+}

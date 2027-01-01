@@ -1,0 +1,64 @@
+{
+ "entry": "night1/peigneur/src/index.ts",
+ "composition": "Peigneur",
+ "publicDir": "night1/peigneur/public",
+ "timing": "night1/peigneur/src/timing.json",
+ "storyboard": "night1/peigneur/script_storyboard.md",
+ "every": 2,
+ "checks": [
+  {
+   "say": "basketball hoop",
+   "show": "10 FEET"
+  },
+  {
+   "say": "than a thousand feet",
+   "show": "1,000+ FEET DOWN"
+  },
+  {
+   "say": "eight-story building",
+   "show": "8 STORIES TALL"
+  },
+  {
+   "say": "as wide as",
+   "show": "14 INCHES"
+  },
+  {
+   "say": "dissolves salt",
+   "show": "FRESH WATER EATS SALT"
+  },
+  {
+   "say": "eleven barges",
+   "show": "11 BARGES"
+  },
+  {
+   "say": "three hours",
+   "show": "3 HOURS LATER"
+  },
+  {
+   "say": "ran backwards",
+   "show": "RUNNING BACKWARDS"
+  },
+  {
+   "say": "waterfall almost",
+   "show": "150+ FEET"
+  },
+  {
+   "say": "as niagara",
+   "show": "NIAGARA"
+  },
+  {
+   "say": "those eleven",
+   "show": "9 OF 11 CAME BACK"
+  },
+  {
+   "say": "got out",
+   "show": "EVERYONE GOT OUT"
+  },
+  {
+   "say": "two hundred feet",
+   "show": "200 FEET DEEP"
+  }
+ ],
+ "hook": "ONLY 10 FEET DEEP",
+ "thumb": "night1/peigneur/thumb.json"
+}

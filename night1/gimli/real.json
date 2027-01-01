@@ -1,0 +1,21 @@
+{
+ "map_gimli": {
+  "file": "map/gimli/0.jpg",
+  "src": "maps/gimli.json",
+  "kind": "map",
+  "size": [
+   2048,
+   2048
+  ],
+  "badge": "EOX, NASA",
+  "filename": "0.jpg",
+  "source_url": "https://cloudless.eox.at",
+  "creator/agency": "EOX, NASA",
+  "license": "CC BY 4.0",
+  "attribution_text": "Satellite pictures: Sentinel-2 cloudless by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0, colours adjusted; far views NASA EOSDIS GIBS: https://cloudless.eox.at",
+  "title": "Satellite pictures of the place",
+  "about": "Satellite pictures of the place",
+  "date": "",
+  "sha256": "f96901727a28741aa3e0cd4fdb6408d5e7ef38b037f07b5d23c4c75cd3d09d98"
+ }
+}

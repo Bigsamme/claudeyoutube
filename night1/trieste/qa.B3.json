@@ -1,0 +1,29 @@
+{
+  "entry": "night1/trieste/src/index_B.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    5692,
+    6020
+  ],
+  "checks": [
+    {
+      "say": "deep the ocean is on average",
+      "show": "AVERAGE OCEAN: 3,700 m",
+      "from": 5692
+    },
+    {
+      "say": "nothing under them",
+      "show": "YOU ARE HERE",
+      "from": 5692
+    },
+    {
+      "say": "They aren't even halfway",
+      "show": "10,916 m",
+      "from": 5692
+    }
+  ]
+}

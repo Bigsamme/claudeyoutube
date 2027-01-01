@@ -5,6 +5,8 @@
 //   s.boom(f, g)   s.rise(from, to, g)             low hit; noise riser ending on a cut
 //   s.pluck(f, hz, g, pan, decay)                  bell-like note
 //   s.chirp(f, g, pan, topHz, lowHz, seconds)      downward sweep with echoes (bat call, UI blip)
+//   s.whoosh(f, g, seconds)                       soft air sweep that peaks on f (an overlay sliding in)
+//   s.hush(from, to)                              total silence of the bed (the breath before a twist)
 //   s.add(f, seconds, (t) => sample, pan)          anything else
 //   s.save("bed.wav");  mixVoice({ voice, bed, out, leadFrames, totalFrames })
 import { Buffer } from "node:buffer";
@@ -68,7 +70,22 @@ export const createSynth = (total) => {
           const h = hz * (1 + side * 0.0025);
           return (Math.sin(TAU * h * t) + 0.35 * Math.sin(TAU * 2 * h * t + n) + 0.1 * Math.sin(TAU * 3 * h * t)) * env * g * (0.85 + 0.15 * Math.sin(TAU * 0.4 * t + n));
         }, side * 0.7)));
+  const whoosh = (f, g, sec = 0.5) => {
+    let a = 0, b = 0;
+    add(f - sec * 18, sec, (t, i, d) => {
+      const u = t / d, w = noise[(i + 7919) % noise.length];
+      a += (0.03 + 0.25 * Math.sin(Math.PI * u)) * (w - a);
+      b += 0.02 * (a - b);
+      return (a - b) * Math.sin(Math.PI * u ** 0.75) ** 2 * g * 2;
+    });
+  };
+  const quiet = [];
+  const hush = (from, to) => quiet.push([(from / 30) * SR, (to / 30) * SR]);
   const save = (file) => {
+    for (const [a, b] of quiet) for (let i = Math.max(0, Math.floor(a)); i < Math.min(N, b); i++) {
+      const k = Math.max(0, 1 - (i - a) / (SR * 0.06), 1 - (b - i) / (SR * 0.01)); // 60 ms down, 10 ms back
+      L[i] *= k; R[i] *= k;
+    }
     const buf = Buffer.alloc(44 + N * 4);
     buf.write("RIFF", 0); buf.writeUInt32LE(36 + N * 4, 4); buf.write("WAVEfmt ", 8);
     buf.writeUInt32LE(16, 16); buf.writeUInt16LE(1, 20); buf.writeUInt16LE(2, 22);
@@ -81,14 +98,15 @@ export const createSynth = (total) => {
     }
     writeFileSync(file, buf);
   };
-  return { add, boom, rise, pluck, chirp, pad, save };
+  return { add, boom, rise, pluck, chirp, pad, whoosh, hush, save };
 };
 
-/** Voice compressed and up front; the bed dips about 8 dB whenever it speaks. Out: -14 LUFS, -1.5 dBTP wav (YouTube/TikTok level). */
-export const mixVoice = ({ voice, bed, out, leadFrames = 15, totalFrames, bedVolume = 0.62 }) => {
+/** Voice compressed and up front; the bed dips about 8 dB whenever it speaks. Out: -14 LUFS, -1.5 dBTP wav (YouTube/TikTok level).
+ *  levelled: every voice clip is already compressed and at -14 LUFS (night1/pipeline/loudness.py), so the voice is only turned down to where the bed expects it. */
+export const mixVoice = ({ voice, bed, out, leadFrames = 15, totalFrames, bedVolume = 0.62, levelled = false }) => {
   const sec = totalFrames / 30;
   const graph =
-    `[0:a]aresample=48000,highpass=f=75,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2.2,adelay=${Math.round((leadFrames / 30) * 1000)},apad=whole_dur=${sec},pan=stereo|c0=c0|c1=c0,asplit[v][k];` +
+    `[0:a]aresample=48000,${levelled ? "volume=-2.9dB" : "highpass=f=75,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2.2"},adelay=${Math.round((leadFrames / 30) * 1000)},apad=whole_dur=${sec},pan=stereo|c0=c0|c1=c0,asplit[v][k];` +
     `[1:a]volume=${bedVolume}[b];[b][k]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=260[d];[v][d]amix=inputs=2:normalize=0,atrim=0:${sec}[o]`;
   const pre = `${out}.pre.wav`;
   execFileSync("ffmpeg", ["-v", "error", "-y", "-i", voice, "-i", bed, "-filter_complex", graph, "-map", "[o]", "-c:a", "pcm_f32le", pre]);

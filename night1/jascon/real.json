@@ -1,0 +1,20 @@
+{
+ "bell": {
+  "file": "real/bell.jpg",
+  "kind": "photo",
+  "size": [
+   1500,
+   2100
+  ],
+  "badge": "U.S. Navy Photo by Chief Photographer’s..., 2001",
+  "filename": "us-navy-010707-n-3093m-003-diver-transfer-capsul-7e31dd.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:US_Navy_010707-N-3093M-003_Diver_Transfer_Capsule.jpg",
+  "creator/agency": "U.S. Navy Photo by Chief Photographer’s Mate Andrew Mckaskle.",
+  "license": "Public domain",
+  "attribution_text": "Photo: \"US Navy 010707-N-3093M-003 Diver Transfer Capsule\" by U.S. Navy Photo by Chief Photographer’s Mate Andrew Mckaskle., 2001, public domain, cropped, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:US_Navy_010707-N-3093M-003_Diver_Transfer_Capsule.jpg",
+  "title": "US Navy 010707-N-3093M-003 Diver Transfer Capsule",
+  "about": "010707-N-3093M-003 Atlantic Ocean (July 7, 2001) -- The Personnel Transfer Capsule (PTC) is raised to the surface of the Atlantic after an eight-hour dive on the historic wreck site of the USS Monitor off the coast of Cape Hatteras, N.C. The PTC is part of a civilian saturation dive system leased by the U.S. Navy and transported to the site aboard the Derrick Barge “Wotan”. The Barge is serving as the main support vessel for Phase II of the Monitor 2001 Expedition, the sixth expedition by the Navy and the National Oceanographic and Atmospheric Administration (NOAA) to preserve the historic ves",
+  "date": "2001-07-07",
+  "sha256": "acf28f7c75148a364680e435e1dbb87f2141d2a428daf0203adde45eaa86f895"
+ }
+}

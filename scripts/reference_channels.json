@@ -1,0 +1,47 @@
+{
+  "_comment": "Put 5-15 channels in each list. Use the channel ID (starts with UC, 24 characters) or the @handle. To find an ID: open the channel on YouTube > ... more > Share channel > Copy channel ID. Entries starting with PASTE are skipped. \"_channels\" is filled by: python scripts/competitor_intel.py --niche stratacurious --resolve @handle; \"visual_beats\" there is what somebody saw when looking at the channel's pictures, and goes into the report.",
+  "stratacurious": [
+    "@veritasium",
+    "@BranchEducation",
+    "@RealEngineering",
+    "@TheEfficientEngineer",
+    "@PrimalSpace",
+    "@astrumspace",
+    "@kurzgesagt",
+    "@GeologyHub",
+    "@eons",
+    "@MinuteEarth",
+    "@fern-tv",
+    "@VisualVenture"
+  ],
+  "afterhourslore": [
+    "PASTE_CHANNEL_ID_1 (for example UCxxxxxxxxxxxxxxxxxxxxxx)",
+    "PASTE_CHANNEL_ID_2 (or @somehandle)"
+  ],
+  "_channels": {
+    "@fern-tv": {
+      "id": "UCODHrzPMGbNv67e84WDZhQQ",
+      "name": "fern",
+      "looked_at": "28 December 2026: YouTube's 3 preview stills of 15 videos, about a quarter, half and three quarters in",
+      "visual_beats": [
+        "Real and rebuilt take turns: about half of the 45 stills are real photos, press footage or interviews, most of the others 3D scenes with one person in cinematic light, a few drawn boards and diagrams.",
+        "The 3D figure stands in where no footage exists; the real picture follows as proof.",
+        "Real pictures are never bare: a name under an old portrait, a name tag in interviews, one tiny source line in the lower left corner.",
+        "Several faces at once become objects on a surface (prints on a table, a pinned evidence board, a family tree), so a still photo has depth to move through.",
+        "One narrator leads. Other voices are the real or acted words of people in the story, with subtitles, and the credits name the voice artists and archives."
+      ]
+    },
+    "@VisualVenture": {
+      "id": "UCt3JiNkefsfbA2N4SgEkoiQ",
+      "name": "Visual Venture",
+      "looked_at": "28 December 2026: YouTube's 3 preview stills of 15 videos, about a quarter, half and three quarters in",
+      "visual_beats": [
+        "The host speaks to the camera in 10 of the 45 stills; nearly all others are real photos, TV clips and web pages.",
+        "Every borrowed clip carries its source in a corner of the picture.",
+        "A plain photo gets one treatment that says who matters: the person in colour and the rest grey, a torn print on a dark ground, or the name set beside the face.",
+        "Speech in clips is subtitled in the middle of the lower third.",
+        "Topics are true crime and internet stories: use it for how it handles pictures, not for subjects."
+      ]
+    }
+  }
+}

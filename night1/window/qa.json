@@ -1,0 +1,48 @@
+{
+ "entry": "night1/window/src/index.ts",
+ "composition": "Window",
+ "publicDir": "night1/window/public",
+ "timing": "night1/window/src/timing.json",
+ "storyboard": "night1/window/script_storyboard.md",
+ "every": 2,
+ "checks": [
+  {
+   "say": "forty-four kids",
+   "show": "44 KIDS"
+  },
+  {
+   "say": "six-story building",
+   "show": "SIX STORIES WIDE"
+  },
+  {
+   "say": "forty thousand miles",
+   "show": "40,000+ MPH"
+  },
+  {
+   "say": "eighteen miles up",
+   "show": "18 MILES UP"
+  },
+  {
+   "say": "thirty hiroshima bombs",
+   "show": "HIROSHIMA BOMBS"
+  },
+  {
+   "say": "three thousand apartment",
+   "show": "3,000+ BUILDINGS"
+  },
+  {
+   "say": "fifteen hundred people",
+   "show": "1,500 HURT"
+  },
+  {
+   "say": "not a",
+   "show": "NOT A SCRATCH"
+  },
+  {
+   "say": "real piece",
+   "show": "REAL METEORITE"
+  }
+ ],
+ "hook": "GET AWAY",
+ "thumb": "night1/window/thumb.json"
+}

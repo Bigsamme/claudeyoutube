@@ -1,0 +1,40 @@
+{
+  "entry": "night1/trieste/src/index_D.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    0,
+    1135
+  ],
+  "checks": [
+    {
+      "say": "under the Pacific",
+      "show": "9 KILOMETERS DOWN",
+      "from": 0
+    },
+    {
+      "say": "small car",
+      "show": "1 SMALL CAR",
+      "from": 0
+    },
+    {
+      "say": "every square centimeter",
+      "show": "ON EVERY",
+      "from": 0
+    },
+    {
+      "say": "and go home",
+      "show": "GO HOME?",
+      "from": 0
+    },
+    {
+      "say": "Or keep going",
+      "show": "KEEP GOING?",
+      "from": 0
+    }
+  ],
+  "hook": "9 KILOMETERS DOWN"
+}

@@ -1,0 +1,25 @@
+{
+ "title": "The Window Cracked Nine Kilometers Down",
+ "format": "long",
+ "gap": 1.25,
+ "lead": 0,
+ "tail": 100,
+ "gaps": {
+  "And then, bang.": 1.5,
+  "This is what had cracked.": 1.1,
+  "But first, the bottom.": 1.5,
+  "Then they cut": 1.1,
+  "“So we just decided": 0.4,
+  "This one was filmed": 0.6,
+  "And at about that depth": 0.7,
+  "And here's what stays": 1.5,
+  "In the morning": 1.4
+ },
+ "cast": {
+  "walsh": {
+   "voice": "ugIEyVF4FK9teC09rv0D",
+   "who": "DON WALSH",
+   "source": "https://spectrum.ieee.org/don-walsh-describes-the-trip-to-the-bottom-of-the-mariana-trench"
+  }
+ }
+}

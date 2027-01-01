@@ -1,0 +1,52 @@
+{
+ "entry": "night1/jascon/src/index.ts",
+ "composition": "Jascon",
+ "publicDir": "night1/jascon/public",
+ "timing": "night1/jascon/src/timing.json",
+ "storyboard": "night1/jascon/script_storyboard.md",
+ "every": 2,
+ "checks": [
+  {
+   "say": "for sixty hours",
+   "show": "60 HOURS"
+  },
+  {
+   "say": "a hundred feet",
+   "show": "100 FT DOWN"
+  },
+  {
+   "say": "four feet high",
+   "show": "4 FEET OF AIR"
+  },
+  {
+   "say": "quarter of its size",
+   "show": "SQUEEZED TO 1/4"
+  },
+  {
+   "say": "four rooms of air",
+   "show": "4 ROOMS OF AIR"
+  },
+  {
+   "say": "fifty-six hours",
+   "show": "TOXIC: 56 HOURS"
+  },
+  {
+   "say": "there for sixty",
+   "show": "60 HOURS"
+  },
+  {
+   "say": "under pressure",
+   "show": "REAL DIVING BELL, 2001"
+  },
+  {
+   "say": "more than two days",
+   "show": "2+ DAYS"
+  },
+  {
+   "say": "as a diver",
+   "show": "HE'S THE DIVER"
+  }
+ ],
+ "hook": "IT GRABBED BACK",
+ "thumb": "night1/jascon/thumb.json"
+}

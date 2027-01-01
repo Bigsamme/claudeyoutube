@@ -1,0 +1,926 @@
+{
+ "schema": 2,
+ "film": "gimli",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "total": 2374,
+ "timed_by": "voice",
+ "declared": true,
+ "sequences": [
+  {
+   "scene": "hook",
+   "act": "hook",
+   "from": 0,
+   "to": 115,
+   "method": "scene_3d",
+   "beats": [
+    "hook-1",
+    "hook-2"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  },
+  {
+   "scene": "cockpit",
+   "act": "cockpit",
+   "from": 115,
+   "to": 317,
+   "method": "first_person",
+   "beats": [
+    "cockpit-1",
+    "cockpit-2",
+    "cockpit-3"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "cockpit_glass",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "fuel",
+   "act": "fuel",
+   "from": 317,
+   "to": 736,
+   "method": "cutaway",
+   "beats": [
+    "fuel-1",
+    "fuel-2",
+    "fuel-3",
+    "fuel-4",
+    "fuel-5"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "flight_manual",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "glide",
+   "act": "glide",
+   "from": 736,
+   "to": 1035,
+   "method": "map_dive",
+   "beats": [
+    "glide-1",
+    "glide-2",
+    "glide-3",
+    "glide-4"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "wing_tank",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "camp",
+   "act": "camp",
+   "from": 1035,
+   "to": 1349,
+   "method": "scene_3d",
+   "beats": [
+    "camp-1",
+    "camp-2",
+    "camp-3",
+    "camp-4"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "old_runway",
+    "axis": "zoom_in"
+   }
+  },
+  {
+   "scene": "deck",
+   "act": "danger",
+   "from": 1349,
+   "to": 1603,
+   "method": "first_person",
+   "beats": [
+    "deck-1",
+    "deck-2",
+    "deck-3",
+    "deck-4"
+   ],
+   "media": [
+    "continuous_camera_rig"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "silent_jet",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "land",
+   "act": "land",
+   "from": 1603,
+   "to": 2212,
+   "method": "scene_3d",
+   "beats": [
+    "land-1",
+    "land-2",
+    "land-3",
+    "land-4",
+    "land-5",
+    "land-6",
+    "land-7",
+    "land-8"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "scale_through",
+    "frames": 14,
+    "anchor": "ghost_glider",
+    "axis": "zoom_out"
+   }
+  },
+  {
+   "scene": "payoff",
+   "act": "payoff",
+   "from": 2212,
+   "to": 2374,
+   "method": "scene_3d",
+   "beats": [
+    "payoff-1",
+    "payoff-2"
+   ],
+   "media": [
+    "blender_3d"
+   ],
+   "enter": {
+    "kind": "cut"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "id": "hook-1",
+   "scene": "hook",
+   "from": 0,
+   "to": 58,
+   "start_s": 0.0,
+   "end_s": 1.93,
+   "duration_s": 1.93,
+   "say": "Both engines just died.",
+   "visual": "the jet from the front quarter, big; the near engine coughs a last puff and its fan runs down",
+   "text": {
+    "layer": "label",
+    "show": [
+     "BOTH ENGINES DEAD"
+    ]
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "dead_engine",
+    "exit_anchor": "dead_engine",
+    "media_mode": "blender_3d"
+   },
+   "enters": "opening"
+  },
+  {
+   "id": "hook-2",
+   "scene": "hook",
+   "from": 58,
+   "to": 115,
+   "start_s": 1.93,
+   "end_s": 4.0,
+   "duration_s": 2.07,
+   "say": "And sixty-nine people are still up here.",
+   "visual": "along the lit cabin windows with heads behind them to the cockpit glass",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "hook",
+    "camera_axis": "pan_left",
+    "entry_anchor": "dead_engine",
+    "exit_anchor": "cockpit_glass",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "cockpit-1",
+   "scene": "cockpit",
+   "from": 115,
+   "to": 159,
+   "start_s": 4.0,
+   "end_s": 5.3,
+   "duration_s": 1.3,
+   "say": "The screens go black.",
+   "visual": "screen after screen goes out, only four small dials stay lit",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "cockpit",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "cockpit_glass",
+    "exit_anchor": "dead_screens",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "cockpit-2",
+   "scene": "cockpit",
+   "from": 159,
+   "to": 270,
+   "start_s": 5.3,
+   "end_s": 9.0,
+   "duration_s": 3.7,
+   "say": "The pilots search the emergency manual for a landing without engines.",
+   "visual": "across to the open manual on the copilot's knees, pages fly over",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "cockpit",
+    "camera_axis": "pan_right",
+    "entry_anchor": "dead_screens",
+    "exit_anchor": "flight_manual",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "cockpit-3",
+   "scene": "cockpit",
+   "from": 270,
+   "to": 317,
+   "start_s": 9.0,
+   "end_s": 10.73,
+   "duration_s": 1.73,
+   "say": "But that page doesn't exist.",
+   "visual": "the page they need is blank, only a torn shadow of a jet without engines",
+   "text": {
+    "layer": "label",
+    "show": [
+     "NO SUCH PAGE"
+    ]
+   },
+   "continuity": {
+    "act": "cockpit",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "flight_manual",
+    "exit_anchor": "flight_manual",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "fuel-1",
+   "scene": "fuel",
+   "from": 317,
+   "to": 406,
+   "start_s": 10.73,
+   "end_s": 13.53,
+   "duration_s": 2.8,
+   "say": "So how does a brand-new jet run out of fuel?",
+   "visual": "the whole jet stands there new and shining, a fuel hose under the wing",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "fuel",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "flight_manual",
+    "exit_anchor": "parked_jet",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "fuel-2",
+   "scene": "fuel",
+   "from": 406,
+   "to": 449,
+   "start_s": 13.53,
+   "end_s": 14.97,
+   "duration_s": 1.43,
+   "say": "Its fuel gauges were dead.",
+   "visual": "into the nose: three fuel gauges, all blank",
+   "text": {
+    "layer": "label",
+    "show": [
+     "FUEL: BLANK"
+    ]
+   },
+   "continuity": {
+    "act": "fuel",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "parked_jet",
+    "exit_anchor": "blank_gauges",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "fuel-3",
+   "scene": "fuel",
+   "from": 449,
+   "to": 542,
+   "start_s": 14.97,
+   "end_s": 18.07,
+   "duration_s": 3.1,
+   "say": "So the crew measured the tanks by hand, and did the math.",
+   "visual": "back to the wing, cut open: a mechanic pulls a measuring stick out of the tank",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "fuel",
+    "camera_axis": "pan_right",
+    "entry_anchor": "blank_gauges",
+    "exit_anchor": "wing_tank",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "fuel-4",
+   "scene": "fuel",
+   "from": 542,
+   "to": 669,
+   "start_s": 18.07,
+   "end_s": 22.3,
+   "duration_s": 4.23,
+   "say": "But this jet counts in kilograms, and the number on their paper was for pounds.",
+   "visual": "the same number stands on a sheet, a kilogram weight beside a pound weight less than half as big",
+   "text": {
+    "layer": "label",
+    "show": [
+     "KILOGRAMS",
+     "POUNDS"
+    ]
+   },
+   "continuity": {
+    "act": "fuel",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "wing_tank",
+    "exit_anchor": "wing_tank",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "fuel-5",
+   "scene": "fuel",
+   "from": 669,
+   "to": 736,
+   "start_s": 22.3,
+   "end_s": 24.7,
+   "duration_s": 2.4,
+   "say": "They took off with half the fuel they needed.",
+   "visual": "the full tank they believed in is only a dashed ghost, the real fuel drops to half of it",
+   "text": {
+    "layer": "label",
+    "show": [
+     "HALF THE FUEL"
+    ]
+   },
+   "continuity": {
+    "act": "fuel",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "wing_tank",
+    "exit_anchor": "wing_tank",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "glide-1",
+   "scene": "glide",
+   "from": 736,
+   "to": 795,
+   "start_s": 24.7,
+   "end_s": 26.5,
+   "duration_s": 1.8,
+   "say": "Now it's a glider, and it's sinking.",
+   "visual": "the dead jet over lakes and forest, its reach is a circle that keeps shrinking",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "glide",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "wing_tank",
+    "exit_anchor": "gliding_jet",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "glide-2",
+   "scene": "glide",
+   "from": 795,
+   "to": 831,
+   "start_s": 26.5,
+   "end_s": 27.7,
+   "duration_s": 1.2,
+   "say": "Winnipeg is too far.",
+   "visual": "the circle ends far short of the city",
+   "text": {
+    "layer": "label",
+    "show": [
+     "WINNIPEG: TOO FAR"
+    ]
+   },
+   "continuity": {
+    "act": "glide",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "gliding_jet",
+    "exit_anchor": "winnipeg_city",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "glide-3",
+   "scene": "glide",
+   "from": 831,
+   "to": 957,
+   "start_s": 27.7,
+   "end_s": 31.9,
+   "duration_s": 4.2,
+   "say": "But the copilot remembers an old air force base, where he used to serve.",
+   "visual": "up along the shore of the lake, a ring closes round a small airfield inside the circle",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "glide",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "winnipeg_city",
+    "exit_anchor": "old_airbase",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "glide-4",
+   "scene": "glide",
+   "from": 957,
+   "to": 1035,
+   "start_s": 31.9,
+   "end_s": 34.67,
+   "duration_s": 2.77,
+   "say": "What he doesn't know? Its runway is a race track now.",
+   "visual": "the fall onto the real runways, one of them lights up amber",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "glide",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "old_airbase",
+    "exit_anchor": "old_runway",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "camp-1",
+   "scene": "camp",
+   "from": 1035,
+   "to": 1092,
+   "start_s": 34.67,
+   "end_s": 36.4,
+   "duration_s": 1.73,
+   "say": "And today, there's a race.",
+   "visual": "down on the runway: a barrier in the middle, tyre marks, race cars at the side",
+   "text": {
+    "layer": "label",
+    "show": [
+     "RACE DAY"
+    ]
+   },
+   "continuity": {
+    "act": "camp",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "old_runway",
+    "exit_anchor": "race_strip",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "camp-2",
+   "scene": "camp",
+   "from": 1092,
+   "to": 1162,
+   "start_s": 36.4,
+   "end_s": 38.73,
+   "duration_s": 2.33,
+   "say": "Families are camping right behind that runway.",
+   "visual": "tents, campers and people round a grill right behind the end of the runway",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "camp",
+    "camera_axis": "pan_right",
+    "entry_anchor": "race_strip",
+    "exit_anchor": "camp_tents",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "camp-3",
+   "scene": "camp",
+   "from": 1162,
+   "to": 1211,
+   "start_s": 38.73,
+   "end_s": 40.37,
+   "duration_s": 1.63,
+   "say": "Kids are riding their bikes on it.",
+   "visual": "three kids on bikes roll out onto the concrete",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "camp",
+    "camera_axis": "pan_left",
+    "entry_anchor": "camp_tents",
+    "exit_anchor": "kids_on_bikes",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "camp-4",
+   "scene": "camp",
+   "from": 1211,
+   "to": 1349,
+   "start_s": 40.37,
+   "end_s": 45.17,
+   "duration_s": 4.8,
+   "say": "And nobody hears a thing, because a jet without engines is almost silent.",
+   "visual": "the camera looks up over their heads: a jet hangs in the sky, coming straight at them without a sound",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "camp",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "kids_on_bikes",
+    "exit_anchor": "silent_jet",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "deck-1",
+   "scene": "deck",
+   "from": 1349,
+   "to": 1413,
+   "start_s": 45.17,
+   "end_s": 47.1,
+   "duration_s": 1.93,
+   "say": "Up in the cockpit, there's a new problem.",
+   "visual": "the pilots from behind, the dead screens, ahead the runway far too low in the glass",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "danger",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "silent_jet",
+    "exit_anchor": "runway_ahead",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "deck-2",
+   "scene": "deck",
+   "from": 1413,
+   "to": 1466,
+   "start_s": 47.1,
+   "end_s": 48.87,
+   "duration_s": 1.77,
+   "say": "They're too high, and too fast.",
+   "visual": "the wanted path is an amber line onto the runway, their own path shoots far over it",
+   "text": {
+    "layer": "label",
+    "show": [
+     "TOO HIGH",
+     "TOO FAST"
+    ]
+   },
+   "continuity": {
+    "act": "danger",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "runway_ahead",
+    "exit_anchor": "runway_ahead",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "deck-3",
+   "scene": "deck",
+   "from": 1466,
+   "to": 1515,
+   "start_s": 48.87,
+   "end_s": 50.5,
+   "duration_s": 1.63,
+   "say": "And there's no second try.",
+   "visual": "the way round again is drawn and breaks off in the ground",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "danger",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "runway_ahead",
+    "exit_anchor": "captain_hands",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "deck-4",
+   "scene": "deck",
+   "from": 1515,
+   "to": 1603,
+   "start_s": 50.5,
+   "end_s": 53.5,
+   "duration_s": 3.0,
+   "say": "But the captain has an odd hobby. He flies gliders.",
+   "visual": "up to the glass: the pale ghost of a slim glider sails beside them, tilted on one wing",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "danger",
+    "camera_axis": "tilt_up",
+    "entry_anchor": "captain_hands",
+    "exit_anchor": "ghost_glider",
+    "media_mode": "continuous_camera_rig"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "land-1",
+   "scene": "land",
+   "from": 1603,
+   "to": 1691,
+   "start_s": 53.5,
+   "end_s": 56.37,
+   "duration_s": 2.87,
+   "say": "So he does something airliners almost never do.",
+   "visual": "from behind and above: the huge jet over the runway, still far too high",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "land",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "ghost_glider",
+    "exit_anchor": "jet_from_behind",
+    "media_mode": "blender_3d"
+   },
+   "enters": "scale_through"
+  },
+  {
+   "id": "land-2",
+   "scene": "land",
+   "from": 1691,
+   "to": 1770,
+   "start_s": 56.37,
+   "end_s": 59.0,
+   "duration_s": 2.63,
+   "say": "He turns it sideways, and lets it drop.",
+   "visual": "one wing drops, the nose swings out to the side, the jet slides down like a lift",
+   "text": {
+    "layer": "label",
+    "show": [
+     "SIDEWAYS"
+    ]
+   },
+   "continuity": {
+    "act": "land",
+    "camera_axis": "orbit",
+    "entry_anchor": "jet_from_behind",
+    "exit_anchor": "sliding_jet",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "land-3",
+   "scene": "land",
+   "from": 1770,
+   "to": 1831,
+   "start_s": 59.0,
+   "end_s": 61.03,
+   "duration_s": 2.03,
+   "say": "The wheels hit. Tires burst.",
+   "visual": "straight again at the last moment, the main wheels slam down, tyres smoke and burst",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "land",
+    "camera_axis": "tilt_down",
+    "entry_anchor": "sliding_jet",
+    "exit_anchor": "main_wheels",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "land-4",
+   "scene": "land",
+   "from": 1831,
+   "to": 1939,
+   "start_s": 61.03,
+   "end_s": 64.63,
+   "duration_s": 3.6,
+   "say": "The front wheel folds, and the nose slams into the concrete.",
+   "visual": "forward along the belly: the nose wheel folds, the nose drops onto the concrete, sparks",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "land",
+    "camera_axis": "pan_left",
+    "entry_anchor": "main_wheels",
+    "exit_anchor": "scraping_nose",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "land-5",
+   "scene": "land",
+   "from": 1939,
+   "to": 2004,
+   "start_s": 64.63,
+   "end_s": 66.8,
+   "duration_s": 2.17,
+   "say": "It looks like the end.",
+   "visual": "from low in front: a wall of sparks, the kids pedal for their lives",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "land",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "scraping_nose",
+    "exit_anchor": "jet_head_on",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "land-6",
+   "scene": "land",
+   "from": 2004,
+   "to": 2089,
+   "start_s": 66.8,
+   "end_s": 69.63,
+   "duration_s": 2.83,
+   "say": "But that scraping nose is the brake they needed.",
+   "visual": "close to the nose: it grinds, sparks fan out, the ground runs slower and slower",
+   "text": {
+    "layer": "label",
+    "show": [
+     "THE NOSE IS THE BRAKE"
+    ]
+   },
+   "continuity": {
+    "act": "land",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "jet_head_on",
+    "exit_anchor": "scraping_nose",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "land-7",
+   "scene": "land",
+   "from": 2089,
+   "to": 2157,
+   "start_s": 69.63,
+   "end_s": 71.9,
+   "duration_s": 2.27,
+   "say": "The jet stops just before the tents.",
+   "visual": "back behind the first tents: the nose comes to rest in front of them",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "land",
+    "camera_axis": "zoom_out",
+    "entry_anchor": "scraping_nose",
+    "exit_anchor": "jet_and_tents",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "land-8",
+   "scene": "land",
+   "from": 2157,
+   "to": 2212,
+   "start_s": 71.9,
+   "end_s": 73.8,
+   "duration_s": 1.9,
+   "say": "All sixty-nine get out alive.",
+   "visual": "slides at the doors, the people stand on the concrete beside the jet with its tail in the air",
+   "text": {
+    "layer": "label",
+    "show": [
+     "69 OF 69 ALIVE"
+    ]
+   },
+   "continuity": {
+    "act": "land",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "jet_and_tents",
+    "exit_anchor": "people_out",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  },
+  {
+   "id": "payoff-1",
+   "scene": "payoff",
+   "from": 2212,
+   "to": 2239,
+   "start_s": 73.8,
+   "end_s": 74.63,
+   "duration_s": 0.83,
+   "say": "And the jet?",
+   "visual": "the same jet over the clouds, both engines turning",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "orbit",
+    "entry_anchor": "whole_jet",
+    "exit_anchor": "whole_jet",
+    "media_mode": "blender_3d"
+   },
+   "enters": "cut"
+  },
+  {
+   "id": "payoff-2",
+   "scene": "payoff",
+   "from": 2239,
+   "to": 2374,
+   "start_s": 74.63,
+   "end_s": 79.13,
+   "duration_s": 4.5,
+   "say": "They fixed it, and it flew for almost twenty-five more years. With fuel.",
+   "visual": "it banks with both engines running, the camera closes in on the turning fan: the first picture again",
+   "text": {
+    "layer": "caption"
+   },
+   "continuity": {
+    "act": "payoff",
+    "camera_axis": "zoom_in",
+    "entry_anchor": "whole_jet",
+    "exit_anchor": "dead_engine",
+    "media_mode": "blender_3d"
+   },
+   "enters": "camera"
+  }
+ ],
+ "loop": 14
+}

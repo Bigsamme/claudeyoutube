@@ -1,0 +1,36 @@
+{
+ "title": "One Drill Swallowed This Entire Lake",
+ "accent": "#FFC21A",
+ "idea": "A tiny boat at the rim of a giant hole in a lake: do the men in it get out?",
+ "text": "GET OUT|NOW",
+ "mark": "NOW",
+ "text_box": [
+  0.05,
+  0.05,
+  0.95,
+  0.3
+ ],
+ "shade": [
+  0,
+  0,
+  1,
+  0.34
+ ],
+ "subject": [
+  0.1,
+  0.36,
+  0.9,
+  0.75
+ ],
+ "pictures": [
+  {
+   "image": "night1/peigneur/thumb_eye.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "zoom": 1.25,
+   "pop": true
+  }
+ ]
+}

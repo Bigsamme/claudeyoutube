@@ -1,0 +1,41 @@
+// Lake Peigneur, Louisiana, 20 November 1980. Blender: one lake set (blender/lakelib.py) at the moment of the vortex (hook, spin) and hours earlier (rig). Drawn: one cross-section in metres for the mine, one for the drill hole, one for the crater. Real satellite pictures: the canal.
+## hook | tense | - | grey November morning, brown water, low sun through haze, rim light on steel | the impossible thing itself: a shallow lake pulls a steel tower down | hook | scene_3d
+This lake is | a tilted drilling rig on the lip of a brown whirlpool, foam spirals round it, it jerks lower | blender_3d | zoom_in | sinking_rig | ONLY 10 FEET DEEP
+But it's only | the camera rises: the whirlpool is huge, barges slide round its edge like toys | blender_3d | zoom_out | sinking_rig > whirlpool
+## rig | low | - | the same lake hours earlier, flat calm, pale sunrise | rewind to the first sign that something is wrong | rig | scene_3d
+That morning, on | the upright rig alone on glass-flat water, the camera closes in on the crew and the pipe that will not move | blender_3d | zoom_in | whirlpool > drill_floor
+Then came loud | rings shoot out of the water round the legs, the deck drops on one side, the tower leans | blender_3d | tilt_down | drill_floor > rig_legs
+So they ran. | a small boat with the crew races away towards the camera, the leaning tower behind it | blender_3d | pan_right | rig_legs > crew_boat
+Soon the whole | the tower goes down, the crown goes under last, only rings are left | blender_3d | pan_left | crew_boat > empty_water
+## mine | tense | - | clean cross-section: thin brown lake on top, dark clay, pale glowing salt with lamplit tunnels | where did it go: the world hidden under the lake | mine | cutaway
+in water no | the lake cut open: a basketball hoop and a player stand on the lake bed, the rim is level with the surface | continuous_camera_rig | zoom_in | empty_water > basketball_hoop | 10 FEET
+So where did | the drill pipe beside it runs on down into the dark, the camera leans after it | continuous_camera_rig | tilt_down | basketball_hoop > drill_pipe
+Straight down, more | a long fall along the pipe, depth marks race past, until lit tunnels appear | continuous_camera_rig | tilt_down | drill_pipe > tunnel_lamps | 1,000+ FEET DOWN
+This lake sits | back: the whole salt dome with level over level of tunnels, the lake a thin line on top | continuous_camera_rig | zoom_out | tunnel_lamps > salt_dome
+with tunnels as | into one tunnel: an eight-story building stands in it as a ghost, people like dots | continuous_camera_rig | zoom_in | salt_dome > tall_tunnel | 8 STORIES TALL
+And now the | along the tunnel to the roof: brown water bursts through and floods the floor | continuous_camera_rig | pan_left | tall_tunnel > roof_leak
+An electrician saw | a man with a lamp in front of the knee-deep stream, he turns and waves his light | continuous_camera_rig | zoom_in | roof_leak > electrician
+Everyone rushed for | lamps bob along the tunnel to the lit elevator cage, it starts to rise | continuous_camera_rig | pan_right | electrician > elevator_cage
+## salt | tense | - | close to the salt itself: pale crystal walls, one dark hole, brown water | the riddle of the small hole, and the answer | answer | cutaway
+But the drill | the bore cut open, a pizza of the same width slides beside it, brackets match | continuous_camera_rig | zoom_in | drill_hole | 14 INCHES
+So how does | the lake's weight of water waits above the tiny hole | continuous_camera_rig | tilt_up | drill_hole > lake_above
+It doesn't have | back down to the edge of the hole, grains of salt come loose | continuous_camera_rig | tilt_down | lake_above > salt_edge
+Fresh water dissolves | salt crystals at the edge shrink and vanish in the water | continuous_camera_rig | zoom_in | salt_edge | FRESH WATER EATS SALT
+So the more | the hole opens wider and wider, the old width stays as a dashed ghost | continuous_camera_rig | zoom_out | salt_edge > wide_hole
+It even ate | down in the mine: salt pillars get thinner at the foot, cracks run, the roof falls | continuous_camera_rig | tilt_down | wide_hole > salt_pillars
+## spin | tense | - | the grey lake of the first picture, now a full vortex | the mechanism seen from above: now the first picture makes sense | spin | scene_3d
+Up top, the | the surface sinks in and starts to turn, foam lines wind up | blender_3d | zoom_in | salt_pillars > whirlpool
+It dragged down | barge after barge slides round and tips over the edge, a tug behind them | blender_3d | orbit | whirlpool > circling_barges | 11 BARGES
+and sixty-five acres | the shore breaks off, trees slide in upright | blender_3d | pan_right | circling_barges > falling_shore
+In about three | up and back: where the lake was there is mud and a black hole | blender_3d | zoom_out | falling_shore > empty_lake | 3 HOURS LATER
+## canal | low | - | real satellite pictures of Lake Peigneur and the Gulf coast | the strangest consequence, on the real map | canal | map_dive
+And then, a | the thin line of the canal from the lake lights up, its arrows stop and turn round | continuous_camera_rig | zoom_in | empty_lake > lake_canal | RUNNING BACKWARDS
+It used to | out along the canal to the coast, arrows run to the sea | continuous_camera_rig | tilt_down | lake_canal > gulf_coast
+Now the sea | the arrows flip and race inland, back to the empty lake | continuous_camera_rig | tilt_up | gulf_coast > lake_shore
+## crater | warm | - | cross-section of the crater in clearing evening light | the payoff: what the sea left behind | payoff | cutaway
+over a waterfall | water pours off the canal's end into the deep crater, Niagara stands beside it as a ghost | continuous_camera_rig | zoom_out | lake_shore > tall_waterfall | 150+ FEET / NIAGARA
+Days later, nine | the crater is full, barges shoot up from the deep and bob | continuous_camera_rig | zoom_in | tall_waterfall > popped_barges | 9 OF 11 CAME BACK
+And the people | to the shore: the mine's lift tower, the cage opens, people with lamps stand in the evening sun | continuous_camera_rig | pan_right | popped_barges > mine_crew | EVERYONE GOT OUT
+But the lake | back over the water, the old shallow lake is only a dashed line near the top | continuous_camera_rig | pan_left | mine_crew > old_lake_line
+It turned salty. | the camera sinks, the brown water has turned deep green-blue | continuous_camera_rig | tilt_down | old_lake_line > deep_lake
+And now it's | the depth ruler runs down to two hundred feet, a whole rig sinks in and fits under water | continuous_camera_rig | zoom_in | deep_lake > sinking_rig | 200 FEET DEEP

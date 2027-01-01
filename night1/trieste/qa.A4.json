@@ -1,0 +1,34 @@
+{
+  "entry": "night1/trieste/src/index_A.ts",
+  "composition": "Trieste",
+  "publicDir": "night1/trieste/public",
+  "timing": "night1/trieste/src/timing.json",
+  "storyboard": "night1/trieste/script_storyboard.md",
+  "every": 2,
+  "range": [
+    11152,
+    12265
+  ],
+  "checks": [
+    {
+      "say": "This is what had cracked",
+      "show": "THE CRACK",
+      "from": 11152
+    },
+    {
+      "say": "steel hatch",
+      "show": "STEEL HATCH",
+      "from": 11152
+    },
+    {
+      "say": "the only way out",
+      "show": "THE ONLY WAY OUT",
+      "from": 11152
+    },
+    {
+      "say": "locked inside",
+      "show": "LOCKED IN",
+      "from": 11152
+    }
+  ]
+}

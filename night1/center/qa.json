@@ -4,7 +4,7 @@
   "publicDir": "night1/center/public",
   "timing": "night1/center/src/timing.json",
   "storyboard": "night1/center/script_storyboard.md",
-  "every": 3,
+  "every": 3, "thumb": 14,
   "checks": [
     {
       "say": "thirteen thousand kilometers",

@@ -1,0 +1,13 @@
+// Sample only, never uploaded: an X-ray cutaway in one unbroken shot.
+## shaft | tense | - | a see-through elevator shaft at night, deep blue glass, amber for the parts that save you, red for what breaks | X-ray needs a dark ground so the glass edges and the glowing parts read at once | mechanism
+The cable just | the bundle of ropes above a glass car whips apart in red sparks, a person stands inside | blender_3d | zoom_in | car_roof | CABLE SNAPPED
+This elevator hangs | time rolls back, the ropes are whole again and one of them lights up amber | blender_3d | zoom_in | car_roof > rope_bundle | 1 ROPE HOLDS IT
+But say they | all of them tear, the car starts to fall and the floors race upwards | blender_3d | zoom_out | rope_bundle > falling_car
+High above, a | up the shaft to the governor: a toothed amber wheel spinning faster and faster | blender_3d | zoom_in | falling_car > governor_wheel
+and it feels | two weights inside the wheel swing outwards, the faster the wider | blender_3d | zoom_in | governor_wheel
+Just a quarter | jaws snap shut on the thin rope that runs over the wheel | blender_3d | zoom_in | governor_wheel | 25% TOO FAST
+That yanks a | down along the taut rope to the lever at the car, which flips up | blender_3d | zoom_in | governor_wheel > wedge_brake
+slam into the | both wedges hit the rail, sparks shoot up | blender_3d | zoom_in | wedge_brake
+The harder you | wedges climb their taper and press on the rail from both sides, sparks fly | blender_3d | zoom_in | wedge_brake
+You stop | back out: the car hangs still between two floors, both brakes glow, the person straightens up | blender_3d | zoom_out | wedge_brake > falling_car
+Now watch it | in again to the roof where the ropes are whole for one last moment | blender_3d | zoom_in | falling_car > car_roof | -

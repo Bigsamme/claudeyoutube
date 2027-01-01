@@ -1,0 +1,11 @@
+{
+ "title": "Mount Everest Would Vanish Down Here",
+ "niche": "NICHE_1",
+ "gap": 0,
+ "pause": 0.17,
+ "lead": 0,
+ "tail": 20,
+ "gaps": {
+  "And here's the strangest part.": 0.9
+ }
+}

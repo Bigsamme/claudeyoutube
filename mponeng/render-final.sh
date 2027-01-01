@@ -11,4 +11,5 @@ npx remotion render mponeng/src/index.ts Mponeng "$FR" --sequence --image-format
 t2=$SECONDS; n=$(ls "$FR" | grep -c '\.jpeg$'); say "$n frames in $((t2 - t1))s"
 ffmpeg -v error -y -framerate 30 -i "$FR/%04d.jpeg" -i mponeng/public/mix.wav -vf "scale=out_color_matrix=bt709:out_range=tv" -c:v h264_nvenc -preset p6 -tune hq -rc vbr -cq 21 -b:v 0 -maxrate 30M -bufsize 60M -pix_fmt yuv420p \
   -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 256k -shortest -movflags +faststart $OUT >> $LOG 2>&1 || { say "FAILED encode"; exit 1; }
+python scripts/thumbnail.py $OUT --qa mponeng/qa.json 2>&1 | tee -a $LOG
 say "done: encode $((SECONDS - t2))s, total $((SECONDS - t0))s, $(du -h $OUT | cut -f1)"

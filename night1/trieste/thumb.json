@@ -1,0 +1,37 @@
+{
+ "idea": "Two real men looked at a cracked window and had to decide: go home, or keep going? The film answers it.",
+ "text": "KEEP|GOING?",
+ "mark": "?",
+ "text_box": [
+  0.026,
+  0.63,
+  0.455,
+  0.965
+ ],
+ "subject": [
+  0.51,
+  0.0,
+  0.99,
+  0.98
+ ],
+ "pictures": [
+  {
+   "image": "night1/trieste/thumb_window.png"
+  },
+  {
+   "image": "night1/trieste/public/real/men.jpg",
+   "focus": [
+    0.47,
+    0.555
+   ],
+   "zoom": 1.55
+  }
+ ],
+ "split": 0.472,
+ "shade": [
+  0,
+  0.5,
+  0.468,
+  1
+ ]
+}

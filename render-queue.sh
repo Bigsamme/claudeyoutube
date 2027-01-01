@@ -3,7 +3,7 @@
 #
 #   ./render-queue.sh add NAME -- COMMAND...    queue a job (runs from the project root)
 #   ./render-queue.sh add NAME --upload VIDEO/qa.json out/FILM.mp4 --title "..." [upload options] -- COMMAND...
-#                                               QA gate, render, then upload: private, public the next free morning at 09:00
+#                                               QA gate, render, thumbnail, then upload: private, public the next free morning at 09:00
 #                                               unless --privacy or --publish-at says otherwise (scripts/upload_youtube.py)
 #   ./render-queue.sh start                     work through the queue in the background, Mac kept awake
 #   ./render-queue.sh run                       same, in the foreground
@@ -116,6 +116,7 @@ case $cmd in
       shift 3
       while (( $# )) && [[ $1 != -- ]]; do up+=("$1"); shift; done
       [[ -n ${(M)up:#--title*} ]] || die "add: --upload needs --title"
+      th="python3 scripts/thumbnail.py ${(q)film} --qa ${(q)qa} || echo 'WARNING: no thumbnail'"
       up=(python3 scripts/upload_youtube.py --morning-drop --qa $qa --file $film "${up[@]}")
     fi
     [[ $1 == -- && $# -ge 2 ]] || die "usage: add NAME [--upload VIDEO/qa.json out/FILM.mp4 --title T ...] -- COMMAND..."
@@ -124,7 +125,7 @@ case $cmd in
     shift
     id=${EPOCHREALTIME/./}   # microseconds, so jobs run in the order they were added
     line="${(j: :)${(q)@}}"
-    (( ${#up} )) && line="node templates/qa/qa.mjs ${(q)qa} && $line && ${(j: :)${(q)up}}"
+    (( ${#up} )) && line="node templates/qa/qa.mjs ${(q)qa} && $line && { $th; } && ${(j: :)${(@q)up}}"
     print -r -- "$line" > $Q/$id.tmp && mv $Q/$id.tmp $Q/pending/$id-$name.job
     publish; print "queued $name" ;;
   start)

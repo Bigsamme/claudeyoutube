@@ -1,0 +1,5 @@
+{
+ "note": "The one grade of StrataCurious. templates/remotion/Lens.tsx puts it over every film; templates/grade.py over a clip that never goes through Remotion. Never both.",
+ "kelvin": 6100, "white": 0.955, "knee": 0.7, "lock": 0.03, "vignette": 0.24, "grain": 0.045,
+ "trim": { "blender_3d": [1.03, 1.0, 0.004], "remotion_overlay": [0.92, 0.98, 0.014], "continuous_camera_rig": [0.92, 0.98, 0.014], "archival_plate": [0.9, 0.99, 0.01] }
+}
