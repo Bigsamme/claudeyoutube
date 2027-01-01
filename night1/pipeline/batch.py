@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]; os.chdir(ROOT)
 sys.path.insert(0, str(ROOT / "scripts"))
-import fetch_archival_media as archive
+import fetch_3d_asset as assets3d, fetch_archival_media as archive
 
 CAP = 6
 ORDER = ["center", "krakatoa", "nyos", "naica", "medsea", "oklo"]  # posting order; the user wants the long one first
@@ -72,8 +72,9 @@ def release(slug, hold):
     for k in ("title", "description", "tags", "categoryId", "privacy"):
         if not m.get(k): die(f"manifest is missing {k}")
     if wrong := archive.problems(slug): die("real photos and clips: " + "; ".join(wrong))
-    m["description"] = archive.with_credits(slug, m["description"])  # the credit of every real picture on screen, from real.json
-    if len(m["description"].encode()) > 4900: die("the description is over 4,900 bytes with the credits of the real pictures: shorten the text")
+    if wrong3d := assets3d.problems(slug): die("3D assets: " + "; ".join(wrong3d))
+    m["description"] = assets3d.with_credits(slug, archive.with_credits(slug, m["description"]))  # real picture & CC-BY 3D model credits
+    if len(m["description"].encode()) > 4900: die("the description is over 4,900 bytes with the credits of the real pictures and 3D models: shorten the text")
     ok = d / "sheets_ok.txt"
     src = max(f.stat().st_mtime for p in (d / "src", d / "public") for f in p.rglob("*") if f.is_file())
     if not ok.exists() or ok.stat().st_mtime < src: die("the contact sheets have not been looked at since the last change")

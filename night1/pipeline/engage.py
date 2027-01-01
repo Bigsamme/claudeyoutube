@@ -8,11 +8,12 @@ What the numbers of 27 to 30 December 2026 say (small samples: a direction, not 
 Fresh numbers: python night1/pipeline/retention.py --pull"""
 import re
 
-FIRST, OPENING, TURN, SAME, LONG = 3.6, 3, 12.0, 6, 90.0  # seconds the first picture may stand; new pictures in the first 10 s; seconds without a turn; beats with the same camera; seconds of a Short
+FIRST, OPENING, TURN, SAME, LONG = 3.6, 3, 12.0, 6, 70.0  # seconds the first picture may stand; new pictures in the first 10 s; seconds without a turn; beats with the same camera; seconds of a Short
 TURNS = re.compile(r"(^|[.?!]\s+)(but|so|instead|because|except|only|then|now|no,|not|until|suddenly|nobody|here's|and yet|yet|still)\b|\?", re.I)
 
 PLATE = re.compile(r"^(this is (?!not\b|a simulation\b|how\b|why\b|what\b|where\b)[^.]*|it'?s called|its name is|it'?s about [\w -]+ (wide|deep|long|tall|high)|(january|february|march|april|may|june|july|august|september|october|november|december)\b[^.]{0,40}\.?$|in (nineteen|eighteen|seventeen|twenty|1\d|20)[\w -]*\.?$|an? [\w ]+ called )", re.I)  # a name, size, date or place and nothing else
-EXTRA = re.compile(r"^(and (it'?s|he'?s|she'?s|they'?re|nobody|no one|that'?s|to this day)|to this day|today,? it'?s|so next time)\b", re.I)
+EXTRA = re.compile(r"^(and (it'?s|he'?s|she'?s|they'?re|nobody|no one|that'?s|to this day)|to this day|today,? it'?s|so next time|and that'?s (how|why)|which (means|proves|shows) that)\b", re.I)
+REACTION = re.compile(r"\b(would you|could you|you'?d think|most people|guess|imagine|what happens if|how (much|far|long|deep|high|many)|right\?|wouldn'?t you)\b|\?", re.I)
 
 
 def said(b):
@@ -28,10 +29,12 @@ def said(b):
 
 
 def lines_that_lose(S, warn=15):
-    """the two kinds of sentence that lost the most viewers. S: [(second, sentence)]"""
+    """Sentences that lose viewers or leave them passive. S: [(second, sentence)]"""
     clock = lambda t: f"{int(t // 60)}:{t % 60:04.1f}"
     out = [f"at {clock(t)} a line that only gives a name, size, date or place: \"{s[:60]}\". Such lines lost the most viewers in every film so far: put the name into a sentence in which something happens" for t, s in S if t < warn and PLATE.match(s)]
-    if len(S) > 1 and EXTRA.match(S[-1][1]): out.append(f"the last line looks like an extra after the answer: \"{S[-1][1][:60]}\". Lines like it lost 12 to 24 points: end on the answer")
+    if len(S) > 1 and EXTRA.match(S[-1][1]): out.append(f"the last line looks like an extra or museum-plaque wrap-up after the answer: \"{S[-1][1][:60]}\". Lines like it lost 8 to 23 points: end on the twist")
+    if len(S) > 3 and not any(REACTION.search(s) for t, s in S if t >= 8.0):
+        out.append("no viewer-facing intuition check or choice after 0:08: add one natural wrong-guess challenge or visceral 'would you?' beat so viewers react (like/comment/share) instead of watching passively")
     return out
 
 
@@ -62,7 +65,7 @@ def hints(b):
         if j - i + 1 >= SAME: out.append(f"{j - i + 1} beats in a row with the same camera ({B[i]['continuity']['camera_axis']}) from {B[i]['id']} to {B[j]['id']}: turn it once (pull back, pan or orbit)")
         i = j + 1
     if not loops(b): out.append(f"the film ends on {B[-1]['continuity']['exit_anchor']}, but it opened on {B[0]['continuity']['entry_anchor']}: end on the same thing and the Short runs into itself without a seam")
-    if end > LONG: out.append(f"{end:.0f} s is longer than any of the channel's best Shorts (68 to 89 s): what could go?")
+    if end > LONG: out.append(f"{end:.0f} s is over {LONG:.0f} s (target 35–45 s short or 55–68 s usual; longer Shorts like 94 s Sunken Ship lost completion %): what could go?")
     ways = {q["scene"]: q.get("method") for q in b["sequences"]}
     if any(ways.values()):
         if bare := [k for k, v in ways.items() if not v]: out.append(f"no way of making it named for {', '.join(bare)} (python night1/pipeline/methods.py)")

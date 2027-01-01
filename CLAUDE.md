@@ -128,6 +128,11 @@ Worked example: `night1/example/` (never upload it). Storyboards with the old th
 
 **No raw plastic in Blender.** New rock, ground and metal start from `templates/blender/lookdev.py` (`use()`, then `terrain`, `scatter`, `edges` and the `SC_` materials), not from a plain `pbr` colour. After a Blender update run its `-- check` first. No add-ons, and no code or node groups copied from GPL projects (`out/staging/blender_upgrade/vendor_manifest.md`).
 
+**Imported 3D assets over hand-coded primitives (from 1 January 2027).**
+- **Never build close-up procedural 3D humans or hands from primitives in Python.** Primitive capsule people suppress likes and shares even when retention is high. Use a rigged character + Mixamo action from `assets/blender/characters/` via `templates/blender/assets.py` (medium/wide framing with clean stylized shading), a tiny distant scale silhouette (`style="silhouette"`), stylized 2D Remotion figures, or real archival photos (`Evidence`).
+- **Check the 3D library before writing custom `*lib.py` geometry:** inspect `assets/blender/manifest.json` (`python scripts/fetch_3d_asset.py list`) or fetch verified CC0 / Public Domain / CC-BY models and Poly Haven HDRIs via `scripts/fetch_3d_asset.py`. Only hand-code terrain cutaways, scale diagrams, or mechanical cross-sections that cannot be imported.
+- Load models with `templates/blender/assets.py` (`load`, `play`, `hdri`, `write_credits`) so metric scale, grounding (`z=0`), NLA animation timing, and CC-BY attribution (`assets_3d.json`) are automatic. Never import NC, ND, SA, editorial, or unverified-licence models.
+
 ## 9. Thumbnails: made to be clicked (every StrataCurious video)
 
 The user's rule since 29 December 2026, after a dark film frame that only repeated the title: a thumbnail is a visual promise plus a question left open. It must say **one clear idea in under a second at phone size**, and it works **with** the title, never as a copy of it.
@@ -190,21 +195,23 @@ The user's order: better Shorts, more ways to make them for different situations
 
 2. **The first ten seconds decide.** Nearly all viewers who leave do it there. A second picture within 3.6 s, at least three beats in the first 10 s, and no line that only gives a name, a size, a date or a place: such lines stand at the steepest early loss of every film measured so far.
 3. **Something turns at least every 12 s:** a new act, a label, a *but*, *so* or question.
-4. **End on the answer, on the thing the film began with.** No extra line after it. `"loop": 14` in `video.json` then makes the Short run into itself.
-5. **These are hints (WARN), not a machine.** The dry run shows them (`night1/pipeline/engage.py`). They come from few films: never bend a true or clear sentence for them.
-6. **Learn from every film.** `python night1/pipeline/retention.py --pull` lays YouTube's audience curve over the words, two to three days after publishing. When the numbers disagree with a rule here, tell the user and change the rule.
-7. **Satellite pictures** come only from `scripts/fetch_map.py` (NASA, and Sentinel-2 cloudless 2016 by EOX under CC BY 4.0; its later years forbid commercial use).
+4. **Bake one viewer-reaction beat into the script itself (from 1 January 2027).** Studio data showed 78–82% Stayed to Watch and 60–68 s AVD still stalling at 8K–17K when like rates sit at 1.4–2.4% and shares near 0. Include at least one natural **intuition check or visceral choice** inside the spoken script (call out the wrong guess most people make before the real number, or put a 1-second personal gut-check right at the twist—never cheap "like & subscribe" or "comment below" begging).
+5. **End on the twist, zero outro cadence, zero trailing silence.** Never close with a tidy museum-plaque summary or trailing fact ("and it's still active"). Deliver the payoff in the final 1.5–2.5 s, trim trailing silence to `<= 0.05 s` when `"loop"` is set (`voice.py`), and let the ending fly straight back into frame 0.
+6. **Real archival proof whenever available.** Every one of the channel's top 4 Shorts (`7.8K–17.1K`) included 1–2 real archival photos/clips (`fetch_archival_media.py` → `Evidence`). Strongly prefer 1–2 verified real pictures per Short whenever free archive material exists.
+7. **These are hints (WARN), not a machine.** The dry run shows them (`night1/pipeline/engage.py`). They come from few films: never bend a true or clear sentence for them.
+8. **Learn from every film — and audit narrator changes.** `python night1/pipeline/retention.py --pull` lays YouTube's audience curve over the words, two to three days after publishing, and `python night1/pipeline/niches.py` compares 48-hour performance by theme, length, **and narrator** (`todd` vs `documentary_dry`). Never permanently lock a voice change without checking its 48-hour views, Stayed to Watch %, and like rate. When the numbers disagree with a rule here, tell the user and change the rule.
+9. **Satellite pictures** come only from `scripts/fetch_map.py` (NASA, and Sentinel-2 cloudless 2016 by EOX under CC BY 4.0; its later years forbid commercial use).
 
 Worked example of all the ways: `night1/methods/` (never upload it).
 
-## 12. The length test: 12 Shorts after the Blast-style test (decided 1 January 2027)
+## 12. The length test: 12 Shorts (35–45 s vs 55–68 s, updated 1 January 2027)
 
-The user's decision: once the 12 videos of section 10 are made, try shorter Shorts. Every Short so far ran 67 s or longer, so nobody knows whether 35 to 45 s works better here.
+The user's decision: test shorter Shorts head-to-head against a tightened usual length. *Sunken Ship* hit 82.3% Stayed to Watch and 1:08 AVD but dropped to 73.3% viewed at 94 s, while *Blast* led at 67 s (89.2% viewed).
 
-1. **Six short (35 to 45 s), six usual (65 to 95 s), mixed.** `niches.py` (`PLAN`) gives every theme each length once at noon and once at midnight. Both lengths run at the same time, because the channel grows: against older videos the newer ones would win by age alone. `auto.py start` names theme and length, `auto.py new` writes `"length"` into `video.json`, and `script`, `check` and `release` refuse a film outside its range.
+1. **Six short (35 to 45 s), six usual (55 to 68 s), mixed.** `niches.py` (`PLAN`) gives every theme each length once at noon and once at midnight. Both lengths run at the same time, because the channel grows: against older videos the newer ones would win by age alone. The length test starts automatically after the 12 Blast-style videos, or **immediately** if `out/night1/LENGTH_TEST` exists or `STRATA_LENGTH_TEST=1` is set. `auto.py start` names theme and length, `auto.py new` writes `"length"` into `video.json`, and `script`, `check` and `release` refuse a film outside its range.
 2. **Only the length changes.** Themes, hook, voice, pace, look, thumbnail and ending stay as in sections 8 to 11. Change no other rule while the test runs, and if the user changes one, name it when the numbers are compared.
-3. **Short means one idea, not a long film spoken faster.** Hook, the wrong guess or the danger, the evidence, the answer, back to the first picture. About 115 to 130 words, three to five acts. Cut a side fact, never a fact the answer needs, and never a hedge such as "about" or "most likely". A usual film gets no filler either.
-4. **Pick the topic before looking at the length,** in the order of the list. If a story cannot be told truly in 45 s, take the next line of the same theme and say so in the report.
-5. **Judge by views after 48 hours** (`python night1/pipeline/niches.py`), then by engaged views and subscribers gained per video. Not by the percentage watched: a shorter film always gets a higher one. Six against six shows a direction, not proof: name the spread, and call it open if the two groups overlap widely.
+3. **Short means one idea, not a long film spoken faster.** Hook, the wrong guess or the danger, the evidence, the answer, back to the first picture. About 110 to 135 words (short) or 170 to 210 words (usual), three to five acts. Cut a side fact, never a fact the answer needs, and never a hedge such as "about" or "most likely". Never pad a Short to 80–95 s.
+4. **Pick the topic before looking at the length,** in the order of the list (preferring visceral "would someone text this to a friend?" stories over narrow trivia). If a story cannot be told truly in 45 s, take the next line of the same theme and say so in the report.
+5. **Judge by views after 48 hours** (`python night1/pipeline/niches.py`), then by engaged views, like rate, shares, and subscribers gained per video. Not by the percentage watched alone: a shorter film always gets a higher one. Six against six shows a direction, not proof: name the spread, and call it open if the two groups overlap widely.
 
 After these 12 the automatic Shorts go back to the older list in `night1/TOPICS.md` until the user decides.

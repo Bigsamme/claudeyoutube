@@ -14,7 +14,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 COMPRESS = "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120"
 USUAL = "todd"  # for films without a "narrator" line
-AUTOMATIC = "documentary_dry"  # for every new automatic Short
+# One-line toggle for new automatic Shorts (check `python night1/pipeline/niches.py` after 48 h before locking a voice switch; can also override with STRATA_NARRATOR=todd)
+AUTOMATIC = os.environ.get("STRATA_NARRATOR", "documentary_dry").strip() or "documentary_dry"
 NARRATORS = {
     "todd": {"name": "Todd", "voice_id": "g14YnDYCsy3k7XLlcKlO", "model": "eleven_v4", "settings": {}, "tone": f"highpass=f=75,{COMPRESS}"},
     "documentary_dry": {"name": "Strata voice", "env": "VOICE_ID_DOCUMENTARY_DRY", "model": "eleven_multilingual_v2",

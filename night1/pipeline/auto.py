@@ -20,12 +20,12 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 sys.path[:0] = [str(Path(__file__).resolve().parents[2] / "scripts"), str(Path(__file__).resolve().parent)]
-import batch, continuity, engage, fetch_archival_media as archive, hook_lab, narrators, niches, pacing_audit, post_comments, roles, thumbnail, thumbnail_art, upload_youtube as up
+import batch, continuity, engage, fetch_3d_asset as assets3d, fetch_archival_media as archive, hook_lab, narrators, niches, pacing_audit, post_comments, roles, thumbnail, thumbnail_art, upload_youtube as up
 from batch import B, ROOT, die, rows, sh
 
 LOCK, LOG, PAUSE = B / "auto.lock", B / "auto_log.jsonl", B / "PAUSE"
 FRAMES = Path(os.environ.get("LOCALAPPDATA", "/tmp")) / "night1-frames"
-SECS = (45, 150)  # length of an automatic Short; in the length test niches.LENGTHS
+SECS = (35, 72)  # length of an automatic Short; in the length test niches.LENGTHS (tightened from 45-150 s on 1 Jan 2027)
 PACE = 185       # script words a minute, about 165 the way YouTube captions count them (the median of the outlier Shorts)
 AHEAD = 26        # hours: with this much already scheduled there is nothing to do
 
@@ -78,7 +78,7 @@ def new(slug, tag=None):
     shutil.copy(src / "index.ts", d / "src/index.ts")
     n = f"night1/{slug}"
     (d / "qa.json").write_text(json.dumps({"entry": f"{n}/src/index.ts", "composition": comp, "publicDir": f"{n}/public", "timing": f"{n}/src/timing.json", "storyboard": f"{n}/script_storyboard.md", "every": 3, "checks": []}, indent=2), encoding="utf8")
-    (d / "video.json").write_text(json.dumps({"title": "", **({"niche": f"NICHE_{want}"} if want else {}), **({"length": size} if size else {}), "gap": 0.45, "pause": 0.3, "lead": 0, "tail": 36, "loop": 14, "narrator": narrators.AUTOMATIC}), encoding="utf8")
+    (d / "video.json").write_text(json.dumps({"title": "", **({"niche": f"NICHE_{want}"} if want else {}), **({"length": size} if size else {}), "gap": 0.45, "pause": 0.3, "lead": 0, "tail": 2, "loop": 14, "narrator": narrators.AUTOMATIC}), encoding="utf8")
     print(f"claimed. Made {n} (composition {comp})." + (f" Length test, {size}: {niches.LENGTHS[size][0]} to {niches.LENGTHS[size][1]} s." if size else "") + " Next: script.txt, hook, beats.txt, voice.")
 
 
@@ -225,8 +225,9 @@ def check(slug):
         if not any(letters(c["who"]) in letters(str(q.get("show", ""))) for q in cfg["checks"]): die(f'qa.json needs a check that "{c["who"]}" is on screen when their words end')
     if others and "synthetic voices" not in text.lower(): die('with quotes the description says: "Animated reconstruction with synthetic voices. The quotes are real words from the sources."')
     if wrong := archive.problems(slug): die("real photos and clips: " + "; ".join(wrong))
-    m["description"] = archive.with_credits(slug, text)  # the credit of every real picture on screen, from real.json
-    if len(m["description"].encode()) > 4900: die("the description is over 4,900 bytes with the credits of the real pictures: shorten the text")
+    if wrong3d := assets3d.problems(slug): die("3D assets: " + "; ".join(wrong3d))
+    m["description"] = assets3d.with_credits(slug, archive.with_credits(slug, text))  # real picture & CC-BY 3D model credits
+    if len(m["description"].encode()) > 4900: die("the description is over 4,900 bytes with the credits of the real pictures and 3D models: shorten the text")
     ok = d / "sheets_ok.txt"
     if not ok.exists() or ok.stat().st_mtime < changed(slug): die("the contact sheets have not been looked at since the last change")
     print(f"ready: {title!r}, {t:.0f} s, public at {up.next_twelve():%a %d %b %H:%M} local")
@@ -258,7 +259,8 @@ def release(slug):
         path, problem, text = thumbnail.check(out)
         if problem: die(f"no usable thumbnail ({problem}); not uploaded")
         if thumbnail.blank_opening(out): die(f"blank opening: {thumbnail.blank_opening(out)}")
-        hook = opening(slug); row |= ({"niche": f"NICHE_{n}"} if (n := niche_of(slug)) else {}) | ({"length": size} if (size := json.loads((slug_ok(slug) / "video.json").read_text(encoding="utf8")).get("length")) else {}) | {"hook": hook["spoken_line"], "hook_score": hook["score"], "audit": audit(slug, out, log)["status"]}
+        vcfg = json.loads((slug_ok(slug) / "video.json").read_text(encoding="utf8"))
+        hook = opening(slug); row |= ({"niche": f"NICHE_{n}"} if (n := niche_of(slug)) else {}) | ({"length": size} if (size := vcfg.get("length")) else {}) | {"narrator": narrators.of(vcfg)["key"], "hook": hook["spoken_line"], "hook_score": hook["score"], "audit": audit(slug, out, log)["status"]}
         base = [sys.executable, "scripts/upload_youtube.py", "--file", out]
         send = base + ["--qa", qa, "--title", m["title"], "--description", m["description"], "--tags", ",".join(m["tags"]), "--noon-midnight"]
         if sh(send + ["--dry-run"], log): die(f"the upload checks refused it, see {log}")

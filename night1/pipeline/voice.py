@@ -99,13 +99,22 @@ for i, w in enumerate(S):
         out += [s, np.zeros(int(gaps[i] * SR))]; last = c; shift += gaps[i]
         if min(rms) > 60: print("LOUD CUT before", w, round(min(rms)))
     words.append({"t": w, "s": LEAD + round((T[i][0] + shift) * FPS), "e": LEAD + round((T[i][1] + shift) * FPS)} | ({"by": speaker[i]} if speaker[i] != "narrator" else {}))
-s = loud[last:].copy(); s[:fd] *= np.linspace(0, 1, fd); out.append(s)
+s = loud[last:].copy()
+if len(s) >= fd and last: s[:fd] *= np.linspace(0, 1, fd)
+if cfg.get("loop"):
+    end_cut = int((T[-1][1] + 0.05) * SR) - last
+    if 0 < end_cut < len(s):
+        s = s[:end_cut]
+        n_fd = min(fd, len(s))
+        if n_fd: s[len(s) - n_fd:] *= np.linspace(1, 0, n_fd)
+out.append(s)
 x = np.concatenate(out)
 with wave.open(V + "narration.wav", "wb") as f:
     f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes(x.astype(np.int16).tobytes())
 json.dump({"target_lufs": loudness.TARGET, "most_dbtp": loudness.PEAK, "clips": levels}, open(D + "voice_levels.json", "w", encoding="utf8"), indent=1)
 if trimmed: print(f"pauses shortened by {trimmed:.2f} s in all")
-total, cuts, after = words[-1]["e"] + TAIL, {}, 0
+eff_tail = min(TAIL, 2) if cfg.get("loop") and "tail" not in cfg else TAIL
+total, cuts, after = words[-1]["e"] + eff_tail, {}, 0
 if os.path.exists(D + "beats.txt"):
     beats = continuity.parse(open(D + "beats.txt", encoding="utf8").read())
     cam = all(b["declared"] for b in beats)  # every beat names its camera and its anchors: then no act begins while the last word before it is still being said

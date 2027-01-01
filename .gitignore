@@ -49,3 +49,14 @@ tracker/data/
 
 # Painted Earth cache (templates/blender/earth_bake.py rebuilds it)
 templates/blender/earth_cache/
+
+# Downloaded 3D library binaries (keep assets/blender/manifest.json & strata_lookdev_base.blend tracked)
+assets/blender/characters/*
+assets/blender/animations/*
+assets/blender/props/*
+assets/blender/hdris/*
+!assets/blender/characters/.gitkeep
+!assets/blender/animations/.gitkeep
+!assets/blender/props/.gitkeep
+!assets/blender/hdris/.gitkeep
+
